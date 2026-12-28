@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "finger-pluck",
+  "version": "0.1.0",
+  "name": {
+    "en": "Finger pluck",
+    "es": "Pulsación con el dedo"
+  },
+  "licence": "MIT",
+  "basis": "Original listening study. A soft fingertip 112 mm from the saddle excites a rounded attack. The relative gains and decay times are authored estimates without a measured reference.",
+  "graph_file": "sound.graph.json"
+}

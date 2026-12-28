@@ -1,0 +1,38 @@
+name: Sound commons
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: sound-commons-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    name: Native graph census and frequency probes
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Install the shared validator
+        run: python -m pip install "hyperobjects-spec @ git+https://github.com/madfam-org/hyperobjects-spec.git@3a760da764eab7020aa346f58b0654ca014a7141"
+      - name: Compile all cartridges and check every voice
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          ho-sound check .
+          if [ -n "$BASE" ]; then
+            git show "$BASE:graph-waiting.json" > "$RUNNER_TEMP/before.json"
+          else
+            printf '{"waiting":[]}\n' > "$RUNNER_TEMP/before.json"
+          fi
+          graph-census . --list --gate graph-waiting.json --before "$RUNNER_TEMP/before.json"
+          python .github/check_studies.py

@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "bridge-pluck",
+  "version": "0.1.0",
+  "name": {
+    "en": "Bridge pluck",
+    "es": "Pulsación junto al puente"
+  },
+  "licence": "MIT",
+  "basis": "Original listening study. A firm pluck 36 mm from the saddle brings out higher harmonics. Gains, attack and decay times are artistic estimates, with no measured instrument.",
+  "graph_file": "sound.graph.json"
+}

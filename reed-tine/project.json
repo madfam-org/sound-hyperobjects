@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "reed-tine",
+  "version": "0.1.0",
+  "name": {
+    "en": "Struck tine",
+    "es": "Lengüeta percutida"
+  },
+  "licence": "MIT",
+  "basis": "Original inharmonic spectrum for a pitched tine. All ratios, relative levels and times were chosen for a short metallic attack and a lingering fundamental. No material or tuning measurements.",
+  "graph_file": "sound.graph.json"
+}
