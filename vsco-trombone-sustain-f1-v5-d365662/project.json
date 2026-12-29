@@ -1,12 +1,12 @@
 {
   "contract": "sound.complex.v1",
   "slug": "vsco-trombone-sustain-f1-v5-d365662",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "name": {
     "en": "Trombone sustain · F1 v5",
     "es": "Trombón sostenido · F1 v5"
   },
   "licence": "MIT",
-  "basis": "Spectral model from VSCO 2 CE (Brass/OldTrombone/Sustain/Trombone_Sustain_F1_v5_1.wav). 12 peaks from frames 0 to 161792 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "basis": "Spectral model from VSCO 2 CE (Brass/OldTrombone/Sustain/Trombone_Sustain_F1_v5_1.wav). 12 peaks from frames 0 to 161792 at 44100 Hz. The lowest retained peak sets the reference. Moving oscillators, short transients, noise bands and a shared level contour approximate the excerpt independently. The reference need not be a musical pitch.",
   "graph_file": "sound.graph.json"
 }

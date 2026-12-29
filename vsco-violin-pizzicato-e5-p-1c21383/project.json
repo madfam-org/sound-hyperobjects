@@ -1,12 +1,12 @@
 {
   "contract": "sound.complex.v1",
   "slug": "vsco-violin-pizzicato-e5-p-1c21383",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "name": {
     "en": "Solo violin pizzicato · E5 p",
     "es": "Violín solista pizzicato · E5 p"
   },
   "licence": "MIT",
-  "basis": "Spectral model from VSCO 2 CE (Strings/Solo Violin/Pizz/LLVln_Pizz_E5_p_RR1.wav). 9 peaks from frames 0 to 77296 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "basis": "Spectral model from VSCO 2 CE (Strings/Solo Violin/Pizz/LLVln_Pizz_E5_p_RR1.wav). 9 peaks from frames 0 to 77296 at 44100 Hz. The lowest retained peak sets the reference. Moving oscillators, short transients, noise bands and a shared level contour approximate the excerpt independently. The reference need not be a musical pitch.",
   "graph_file": "sound.graph.json"
 }

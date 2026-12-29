@@ -4,13 +4,15 @@
 
 The model starts at 70.039 Hz. The strongest of its 5 modes is near 1395.76 Hz
 and takes an estimated 8 s to fall 60 dB. Try [Bronze bowl](../../bronze-bowl/docs/README.md)
-at the same frequency. Listen for the balance between noise and tone. The
-preview mixes in 9.5% filtered noise here and 1.8% in the comparison.
+at the same frequency. The compact probe estimates 9.5% noise here and
+1.8% in the comparison. The full graph generates moving tones, transients
+and noise across 48 bands, following the dynamics of the excerpt.
 
 El modelo comienza en 70.039 Hz. El modo de mayor amplitud está cerca de 1395.76 Hz
 y tarda aproximadamente 8 s en caer 60 dB. Prueba [Cuenco de bronce](../../bronze-bowl/docs/README.md)
-a la misma frecuencia. Compara el ruido filtrado de este modelo (9.5%)
-con el del otro (1.8%).
+a la misma frecuencia. Compara el ruido estimado por la sonda de este modelo
+(9.5%) con el del otro (1.8%). El grafo completo genera tonos variables,
+transitorios y ruido en 48 bandas con la dinámica del fragmento.
 
 ## Source / Origen
 

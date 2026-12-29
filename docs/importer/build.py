@@ -5,6 +5,7 @@ import time
 from pathlib import Path
 
 from analysis import extract
+from synthesis import METHOD, fit
 from sources import (LOCK, ROOT, METADATA, ZENODO, check_credit, check_source, metadata,
                      provenance, read_lock, request, require, retrieve, sha, verify_audio)
 
@@ -21,6 +22,8 @@ def render(row, raw):
     p = row['provenance']
     verify_audio(p, raw)
     modes, attack, study, analysis = extract(raw)
+    layers = fit(raw, analysis, modes, study['hz'], attack)
+    analysis['synthesis'] = METHOD
     settings = dict(family=row['family'], tags=row['tags'], **study)
     graph = {
         'version': '1.2.0', 'kernel': 'sound', 'units': 'mm',
@@ -31,17 +34,18 @@ def render(row, raw):
             {'id': 'damping', 'type': 'decay', 'inputs': {'modes': 'partials'}, 'params': {'factor': 1}},
             {'id': 'body', 'type': 'resonate', 'inputs': {'excitation': 'contact', 'modes': 'damping'}},
             {'id': 'output', 'type': 'envelope', 'inputs': {'spectrum': 'body'}, 'params': {'attack_ms': attack}},
+            *layers,
         ],
-        'outputs': {'voice': 'output'},
+        'outputs': {'voice': 'voice'},
         'meta': {'licence': 'MIT', 'notice': (ROOT/'LICENSE').read_text().strip(),
                  'study': settings, 'provenance': provenance(row, analysis)},
     }
     basis = (f"Spectral model from {p['library']} ({p['member']}). "
              f"{len(modes)} peaks from frames {analysis['start_frame']} to {analysis['end_frame']} "
              f"at {analysis['rate_hz']} Hz. The lowest retained peak sets the reference. "
-             "The preview approximates tone and decay. Pitch, motion and physical dimensions "
-             "cannot be inferred from this model alone.")
-    project = dict(contract='sound.complex.v1', slug=row['slug'], version='0.1.0', name=row['name'],
+             "Moving oscillators, short transients, noise bands and a shared level contour "
+             "approximate the excerpt independently. The reference need not be a musical pitch.")
+    project = dict(contract='sound.complex.v1', slug=row['slug'], version='0.2.0', name=row['name'],
                    licence='MIT', basis=basis, graph_file='sound.graph.json')
     return {'project.json': encode(project), 'sound.graph.json': encode(graph),
             'docs/README.md': notes(row, graph).encode()}
@@ -71,13 +75,15 @@ def notes(row, graph):
 
 The model starts at {hz} Hz. The strongest of its {len(modes)} modes is near {peak} Hz
 and takes an estimated {loud['t60_s']} s to fall 60 dB. Try [{ref['en']}](../../{peer}/docs/README.md)
-at the same frequency. Listen for the balance between noise and tone. The
-preview mixes in {noise}% filtered noise here and {compare}% in the comparison.
+at the same frequency. The compact probe estimates {noise}% noise here and
+{compare}% in the comparison. The full graph generates moving tones, transients
+and noise across 48 bands, following the dynamics of the excerpt.
 
 El modelo comienza en {hz} Hz. El modo de mayor amplitud está cerca de {peak} Hz
 y tarda aproximadamente {loud['t60_s']} s en caer 60 dB. Prueba [{ref['es']}](../../{peer}/docs/README.md)
-a la misma frecuencia. Compara el ruido filtrado de este modelo ({noise}%)
-con el del otro ({compare}%).
+a la misma frecuencia. Compara el ruido estimado por la sonda de este modelo
+({noise}%) con el del otro ({compare}%). El grafo completo genera tonos variables,
+transitorios y ruido en 48 bandas con la dinámica del fragmento.
 
 ## Source / Origen
 

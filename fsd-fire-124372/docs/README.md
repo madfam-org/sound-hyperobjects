@@ -4,13 +4,15 @@
 
 The model starts at 73.249 Hz. The strongest of its 12 modes is near 73.25 Hz
 and takes an estimated 2.0121 s to fall 60 dB. Try [Rain on glass](../../rain-on-glass/docs/README.md)
-at the same frequency. Listen for the balance between noise and tone. The
-preview mixes in 6.3% filtered noise here and 34.0% in the comparison.
+at the same frequency. The compact probe estimates 6.3% noise here and
+34.0% in the comparison. The full graph generates moving tones, transients
+and noise across 48 bands, following the dynamics of the excerpt.
 
 El modelo comienza en 73.249 Hz. El modo de mayor amplitud está cerca de 73.25 Hz
 y tarda aproximadamente 2.0121 s en caer 60 dB. Prueba [Lluvia sobre vidrio](../../rain-on-glass/docs/README.md)
-a la misma frecuencia. Compara el ruido filtrado de este modelo (6.3%)
-con el del otro (34.0%).
+a la misma frecuencia. Compara el ruido estimado por la sonda de este modelo
+(6.3%) con el del otro (34.0%). El grafo completo genera tonos variables,
+transitorios y ruido en 48 bandas con la dinámica del fragmento.
 
 ## Source / Origen
 

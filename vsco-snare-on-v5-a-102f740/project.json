@@ -1,12 +1,12 @@
 {
   "contract": "sound.complex.v1",
   "slug": "vsco-snare-on-v5-a-102f740",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "name": {
     "en": "Snare drum, wires on · v5 · A",
     "es": "Caja con bordones · v5 · A"
   },
   "licence": "MIT",
-  "basis": "Spectral model from VSCO 2 CE (Percussion/Snare2-HitSN_v5_rr1_Sum.wav). 12 peaks from frames 0 to 60113 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "basis": "Spectral model from VSCO 2 CE (Percussion/Snare2-HitSN_v5_rr1_Sum.wav). 12 peaks from frames 0 to 60113 at 44100 Hz. The lowest retained peak sets the reference. Moving oscillators, short transients, noise bands and a shared level contour approximate the excerpt independently. The reference need not be a musical pitch.",
   "graph_file": "sound.graph.json"
 }

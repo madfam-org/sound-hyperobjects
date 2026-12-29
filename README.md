@@ -23,6 +23,26 @@ dataset attribution. No audio is distributed. The [source lock](docs/sources.jso
 and [analysis guide](docs/importer/README.md) let you verify and rebuild
 models from the pinned sources. Geometry retains its own notice and licence.
 
+## Listen from a single graph
+
+Each of the 1,127 version 0.2.0 studies adds moving tones, fast details,
+short bursts, stochastic texture and a loudness contour to the original
+frequency probe. The 12 connected nodes can reproduce the selected interval
+offline. The original recording is needed only to refit or compare it.
+
+Install the [shared sound pack](https://github.com/madfam-org/hyperobjects-spec/blob/main/docs/SOUND_COMPLEXES.md)
+with the base specification. Run this from the repository root, using a new
+output path outside the checkout.
+
+```sh
+ho-sound audition fsd-bark-100032/sound.graph.json --out ../bark.wav
+```
+
+The result is a simulated mono or stereo 24-bit WAV at 44,100 Hz. The
+[fit and replay guide](docs/importer/README.md) explains which information
+is retained. The 32 authored studies below have no recording to reconstruct.
+Use Vibes to play them or inspect their modal response.
+
 ## Browse the collection
 
 These are the original 32 hand-authored studies. Try the three vowels at
