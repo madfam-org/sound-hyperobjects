@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-violin-arco-vibrato-g3-p-bc5f7d3",
+  "version": "0.1.0",
+  "name": {
+    "en": "Solo violin arco vibrato · G3 p",
+    "es": "Violín solista arco con vibrato · G3 p"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_p.wav). 12 peaks from frames 191394 to 367794 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

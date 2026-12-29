@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "fsd-stream-403047",
+  "version": "0.1.0",
+  "name": {
+    "en": "Stream · 403047",
+    "es": "Arroyo · 403047"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from FSD50K (FSD50K.dev_audio/403047.wav). 12 peaks from frames 24696 to 201096 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

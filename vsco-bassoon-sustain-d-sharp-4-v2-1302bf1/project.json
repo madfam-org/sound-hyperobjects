@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-bassoon-sustain-d-sharp-4-v2-1302bf1",
+  "version": "0.1.0",
+  "name": {
+    "en": "Bassoon sustain · D#4 v2",
+    "es": "Fagot sostenido · D#4 v2"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Woodwinds/Bassoon/sus/PSBassoon_D#4_v2_1.wav). 6 peaks from frames 3087 to 179487 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

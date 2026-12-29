@@ -1,0 +1,28 @@
+# Thunder · 105296 / Trueno · 105296
+
+[Open in Vibes](https://vibes-lab.madfam.io/#fsd-thunder-105296) · [Graph](../sound.graph.json) · [Manifest](../project.json)
+
+The model starts at 43.066 Hz. The strongest of its 12 modes is near 43.07 Hz
+and takes an estimated 2.2636 s to fall 60 dB. Try [Rain on glass](../../rain-on-glass/docs/README.md)
+at the same frequency. Listen for the balance between noise and tone. The
+preview mixes in 23.5% filtered noise here and 34.0% in the comparison.
+
+El modelo comienza en 43.066 Hz. El modo de mayor amplitud está cerca de 43.07 Hz
+y tarda aproximadamente 2.2636 s en caer 60 dB. Prueba [Lluvia sobre vidrio](../../rain-on-glass/docs/README.md)
+a la misma frecuencia. Compara el ruido filtrado de este modelo (23.5%)
+con el del otro (34.0%).
+
+## Source / Origen
+
+[FSD50K · 105296](https://freesound.org/people/kovrov/sounds/105296/) by kovrov · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+FSD50K v1.0 · Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font and Xavier Serra.
+Selected and relabelled for spectral analysis. [Dataset](https://doi.org/10.5281/zenodo.4060432) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Analysis uses frames [0, 68050) at 44100 Hz.
+The [method](../../docs/importer/README.md) produces a simulation from a short excerpt.
+La simulación resume un fragmento del audio original. No contiene la grabación.
+
+WAV SHA-256 `6b757099e341d106c6ba6e8550db391be0b3c56cc5a1ac934eb1368146c60e81`
+
+[MIT graph](../../LICENSE) · [Attribution and source terms](../../NOTICE.md)

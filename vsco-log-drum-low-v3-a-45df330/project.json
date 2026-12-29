@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-log-drum-low-v3-a-45df330",
+  "version": "0.1.0",
+  "name": {
+    "en": "Low log drum · v3 · A",
+    "es": "Tambor de tronco grave · v3 · A"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Percussion/LogDrumLo_MedM_v3_rr1_Sum.wav). 12 peaks from frames 0 to 55190 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

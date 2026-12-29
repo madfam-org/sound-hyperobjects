@@ -1,0 +1,177 @@
+{
+  "version": "1.2.0",
+  "kernel": "sound",
+  "units": "mm",
+  "nodes": [
+    {
+      "id": "input",
+      "type": "drive"
+    },
+    {
+      "id": "contact",
+      "type": "excite",
+      "inputs": {
+        "drive": "input"
+      }
+    },
+    {
+      "id": "partials",
+      "type": "partials",
+      "params": {
+        "modes": [
+          {
+            "ratio": 1,
+            "gain": 1.0,
+            "t60_s": 0.7545
+          },
+          {
+            "ratio": 1.2159739,
+            "gain": 0.07615,
+            "t60_s": 0.5659
+          },
+          {
+            "ratio": 1.3245974,
+            "gain": 0.080857,
+            "t60_s": 0.5659
+          },
+          {
+            "ratio": 1.5061851,
+            "gain": 0.310362,
+            "t60_s": 0.8803
+          },
+          {
+            "ratio": 2.0031657,
+            "gain": 0.12227,
+            "t60_s": 1.1947
+          },
+          {
+            "ratio": 2.5072274,
+            "gain": 0.170916,
+            "t60_s": 0.7545
+          },
+          {
+            "ratio": 3.0006354,
+            "gain": 0.145922,
+            "t60_s": 0.6288
+          },
+          {
+            "ratio": 3.5162536,
+            "gain": 0.098971,
+            "t60_s": 0.7545
+          },
+          {
+            "ratio": 4.0105348,
+            "gain": 0.096094,
+            "t60_s": 0.8803
+          },
+          {
+            "ratio": 4.5225096,
+            "gain": 0.096224,
+            "t60_s": 0.503
+          },
+          {
+            "ratio": 5.004496,
+            "gain": 0.073774,
+            "t60_s": 0.6916
+          },
+          {
+            "ratio": 6.4950652,
+            "gain": 0.082288,
+            "t60_s": 0.5659
+          }
+        ]
+      }
+    },
+    {
+      "id": "damping",
+      "type": "decay",
+      "inputs": {
+        "modes": "partials"
+      },
+      "params": {
+        "factor": 1
+      }
+    },
+    {
+      "id": "body",
+      "type": "resonate",
+      "inputs": {
+        "excitation": "contact",
+        "modes": "damping"
+      }
+    },
+    {
+      "id": "output",
+      "type": "envelope",
+      "inputs": {
+        "spectrum": "body"
+      },
+      "params": {
+        "attack_ms": 36.5
+      }
+    }
+  ],
+  "outputs": {
+    "voice": "output"
+  },
+  "meta": {
+    "licence": "MIT",
+    "notice": "MIT License\n\nCopyright (c) 2026 Innovaciones MADFAM S.A.S. de C.V.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "study": {
+      "family": "instruments",
+      "tags": [
+        "strings",
+        "violins",
+        "spiccato",
+        "a2",
+        "bowed",
+        "orchestra",
+        "vsco"
+      ],
+      "hz": 437.502,
+      "duration_s": 0.365,
+      "end_ratio": 1,
+      "noise": 0.1248,
+      "pulse_hz": 0,
+      "depth": 0
+    },
+    "provenance": {
+      "library": "VSCO 2 CE",
+      "id": "b2f9297553bb58fdbc99b8119935d6fa215397d9",
+      "creator": "Versilian Studios / Sam Gossner, Ivy Audio / Simon Dalzell",
+      "licence": "CC0-1.0",
+      "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Violin%20Section/Spic/VlnEns_Spic_A2_v2_rr2.wav",
+      "revision": "52ceb8232052f43e60090dbdccc6eff7d0252ac2",
+      "member": "Strings/Violin Section/Spic/VlnEns_Spic_A2_v2_rr2.wav",
+      "sha256": "72f7fac30e46c9ce76a5386f621b6783b9c998e724f708108e7db693193750e7",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "analysis": {
+        "method": "modal-sketch-v1",
+        "rate_hz": 44100,
+        "channels": 2,
+        "source_frames": 68075,
+        "start_frame": 0,
+        "end_frame": 68075,
+        "fft_size": 4096,
+        "hop_frames": 441,
+        "peak_bins": [
+          41,
+          49,
+          54,
+          61,
+          81,
+          102,
+          122,
+          143,
+          163,
+          184,
+          203,
+          264
+        ]
+      },
+      "licence_evidence": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/LICENSE",
+      "credits": "Sample editing by Elan Hickler / Soundemote",
+      "homepage": "https://versilian-studios.com/vsco-community/"
+    }
+  }
+}

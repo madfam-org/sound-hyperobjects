@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-triangle-6-muted-v1-a-3cf7207",
+  "version": "0.1.0",
+  "name": {
+    "en": "Triangle 6 muted · v1 · A",
+    "es": "Triángulo 6 silenciado · v1 · A"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Percussion/Triangle6-HitFM_v1_rr1_Sum.wav). 12 peaks from frames 0 to 72353 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

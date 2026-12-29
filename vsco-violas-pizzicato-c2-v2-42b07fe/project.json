@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-violas-pizzicato-c2-v2-42b07fe",
+  "version": "0.1.0",
+  "name": {
+    "en": "Violas pizzicato · C2 v2",
+    "es": "Violas pizzicato · C2 v2"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Strings/Viola Section/pizz/ViolaEns_pizz_C2_v2_rr1.wav). 10 peaks from frames 0 to 105293 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

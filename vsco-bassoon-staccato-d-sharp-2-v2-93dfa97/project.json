@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-bassoon-staccato-d-sharp-2-v2-93dfa97",
+  "version": "0.1.0",
+  "name": {
+    "en": "Bassoon staccato · D#2 v2",
+    "es": "Fagot staccato · D#2 v2"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Woodwinds/Bassoon/stac/PSBassoon_D#2_v2_rr1.wav). 9 peaks from frames 0 to 33162 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

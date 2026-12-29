@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-oboe-staccato-a-sharp-4-v1-4f8927a",
+  "version": "0.1.0",
+  "name": {
+    "en": "Oboe staccato · A#4 v1",
+    "es": "Oboe staccato · A#4 v1"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Woodwinds/Oboe/Stacc/Oboe_Stacc_A#4_v1_rr2_Main.wav). 12 peaks from frames 0 to 22525 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

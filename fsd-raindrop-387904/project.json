@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "fsd-raindrop-387904",
+  "version": "0.1.0",
+  "name": {
+    "en": "Raindrops · 387904",
+    "es": "Gotas de lluvia · 387904"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from FSD50K (FSD50K.eval_audio/387904.wav). 12 peaks from frames 29890 to 206290 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

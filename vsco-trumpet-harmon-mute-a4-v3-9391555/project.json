@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-trumpet-harmon-mute-a4-v3-9391555",
+  "version": "0.1.0",
+  "name": {
+    "en": "Trumpet Harmon mute · A4 v3",
+    "es": "Trompeta sordina Harmon · A4 v3"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A4_v3_rr1.wav). 12 peaks from frames 47477 to 223877 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

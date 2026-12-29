@@ -1,0 +1,165 @@
+{
+  "version": "1.2.0",
+  "kernel": "sound",
+  "units": "mm",
+  "nodes": [
+    {
+      "id": "input",
+      "type": "drive"
+    },
+    {
+      "id": "contact",
+      "type": "excite",
+      "inputs": {
+        "drive": "input"
+      }
+    },
+    {
+      "id": "partials",
+      "type": "partials",
+      "params": {
+        "modes": [
+          {
+            "ratio": 1,
+            "gain": 0.249725,
+            "t60_s": 1.5091
+          },
+          {
+            "ratio": 1.5279644,
+            "gain": 0.529759,
+            "t60_s": 0.8803
+          },
+          {
+            "ratio": 2.953788,
+            "gain": 0.213613,
+            "t60_s": 1.3833
+          },
+          {
+            "ratio": 3.7535003,
+            "gain": 1.0,
+            "t60_s": 2.7037
+          },
+          {
+            "ratio": 5.1354991,
+            "gain": 0.035385,
+            "t60_s": 0.8174
+          },
+          {
+            "ratio": 5.5688054,
+            "gain": 0.037435,
+            "t60_s": 0.6916
+          },
+          {
+            "ratio": 6.6546036,
+            "gain": 0.021345,
+            "t60_s": 0.8174
+          },
+          {
+            "ratio": 7.5712996,
+            "gain": 0.167857,
+            "t60_s": 1.5719
+          },
+          {
+            "ratio": 11.3883491,
+            "gain": 0.084704,
+            "t60_s": 0.6288
+          },
+          {
+            "ratio": 19.0793867,
+            "gain": 0.016731,
+            "t60_s": 0.5659
+          }
+        ]
+      }
+    },
+    {
+      "id": "damping",
+      "type": "decay",
+      "inputs": {
+        "modes": "partials"
+      },
+      "params": {
+        "factor": 1
+      }
+    },
+    {
+      "id": "body",
+      "type": "resonate",
+      "inputs": {
+        "excitation": "contact",
+        "modes": "damping"
+      }
+    },
+    {
+      "id": "output",
+      "type": "envelope",
+      "inputs": {
+        "spectrum": "body"
+      },
+      "params": {
+        "attack_ms": 14.4671
+      }
+    }
+  ],
+  "outputs": {
+    "voice": "output"
+  },
+  "meta": {
+    "licence": "MIT",
+    "notice": "MIT License\n\nCopyright (c) 2026 Innovaciones MADFAM S.A.S. de C.V.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "study": {
+      "family": "instruments",
+      "tags": [
+        "strings",
+        "double bass",
+        "pizzicato",
+        "b2",
+        "plucked",
+        "orchestra",
+        "vsco"
+      ],
+      "hz": 65.351,
+      "duration_s": 0.897,
+      "end_ratio": 1,
+      "noise": 0.0781,
+      "pulse_hz": 0,
+      "depth": 0
+    },
+    "provenance": {
+      "library": "VSCO 2 CE",
+      "id": "a36c908d3b8b07d9ecc0107d465ab391160e3c79",
+      "creator": "Versilian Studios / Sam Gossner, Ivy Audio / Simon Dalzell",
+      "licence": "CC0-1.0",
+      "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr2.wav",
+      "revision": "52ceb8232052f43e60090dbdccc6eff7d0252ac2",
+      "member": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr2.wav",
+      "sha256": "22722d1cc3d2a997ec12b37b5dda0221c8d5477669dfa5ff9f77fdde6fd2ba1d",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "analysis": {
+        "method": "modal-sketch-v1",
+        "rate_hz": 44100,
+        "channels": 2,
+        "source_frames": 83025,
+        "start_frame": 0,
+        "end_frame": 83025,
+        "fft_size": 4096,
+        "hop_frames": 441,
+        "peak_bins": [
+          6,
+          9,
+          18,
+          23,
+          31,
+          34,
+          40,
+          46,
+          69,
+          116
+        ]
+      },
+      "licence_evidence": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/LICENSE",
+      "credits": "Sample editing by Elan Hickler / Soundemote",
+      "homepage": "https://versilian-studios.com/vsco-community/"
+    }
+  }
+}

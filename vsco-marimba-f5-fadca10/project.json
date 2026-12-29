@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-marimba-f5-fadca10",
+  "version": "0.1.0",
+  "name": {
+    "en": "Marimba · F5",
+    "es": "Marimba · F5"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Percussion/Marimba/Marimba_hit_Outrigger_F5_loud_01.wav). 12 peaks from frames 0 to 91877 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

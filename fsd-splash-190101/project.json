@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "fsd-splash-190101",
+  "version": "0.1.0",
+  "name": {
+    "en": "Splash · 190101",
+    "es": "Salpicadura · 190101"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from FSD50K (FSD50K.dev_audio/190101.wav). 12 peaks from frames 0 to 54089 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

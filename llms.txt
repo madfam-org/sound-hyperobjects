@@ -1,6 +1,8 @@
 # Sound Hyperobjects
 
 Original MIT sound graphs for instruments, nature, voices and animals.
+See the [recording-based models](docs/CATALOGUE.md), [source credits](NOTICE.md)
+and [analysis method](docs/importer/README.md). Audio files stay outside this repository.
 The [collection index](README.md#browse-the-collection) links to English and
 Spanish listening notes. [Vibes](https://vibes.madfam.io/) introduces the
 collection. The [lab](https://vibes-lab.madfam.io/) serves simulations.

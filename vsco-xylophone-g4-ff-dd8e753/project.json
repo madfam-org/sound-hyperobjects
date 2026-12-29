@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-xylophone-g4-ff-dd8e753",
+  "version": "0.1.0",
+  "name": {
+    "en": "Xylophone · G4 ff",
+    "es": "Xilófono · G4 ff"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Percussion/Xylo/Xylo_Medium_G4_ff_01_far.wav). 10 peaks from frames 0 to 110684 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

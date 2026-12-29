@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-tenor-trombone-sustain-d2-v3-eef36ce",
+  "version": "0.1.0",
+  "name": {
+    "en": "Tenor trombone sustain · D2 v3",
+    "es": "Trombón tenor sostenido · D2 v3"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Brass/Tenor Trombone/sus/tenortbn_sus_D2_v3_1.wav). 12 peaks from frames 4410 to 180810 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

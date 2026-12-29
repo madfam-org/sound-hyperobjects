@@ -1,0 +1,28 @@
+# Cat · 146975 / Gato · 146975
+
+[Open in Vibes](https://vibes-lab.madfam.io/#fsd-cat-146975) · [Graph](../sound.graph.json) · [Manifest](../project.json)
+
+The model starts at 43.066 Hz. The strongest of its 12 modes is near 386.99 Hz
+and takes an estimated 3.7097 s to fall 60 dB. Try [Warbler call](../../warbler-call/docs/README.md)
+at the same frequency. Listen for the balance between noise and tone. The
+preview mixes in 25.5% filtered noise here and 2.5% in the comparison.
+
+El modelo comienza en 43.066 Hz. El modo de mayor amplitud está cerca de 386.99 Hz
+y tarda aproximadamente 3.7097 s en caer 60 dB. Prueba [Canto de reinita](../../warbler-call/docs/README.md)
+a la misma frecuencia. Compara el ruido filtrado de este modelo (25.5%)
+con el del otro (2.5%).
+
+## Source / Origen
+
+[FSD50K · 146975](https://freesound.org/people/Zabuhailo/sounds/146975/) by Zabuhailo · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+FSD50K v1.0 · Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font and Xavier Serra.
+Selected and relabelled for spectral analysis. [Dataset](https://doi.org/10.5281/zenodo.4060432) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Analysis uses frames [0, 60329) at 44100 Hz.
+The [method](../../docs/importer/README.md) produces a simulation from a short excerpt.
+La simulación resume un fragmento del audio original. No contiene la grabación.
+
+WAV SHA-256 `59cc2521f4ec59350ea32c9684399a58a92e7e4233b7423bb2e1b1958c23c728`
+
+[MIT graph](../../LICENSE) · [Attribution and source terms](../../NOTICE.md)

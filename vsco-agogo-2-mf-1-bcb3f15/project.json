@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-agogo-2-mf-1-bcb3f15",
+  "version": "0.1.0",
+  "name": {
+    "en": "Agogô bell · 2 · mf · 1",
+    "es": "Campana de agogó · 2 · mf · 1"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (VSCO 1 Percussion/varMetal/various/agogoBell2_mf_1.wav). 12 peaks from frames 0 to 56954 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

@@ -1,0 +1,27 @@
+# Piccolo sustain · G4 / Flautín sostenido · G4
+
+[Open in Vibes](https://vibes-lab.madfam.io/#vsco-piccolo-sustain-g4-e2f56b2) · [Graph](../sound.graph.json) · [Manifest](../project.json)
+
+The model starts at 784.66 Hz. The strongest of its 5 modes is near 784.66 Hz
+and takes an estimated 8 s to fall 60 dB. Try [Bronze bowl](../../bronze-bowl/docs/README.md)
+at the same frequency. Listen for the balance between noise and tone. The
+preview mixes in 27.9% filtered noise here and 1.8% in the comparison.
+
+El modelo comienza en 784.66 Hz. El modo de mayor amplitud está cerca de 784.66 Hz
+y tarda aproximadamente 8 s en caer 60 dB. Prueba [Cuenco de bronce](../../bronze-bowl/docs/README.md)
+a la misma frecuencia. Compara el ruido filtrado de este modelo (27.9%)
+con el del otro (1.8%).
+
+## Source / Origen
+
+[VSCO 2 CE · e2f56b2c8691ccda1d60a2f0eeff73dd7bf23e32](https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Woodwinds/Piccolo/Sus/piccolo_G4_sustain1.wav) by Versilian Studios / Sam Gossner, Ivy Audio / Simon Dalzell · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+[VSCO 2 Community Edition](https://versilian-studios.com/vsco-community/). Sample editing by Elan Hickler / Soundemote.
+
+Analysis uses frames [0, 176400) at 44100 Hz.
+The [method](../../docs/importer/README.md) produces a simulation from a short excerpt.
+La simulación resume un fragmento del audio original. No contiene la grabación.
+
+WAV SHA-256 `6bdc2e38e2b5982fa5a9a05dc7d8ad5d6a7e0617a1fe4f23df571400757a5a95`
+
+[MIT graph](../../LICENSE) · [Attribution and source terms](../../NOTICE.md)

@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-violin-arco-vibrato-c7-f-2348056",
+  "version": "0.1.0",
+  "name": {
+    "en": "Solo violin arco vibrato · C7 f",
+    "es": "Violín solista arco con vibrato · C7 f"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C7_f.wav). 12 peaks from frames 128331 to 304731 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

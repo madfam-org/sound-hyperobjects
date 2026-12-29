@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-large-drum-mallet-ff-a-8703b54",
+  "version": "0.1.0",
+  "name": {
+    "en": "Large drum, mallet · ff · A",
+    "es": "Tambor grande con mazo · ff · A"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (VSCO 1 Percussion/drums/other/ethnic/giant/mallet/EthnicLargeMallet_hit_ff_1.wav). 12 peaks from frames 0 to 66020 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

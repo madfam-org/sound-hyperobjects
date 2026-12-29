@@ -1,0 +1,2 @@
+# Preserve published legal texts byte for byte, including their whitespace.
+docs/licences/*.txt -text -whitespace

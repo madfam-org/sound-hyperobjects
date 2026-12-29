@@ -1,0 +1,27 @@
+# Crash cymbal · ff · A / Platillo de choque · ff · A
+
+[Open in Vibes](https://vibes-lab.madfam.io/#vsco-crash-ff-a-2c25cd1) · [Graph](../sound.graph.json) · [Manifest](../project.json)
+
+The model starts at 251.114 Hz. The strongest of its 12 modes is near 3423.86 Hz
+and takes an estimated 1.5719 s to fall 60 dB. Try [Bronze bowl](../../bronze-bowl/docs/README.md)
+at the same frequency. Listen for the balance between noise and tone. The
+preview mixes in 82.3% filtered noise here and 1.8% in the comparison.
+
+El modelo comienza en 251.114 Hz. El modo de mayor amplitud está cerca de 3423.86 Hz
+y tarda aproximadamente 1.5719 s en caer 60 dB. Prueba [Cuenco de bronce](../../bronze-bowl/docs/README.md)
+a la misma frecuencia. Compara el ruido filtrado de este modelo (82.3%)
+con el del otro (1.8%).
+
+## Source / Origen
+
+[VSCO 2 CE · 2c25cd11c6f8d8c1dbec501fd1c693aa6739c1fa](https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Percussion/cymbal-crash1_ff_rr1.wav) by Versilian Studios / Sam Gossner, Ivy Audio / Simon Dalzell · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+[VSCO 2 Community Edition](https://versilian-studios.com/vsco-community/). Sample editing by Elan Hickler / Soundemote.
+
+Analysis uses frames [0, 176400) at 44100 Hz.
+The [method](../../docs/importer/README.md) produces a simulation from a short excerpt.
+La simulación resume un fragmento del audio original. No contiene la grabación.
+
+WAV SHA-256 `3b848fe459fcb398a78d77fe6c3f78e6b693bedeaeecbd029eeff6799452b98f`
+
+[MIT graph](../../LICENSE) · [Attribution and source terms](../../NOTICE.md)

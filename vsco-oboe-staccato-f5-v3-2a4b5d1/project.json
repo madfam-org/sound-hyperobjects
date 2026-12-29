@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-oboe-staccato-f5-v3-2a4b5d1",
+  "version": "0.1.0",
+  "name": {
+    "en": "Oboe staccato · F5 v3",
+    "es": "Oboe staccato · F5 v3"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Woodwinds/Oboe/Stacc/Oboe_Stacc_F5_v3_rr1_Main.wav). 8 peaks from frames 0 to 25043 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

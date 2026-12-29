@@ -10,6 +10,13 @@ study cannot be marked as a measured instrument. Sharing a reference with
 a geometry cartridge leaves the geometry's licence intact. Keep individual
 recordings, scores and musical arrangements out of this repository.
 
+For recording-based models, preserve the recording's creator, terms,
+source digest, upstream revision, transformation and dataset credits with
+the graph. The [importer](docs/importer/README.md) admits reviewed CC0
+single sounds and checks the upstream attribution before analysis. Preserve
+the independent CC BY notice for FSD50K curation. Keep recordings outside
+the repository even when their terms allow redistribution.
+
 Maintainers can review proposals now. Third-party contributions await a
 contribution sign-off decision before merge.
 

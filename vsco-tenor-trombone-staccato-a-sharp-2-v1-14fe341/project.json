@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-tenor-trombone-staccato-a-sharp-2-v1-14fe341",
+  "version": "0.1.0",
+  "name": {
+    "en": "Tenor trombone staccato · A#2 v1",
+    "es": "Trombón tenor staccato · A#2 v1"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v1_rr1.wav). 9 peaks from frames 0 to 49087 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}
