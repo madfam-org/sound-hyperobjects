@@ -1,4 +1,4 @@
-"""A short-window spectral sketch. No sample sequence, phase or melody is stored."""
+"""Decode PCM and derive the compact modal projection for frequency probes."""
 import io
 import math
 import wave
@@ -8,7 +8,7 @@ import numpy as np
 METHOD = "modal-sketch-v1"
 
 
-def pcm(raw):
+def decode(raw):
     """Decode little-endian PCM, including 24-bit recordings, at native sample rate."""
     with wave.open(io.BytesIO(raw)) as wav:
         channels, width, rate, count = wav.getparams()[:4]
@@ -27,8 +27,13 @@ def pcm(raw):
         samples = np.frombuffer(buf, '<i' + str(width))
     else:
         raise ValueError("expected 8, 16, 24 or 32 bit PCM")
-    mono = samples.astype(np.float64).reshape(-1, channels).mean(axis=1)
-    return mono / (1 << (width * 8 - 1)), rate, channels
+    audio = samples.astype(np.float64).reshape(-1, channels) / (1 << (width * 8 - 1))
+    return audio, rate
+
+
+def pcm(raw):
+    audio, rate = decode(raw)
+    return audio.mean(axis=1), rate, audio.shape[1]
 
 
 def bound(n, low, high, digits=4):

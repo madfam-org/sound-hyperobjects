@@ -3,7 +3,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from hyperobjects_sound import catalog, response
+from hyperobjects_sound import iter_catalog, response
 
 FAMILIES = ("instruments", "nature", "voices", "animals")
 RANGES = {
@@ -31,7 +31,7 @@ def check_preview(study, notes):
     # Every default mode stays inside the preview's passband over the entire sweep.
     hz = settings["hz"]
     for drive in (hz, hz * settings["end_ratio"]):
-        modes = response(study, drive)["modes"]
+        modes = response({k: v for k, v in study.items() if k != "graph"}, drive)["modes"]
         assert len(modes) == len(study["modes"]), slug
         assert all(20 <= mode["hz"] <= 20000 for mode in modes), slug
     assert f"{hz} Hz" in notes, slug
@@ -41,12 +41,16 @@ def check_preview(study, notes):
 def check():
     root = Path(__file__).resolve().parents[1]
     assert json.loads((root / "graph-waiting.json").read_bytes()) == {"waiting": []}
-    sounds = {s["slug"]: s for s in catalog(root)}
+    # Each native graph is validated by iter_catalog. Keep the compact modal
+    # projection for the repeated frequency probes and the final twin checks.
+    sounds = {path.parent.name: None for path in root.glob("*/sound.graph.json")}
     families = Counter()
     spectra = set()
     index = (root / "README.md").read_text()
     directory = (root / "docs/CATALOGUE.md").read_text()
-    for slug, study in sounds.items():
+    for study in iter_catalog(root):
+        slug = study["slug"]
+        sounds[slug] = {k: v for k, v in study.items() if k != "graph"}
         assert study["licence"] == "MIT", slug
         meta = study["graph"]["meta"]
         assert meta["licence"] == "MIT"
@@ -69,7 +73,7 @@ def check():
             families["instruments"] += 1
         length = 650 if study["excitation"]["role"] == "string" else None
         for hz in (1, 82.41, 220, 440, 20000):
-            modes = response(study, hz, length)["modes"]
+            modes = response(sounds[slug], hz, length)["modes"]
             assert modes[0]["hz"] == hz
             assert all(0 < m["hz"] < 24000 for m in modes)
             assert abs(sum(m["gain"] for m in modes) - 0.9) < 1e-9

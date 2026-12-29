@@ -1,12 +1,12 @@
 {
   "contract": "sound.complex.v1",
   "slug": "vsco-flute-sustain-c6-v1-8b69c3c",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "name": {
     "en": "Flute sustain · C6 v1",
     "es": "Flauta sostenido · C6 v1"
   },
   "licence": "MIT",
-  "basis": "Spectral model from VSCO 2 CE (Woodwinds/Flute/susNV/LDFlute_susNV_C6_v1_1.wav). 3 peaks from frames 0 to 176400 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "basis": "Spectral model from VSCO 2 CE (Woodwinds/Flute/susNV/LDFlute_susNV_C6_v1_1.wav). 3 peaks from frames 0 to 176400 at 44100 Hz. The lowest retained peak sets the reference. Moving oscillators, short transients, noise bands and a shared level contour approximate the excerpt independently. The reference need not be a musical pitch.",
   "graph_file": "sound.graph.json"
 }

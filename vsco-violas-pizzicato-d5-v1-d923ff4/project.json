@@ -1,12 +1,12 @@
 {
   "contract": "sound.complex.v1",
   "slug": "vsco-violas-pizzicato-d5-v1-d923ff4",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "name": {
     "en": "Violas pizzicato · D5 v1",
     "es": "Violas pizzicato · D5 v1"
   },
   "licence": "MIT",
-  "basis": "Spectral model from VSCO 2 CE (Strings/Viola Section/pizz/ViolaEns_pizz_D5_v1_rr1.wav). 12 peaks from frames 0 to 17656 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "basis": "Spectral model from VSCO 2 CE (Strings/Viola Section/pizz/ViolaEns_pizz_D5_v1_rr1.wav). 12 peaks from frames 0 to 17656 at 44100 Hz. The lowest retained peak sets the reference. Moving oscillators, short transients, noise bands and a shared level contour approximate the excerpt independently. The reference need not be a musical pitch.",
   "graph_file": "sound.graph.json"
 }

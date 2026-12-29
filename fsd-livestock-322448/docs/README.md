@@ -4,13 +4,15 @@
 
 The model starts at 306.598 Hz. The strongest of its 12 modes is near 765.17 Hz
 and takes an estimated 8 s to fall 60 dB. Try [Warbler call](../../warbler-call/docs/README.md)
-at the same frequency. Listen for the balance between noise and tone. The
-preview mixes in 9.2% filtered noise here and 2.5% in the comparison.
+at the same frequency. The compact probe estimates 9.2% noise here and
+2.5% in the comparison. The full graph generates moving tones, transients
+and noise across 48 bands, following the dynamics of the excerpt.
 
 El modelo comienza en 306.598 Hz. El modo de mayor amplitud está cerca de 765.17 Hz
 y tarda aproximadamente 8 s en caer 60 dB. Prueba [Canto de reinita](../../warbler-call/docs/README.md)
-a la misma frecuencia. Compara el ruido filtrado de este modelo (9.2%)
-con el del otro (2.5%).
+a la misma frecuencia. Compara el ruido estimado por la sonda de este modelo
+(9.2%) con el del otro (2.5%). El grafo completo genera tonos variables,
+transitorios y ruido en 48 bandas con la dinámica del fragmento.
 
 ## Source / Origen
 

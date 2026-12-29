@@ -1,12 +1,12 @@
 {
   "contract": "sound.complex.v1",
   "slug": "vsco-flute-vibrato-c3-v1-5022031",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "name": {
     "en": "Flute vibrato · C3 v1",
     "es": "Flauta vibrato · C3 v1"
   },
   "licence": "MIT",
-  "basis": "Spectral model from VSCO 2 CE (Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav). 11 peaks from frames 34398 to 210798 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "basis": "Spectral model from VSCO 2 CE (Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav). 11 peaks from frames 34398 to 210798 at 44100 Hz. The lowest retained peak sets the reference. Moving oscillators, short transients, noise bands and a shared level contour approximate the excerpt independently. The reference need not be a musical pitch.",
   "graph_file": "sound.graph.json"
 }

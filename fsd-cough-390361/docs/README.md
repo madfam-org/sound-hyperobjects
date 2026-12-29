@@ -4,13 +4,15 @@
 
 The model starts at 133.317 Hz. The strongest of its 12 modes is near 203.89 Hz
 and takes an estimated 0.3144 s to fall 60 dB. Try [Open vowel · ah](../../open-vowel/docs/README.md)
-at the same frequency. Listen for the balance between noise and tone. The
-preview mixes in 25.5% filtered noise here and 3.5% in the comparison.
+at the same frequency. The compact probe estimates 25.5% noise here and
+3.5% in the comparison. The full graph generates moving tones, transients
+and noise across 48 bands, following the dynamics of the excerpt.
 
 El modelo comienza en 133.317 Hz. El modo de mayor amplitud está cerca de 203.89 Hz
 y tarda aproximadamente 0.3144 s en caer 60 dB. Prueba [Vocal abierta · a](../../open-vowel/docs/README.md)
-a la misma frecuencia. Compara el ruido filtrado de este modelo (25.5%)
-con el del otro (3.5%).
+a la misma frecuencia. Compara el ruido estimado por la sonda de este modelo
+(25.5%) con el del otro (3.5%). El grafo completo genera tonos variables,
+transitorios y ruido en 48 bandas con la dinámica del fragmento.
 
 ## Source / Origen
 

@@ -67,12 +67,38 @@ outside the repository.
    around each peak, assuming a single exponential. The conversion multiplies
    the span by log(1,000,000) / log(9). Clamp results to 0.06–8 seconds.
    Attack follows the rise from 5.5% to 70% of peak block amplitude.
-5. Use spectral flatness as a bounded noise mix and the active span for
-   preview duration. No extra sweep or pulse is added. The `decay` multiplier
-   stays at one. A single short synthetic preview cannot reproduce the
-   timing, room acoustics, words or identity of the source.
+5. The compact projection keeps a spectral-flatness estimate and an active
+   duration for modal previews. Each new graph preserves this projection and
+   adds a connected, time-varying synthesis output.
 
-The analysis settings are part of each graph's `meta.provenance`. Each
-graph stores only modal parameters and provenance. The source links, licence
-evidence and dataset attribution travel with the exported graph.
-See [source terms](../../NOTICE.md).
+## How sinusoidal-noise-v1 fits the same interval
+
+1. Keep channels separate. Center each channel in the selected interval and
+   scale both by one factor for a peak of 0.8. The current recipe accepts
+   mono or stereo at 44,100 Hz for up to four seconds.
+2. Use centered, overlapping Hann windows with a quarter-window hop. Select
+   local spectral maxima across the channels, interpolate frequency to
+   tenths of a Hz and fit complex amplitude against a five-bin Hann lobe.
+   Quantize each channel to quarter dB and 1/512 cycle phase. The steady
+   layer accounts for the modal resonator's tuning, gain and decay.
+3. Predict the quantized oscillators before fitting the next layer against
+   what remains. The windows shrink from 2,048 to 512 to 128 samples with
+   caps of 40, 20 and 7 oscillators. The first two retain up to 18 and 8
+   significant peaks before a stricter energy test. The transient branch
+   stores only active events. A frame-relative −48 dB power threshold and
+   an absolute noise floor apply to every layer.
+4. Reduce the remainder to 48 band powers at 1,024 samples and, for stereo,
+   one signed interchannel coherence per band. Discard residual phase. The
+   renderer generates the texture from a declared seed. Encode an unsigned,
+   shared RMS contour per 32 samples, compensated for the graph's attack.
+5. Write the five layers and their connections to the modal probe in the
+   graph. Update the source-to-graph digest only during a reviewed version
+   change. No samples, inverse transforms or external file references are
+   needed for playback. The public provenance remains in `meta`.
+
+The [control specification](https://github.com/madfam-org/hyperobjects-spec/blob/main/docs/SOUND_COMPLEXES.md)
+describes the field encoding and an independent renderer. The result simulates
+a particular interval, with simplified transients and newly generated noise.
+A recording can contain incidental sounds, distortion or multiple sources.
+The study label and reference frequency do not identify a speaker, an exact
+pitch or the physical dimensions of an object. See [source terms](../../NOTICE.md).

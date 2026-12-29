@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install the shared validator
-        run: python -m pip install "hyperobjects-spec @ git+https://github.com/madfam-org/hyperobjects-spec.git@13f2b6e46640b9f101c7b40cc47814084f3d105d"
+        run: python -m pip install "hyperobjects-spec @ git+https://github.com/madfam-org/hyperobjects-spec.git@0144399f9c464252ab25a39deb36693c28b5e7ca"
       - name: Audit the source lock and test the importer without downloading recordings
         run: |
           python -m pip install numpy==1.26.4

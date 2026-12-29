@@ -7,8 +7,9 @@ import wave
 
 import numpy as np
 
-from analysis import extract, pcm
+from analysis import decode, extract, pcm
 from sources import ROOT, check_credit, check_source, provenance, read_lock, verify_audio
+from synthesis import fields, fit
 
 
 def fixture(samples, width):
@@ -21,6 +22,44 @@ def fixture(samples, width):
 
 
 class TestImport(unittest.TestCase):
+    def test_stereo_fit_is_deterministic_and_keeps_the_chosen_interval(self):
+        t = np.arange(9121)/44100
+        phase = 2*np.pi*(280*t + 1700*t**2)
+        envelope = np.minimum(1, t*50)*np.exp(-4*t)
+        # Swept partials, an isolated impulse and an asymmetric stereo pair.
+        x = .45*envelope[:, None]*np.stack([np.sin(phase), np.sin(phase+.7)], axis=1)
+        x[4003:4006, 0] += .48
+        wav = io.BytesIO()
+        with wave.open(wav, 'wb') as w:
+            w.setparams((2, 2, 44100, 0, 'NONE', ''))
+            w.writeframes((x*32767).astype('<i2').tobytes())
+        raw = wav.getvalue()
+        self.assertEqual(decode(raw)[0].shape, (len(t), 2))
+        modes, attack, settings, a = extract(raw)
+        a.update(start_frame=83, end_frame=8922)
+        nodes = fit(raw, a, modes, settings['hz'], attack)
+        self.assertEqual(nodes, fit(raw, a, modes, settings['hz'], attack))
+        long, short, bursts, bands, contour, end = nodes
+        n = a['end_frame']-a['start_frame']
+        self.assertEqual(contour['params']['samples'], n)
+        self.assertEqual(len(contour['params']['levels']), 2*((n+31)//32))
+        self.assertTrue(all(len(r) == 144 for r in bands['params']['rows']))
+        for node, limit in ((long, 40), (short, 20)):
+            self.assertTrue(all(len(row) % 9 == 0 and len(row) <= 9*limit
+                                for row in node['params']['rows']))
+        self.assertTrue(bursts['params']['events'])
+        self.assertEqual(end['inputs']['attacks'], bursts['id'])
+        self.assertEqual(end['params']['reference_hz'], settings['hz'])
+
+    def test_reject_unrepresentable_controls_and_unapproved_rates(self):
+        for value in [-1, 64]:
+            with self.assertRaises(ValueError):
+                fields([value], 1)
+        raw = fixture(np.sin(np.arange(4800)/10), 2)
+        modes, attack, settings, a = extract(raw)
+        with self.assertRaisesRegex(ValueError, '44100'):
+            fit(raw, a, modes, settings['hz'], attack)
+
     def test_locked_provenance_replays_byte_for_byte(self):
         rows = read_lock().values()
         for library in ('FSD50K', 'VSCO 2 CE'):
