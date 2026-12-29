@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "rounded-vowel",
+  "version": "0.1.0",
+  "name": {
+    "en": "Rounded vowel · oo",
+    "es": "Vocal redondeada · u"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A deep second harmonic and a narrower fifth-harmonic peak suggest a rounded vowel at the same drive as the open study. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

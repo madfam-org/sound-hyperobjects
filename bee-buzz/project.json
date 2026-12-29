@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "bee-buzz",
+  "version": "0.1.0",
+  "name": {
+    "en": "Bee buzz",
+    "es": "Zumbido de abeja"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A near-unison pair and a stack of harmonics create a drifting buzz. The pitch contour is a listening cue only. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "bamboo-flute",
+  "version": "0.1.0",
+  "name": {
+    "en": "Bamboo flute",
+    "es": "Flauta de bambú"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A gradual onset and soft air noise frame a strong fundamental with a small rise in pitch. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

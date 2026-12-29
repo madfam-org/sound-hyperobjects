@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "soft-whisper",
+  "version": "0.1.0",
+  "name": {
+    "en": "Soft whisper",
+    "es": "Susurro suave"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. Mostly noise in high, uneven bands suggests an unvoiced breath without words or a speaker identity. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "cat-purr",
+  "version": "0.1.0",
+  "name": {
+    "en": "Cat purr",
+    "es": "Ronroneo de gato"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A deep regular pulse shapes a low, grainy cluster. The chosen rhythm evokes a purr without tracing an individual animal. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

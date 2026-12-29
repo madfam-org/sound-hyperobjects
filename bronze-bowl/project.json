@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "bronze-bowl",
+  "version": "0.1.0",
+  "name": {
+    "en": "Bronze bowl",
+    "es": "Cuenco de bronce"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. Two closely spaced low modes beat against one another as the higher metallic modes fade. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "distant-thunder",
+  "version": "0.1.0",
+  "name": {
+    "en": "Distant thunder",
+    "es": "Trueno lejano"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. Staggered low resonances, a falling drive and a fading noise burst sketch a distant rumble. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

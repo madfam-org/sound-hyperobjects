@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "cricket-trill",
+  "version": "0.1.0",
+  "name": {
+    "en": "Cricket trill",
+    "es": "Trino de grillo"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A narrow high band pulses deeply to suggest the repeated rasp of a cricket. The pulse pattern is invented. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

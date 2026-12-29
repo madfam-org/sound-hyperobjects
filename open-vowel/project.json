@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "open-vowel",
+  "version": "0.1.0",
+  "name": {
+    "en": "Open vowel · ah",
+    "es": "Vocal abierta · a"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. Two groups of harmonics centred near the fifth and eighth suggest an open vowel with a relaxed ending. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

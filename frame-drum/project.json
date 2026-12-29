@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "frame-drum",
+  "version": "0.1.0",
+  "name": {
+    "en": "Frame drum",
+    "es": "Pandero de marco"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. The low mode falls gently in pitch behind a brief, noisy hand strike. Uneven spacing suggests a stretched skin. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "wooden-block",
+  "version": "0.1.0",
+  "name": {
+    "en": "Woodblock",
+    "es": "Caja china"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A short cluster of hollow upper resonances gives the knock a dry edge over a single dominant pitch. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

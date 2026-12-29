@@ -1,11 +1,23 @@
 # Sound Hyperobjects Full LLM Context
 
-Generated: 2026-12-28
+## Collection
 
-## Purpose
+The [index](README.md#browse-the-collection) groups 32 original MIT simulations
+into instruments, nature, voices and animals. Each cartridge includes a
+`project.json` manifest with the origin of its estimates, a native
+`sound.graph.json` graph and bilingual listening notes under `docs/`.
+Keep recordings, scores, geometry and generated banks outside the cartridges.
 
-This file gives LLM agents a stable, tool-agnostic map for working in this
-repository without depending on vendor-specific instruction files.
+The two plucks can be paired with a fretted neck. Struck tine requires a
+pitched tine for a bank. The 29 independent studies take a frequency in Hz
+through `excite` and carry browser preview settings under `meta.study`.
+They have role `probe` and contribute no instrument targets.
+
+[Vibes](https://vibes.madfam.io/) introduces the collection. Its
+[lab](https://vibes-lab.madfam.io/) hosts technical previews and a read-only
+API. [Nuit One](https://nuit.one/) handles musical playback and practice.
+Use the [authoring guide](README.md#author-a-cartridge), `ho-sound check .`,
+the native graph census and `.github/check_studies.py` when adding a study.
 
 ## Canonical instruction order
 

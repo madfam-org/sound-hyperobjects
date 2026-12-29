@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "nasal-hum",
+  "version": "0.1.0",
+  "name": {
+    "en": "Closed-mouth hum",
+    "es": "Tarareo con la boca cerrada"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A strong low tone, weak middle bands and gentle amplitude motion suggest a closed-mouth hum. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "pine-wind",
+  "version": "0.1.0",
+  "name": {
+    "en": "Wind in pines",
+    "es": "Viento entre pinos"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. Broad, uneven bands of mostly filtered noise pulse slowly to suggest wind moving through needles. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

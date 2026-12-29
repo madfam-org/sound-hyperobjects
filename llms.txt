@@ -1,6 +1,9 @@
 # Sound Hyperobjects
 
-Compact LLM context index for this repository.
+Original MIT sound graphs for instruments, nature, voices and animals.
+The [collection index](README.md#browse-the-collection) links to English and
+Spanish listening notes. [Vibes](https://vibes.madfam.io/) introduces the
+collection. The [lab](https://vibes-lab.madfam.io/) serves simulations.
 
 ## Read first
 

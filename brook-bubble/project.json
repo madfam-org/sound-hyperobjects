@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "brook-bubble",
+  "version": "0.1.0",
+  "name": {
+    "en": "Brook bubble",
+    "es": "Burbuja de arroyo"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A quick upward sweep and fast loss of upper modes sketch a bubble surfacing in a stream. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

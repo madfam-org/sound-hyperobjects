@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "lip-trill",
+  "version": "0.1.0",
+  "name": {
+    "en": "Lip trill",
+    "es": "Trino de labios"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A rapid, deep amplitude pulse breaks up a rising buzz to sketch fluttering lips. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "falsetto-glide",
+  "version": "0.1.0",
+  "name": {
+    "en": "Falsetto glide",
+    "es": "Deslizamiento en falsete"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A smooth ascending drive and sparse upper harmonics suggest a light high register without imitating a singer. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

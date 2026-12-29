@@ -1,0 +1,127 @@
+{
+  "version": "1.2.0",
+  "kernel": "sound",
+  "units": "mm",
+  "nodes": [
+    {
+      "id": "input",
+      "type": "drive"
+    },
+    {
+      "id": "contact",
+      "type": "excite",
+      "inputs": {
+        "drive": "input"
+      }
+    },
+    {
+      "id": "partials",
+      "type": "partials",
+      "params": {
+        "modes": [
+          {
+            "ratio": 1,
+            "gain": 0.79,
+            "t60_s": 6.96
+          },
+          {
+            "ratio": 1.72,
+            "gain": 0.95,
+            "t60_s": 6.23
+          },
+          {
+            "ratio": 2.63,
+            "gain": 1,
+            "t60_s": 5.57
+          },
+          {
+            "ratio": 4.11,
+            "gain": 0.86,
+            "t60_s": 5.14
+          },
+          {
+            "ratio": 6.53,
+            "gain": 0.71,
+            "t60_s": 4.7
+          },
+          {
+            "ratio": 10.7,
+            "gain": 0.63,
+            "t60_s": 4.51
+          },
+          {
+            "ratio": 16.7,
+            "gain": 0.54,
+            "t60_s": 4.24
+          },
+          {
+            "ratio": 27.6,
+            "gain": 0.47,
+            "t60_s": 3.87
+          },
+          {
+            "ratio": 45.2,
+            "gain": 0.28,
+            "t60_s": 3.18
+          },
+          {
+            "ratio": 71.9,
+            "gain": 0.16,
+            "t60_s": 2.47
+          }
+        ]
+      }
+    },
+    {
+      "id": "damping",
+      "type": "decay",
+      "inputs": {
+        "modes": "partials"
+      },
+      "params": {
+        "factor": 1
+      }
+    },
+    {
+      "id": "body",
+      "type": "resonate",
+      "inputs": {
+        "excitation": "contact",
+        "modes": "damping"
+      }
+    },
+    {
+      "id": "output",
+      "type": "envelope",
+      "inputs": {
+        "spectrum": "body"
+      },
+      "params": {
+        "attack_ms": 41
+      }
+    }
+  ],
+  "outputs": {
+    "voice": "output"
+  },
+  "meta": {
+    "licence": "MIT",
+    "notice": "MIT License\n\nCopyright (c) 2026 Innovaciones MADFAM S.A.S. de C.V.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "study": {
+      "family": "nature",
+      "hz": 108,
+      "tags": [
+        "ocean",
+        "wave",
+        "surf",
+        "water",
+        "foam"
+      ],
+      "duration_s": 3.8,
+      "end_ratio": 0.62,
+      "noise": 0.94,
+      "pulse_hz": 0.58,
+      "depth": 0.45
+    }
+  }
+}

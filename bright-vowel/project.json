@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "bright-vowel",
+  "version": "0.1.0",
+  "name": {
+    "en": "Bright vowel · ee",
+    "es": "Vocal cerrada · i"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A gap between the low harmonics and a bright upper group suggests a narrow, forward vowel. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

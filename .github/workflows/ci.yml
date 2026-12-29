@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install the shared validator
-        run: python -m pip install "hyperobjects-spec @ git+https://github.com/madfam-org/hyperobjects-spec.git@3a760da764eab7020aa346f58b0654ca014a7141"
+        run: python -m pip install "hyperobjects-spec @ git+https://github.com/madfam-org/hyperobjects-spec.git@13f2b6e46640b9f101c7b40cc47814084f3d105d"
       - name: Compile all cartridges and check every voice
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
