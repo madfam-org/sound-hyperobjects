@@ -7,6 +7,7 @@ import subprocess
 import zipfile
 import zlib
 from pathlib import Path
+from typing import NamedTuple
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -19,6 +20,25 @@ CC0 = 'https://creativecommons.org/publicdomain/zero/1.0/'
 CCBY = 'https://creativecommons.org/licenses/by/4.0/'
 CREDITS = 'Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font and Xavier Serra'
 VSCO_CREDIT = 'Versilian Studios / Sam Gossner, Ivy Audio / Simon Dalzell'
+# A small, shared set of noise realizations. A review can select one without
+# changing the measured band powers, coherence, or any oscillator.
+TEXTURE_SEEDS = (9374, 18043, 28127, 41047, 63521)
+
+
+class Calibration(NamedTuple):
+    """Importer settings for reproducing a reviewed graph from its source lock."""
+    pursuit: bool
+    short_floor: float
+    passes: int
+    momentum: float
+
+
+CALIBRATIONS = {
+    'joint-v1': Calibration(False, .4, 18, .70),
+    'pursuit-v1': Calibration(True, .4, 18, .70),
+    'joint-v2': Calibration(False, .2, 38, .82),
+    'pursuit-v2': Calibration(True, .2, 38, .82),
+}
 LICENCES = {
     'CC0-1.0.txt': '36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673',
     'CC-BY-4.0.txt': 'd557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744',
@@ -36,6 +56,15 @@ def require(condition, message):
 
 
 def check_source(row):
+    if 'calibration' in row:
+        require(isinstance(row['calibration'], str) and row['calibration'] in CALIBRATIONS,
+                'unknown calibration')
+    if 'texture_seed' in row:
+        require('calibration' in row and type(row['texture_seed']) is int
+                and row['texture_seed'] in TEXTURE_SEEDS[1:], 'unknown texture seed')
+    if 'high_band_compensation' in row:
+        require('calibration' in row and row['high_band_compensation'] is True,
+                'unknown high band compensation')
     p, slug = row['provenance'], row['slug']
     require(re.fullmatch('[a-z][a-z0-9]*(-[a-z0-9]+)*', slug) and len(slug) <= 80, 'slug')
     require(p['licence'] == 'CC0-1.0' and re.fullmatch('[a-f0-9]{64}', p['sha256']), slug)

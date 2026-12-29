@@ -1866,8 +1866,13 @@
       "params": {
         "gain_db": 0,
         "events": [
-          "1M018dUxWVhi",
-          "1MBLtiquol0AbsOyg1n24qaap7Tjda"
+          "1Ld1GmZE6VOV",
+          "1M018dVi1VqM",
+          "1M11fwWjrWTb",
+          "1M3185UaAViD",
+          "1M6181WCnXSk",
+          "1MANZBR_HQN1WpBSV1SdJbsETuKS09",
+          "1MBLtitn4luFbsOsbDpYSqaaq7OjlY6kUnKdt09"
         ]
       }
     },
@@ -1875,7 +1880,7 @@
       "id": "texture",
       "type": "noise_bands",
       "params": {
-        "seed": 9374,
+        "seed": 41047,
         "gain_db": 0,
         "rows": [
           "qqrstvx-ywvvwxy-__-xwwxz__wxxtzwuzsttuvvwxxyyzzzpqrstuvxy-_____zwtssstvx__zz_wy_-_u-y-__________0000001AMMH91Lty-paXZdirzR1301D3223ED65220110000",
@@ -2562,15 +2567,15 @@
           "v_-___tpsu-____-_y-_wx_y_____vw__wwzwyw_z_______y_____vrruy____-xwwyzx_y___zxtw__---yy-_________xvozv-yzwcO2zpl-Q0E9XQ1B171BttShdGYZZbpXUOaYWSSX",
           "sssv_xwtqqsw____zuvywwyz_____wx_yww-vyx_x_______-x--__zvssw_____-y_yyyxy____zv-_-z_-zz__-_______jXlt9-xxsjQO80xTk6-mPE55M6QiroeqsTVZXZWZSTaORTSL",
           "sspswy_ywsprtuuvusu_w-z-______y_zzx-wxx_z_______zttw____-wx__zxvvuvz-_zx_____--_xw______-_______9XqvzzyygrnG0JOA46PU5B00A7FJQgZSndTcZaObTLQQTQWU",
-          "uurtz____wswtrsvvwywxyy-____z_yyzywyxyw_y_______ttuu______y__-sqruwx__xw________zy__--__-_______y-oxoky0ovzJKzpM08JO9023OQXIEbkHTUUYSWWefKKdUVaZ",
-          "zwyy-____wvz_ut__y-_-_z_____w__ywxv_wyx_y_______oswxz_____ww_yqqyvx___-y__________-zzy__-_______i1Mzxik-HYnmkbuXtRjumvDAvrSM4LkNHHWWUbPjdWPSSVWT",
-          "_wuv_____yw-_wvwyxxz_-wyy-__w_-_xxw_zx-_x_______mpyz_____zvx_vqqssu___xvwy_______zyx-y__________5ml-nHs-2FYgkGTYZlpl1vktzrSN3cCJAGfaaWDbdTPJWRTW",
-          "tvuuy_____--__z_z_xx_ytt-_____w_zwxzzy-_x_______nsty_____-wz_xuuuuvz__vu_-____z__wxx-z__________kzzyQDxyzBlZ57eDmT--Botxxvcd7jWHHEdaMPKdaPaMYNXa",
-          "vyxyz__z_xuxwyxx_-vuwzurv_____w__yzyywx_x_______pyww___y-yw_yy___yxuxzxtx_z___x__xzyzz-_________z2qpwr--pq-uuj-61k---zyyyeaHDgrUJOVNUKajfOYQSRfY",
-          "pstxzzzwwtqru_xwzzwvwusru_____-_zx-yzvy_x_______nvtvzzzwxxttux__zywvuutuwyxy_-z_zyzz_yz_--______yyxz-zz-w--zzyhxv----zxy-gHYcqwlTSWflRljeioomont",
-          "qsvz___zvtstvyzz_____xvvx_______zy_z_x--yzz--___psvz___-xvuvx-_______wwz_-___y__wzz-_yyyyxyzzz-----zz-z------zy--z-zyvspreelRlhtfhbtwjstruxxxywz",
-          "-_______________________________________________-_______________________________________________---yI-------zvvz-zvtqleTDJtbJYRqurewzxxxwxzyzzyz",
-          "________________________________________________________________________________________________999AABBBCCCDDDDDDDCCCCCBBA864210023Akpsw-ywzvywv"
+          "uurtz____wswtrsvvwywxyy-____z_yyzywyxyw_y_______ttuu______y__zsqruwx__xw________zy__--__-_______y-pxkmv5xtzMIzpN08JNB024NPWIEbkHTUUYSWWefKKdUVaZ",
+          "zwzx_____ww-_vt_____-_-_____w__ywxv_wyx_y_______ptzvw__zzxx_-_rqwy-_z-_w__________-zzy__-_______k3Kux0HUXpzzh-vj0Xy6tOfFIxRM4KkNHHWWUbPjdWPSSVWT",
+          "_wuvz_____z__yvx-zz-__wxx-__w_-_xxw_zx-_x_______mpwvxz_yx_xxxvrrvuvxzyvux-_______zyx-y__________5ouvTEIMfzrt16UcivyuPXrzwvYP3cCJAGfaaWDbdTPJWRTW",
+          "twuuy______-z_z_z_yx_yttz_____w_zwxzzy-_x_______osty_____-xy-vuvvvvy__uu______z__wxx-z__________jzz-4qm-1gtc96dDpRy-0Wszvwhd7jWHHEdaMPKdaPaMYNXa",
+          "vzyx_-_zxyxzyvx__ywvx-urw_____w__yzyywx_x_______pxww___yxw-__x_-y-zvxzxux_z___x__xzyzz-_________w5qozryywu-nsrn6enz---xyyiJJCgrUJOVNUKajfOYQSRfY",
+          "ruwz-z-xx_zxvvz--x_xuussx-____-_zw-yzvy_y_______o-vwz--wvy__zwyzxy_yuuuwz_xy_-z_zyzz_yz_________xyusyxxzznQy-wiaz--z--ywyELZhqwoSSXgmSlhaTgfWbnu",
+          "ru-_-__--___zz__z-_-ywwx________-y_z_x-_z_______quz____-z___-z__-__-xvwz_____z__xzzz_yz-______-----bvx---xMp--xtxzzy-zue0FZlcjmxciduwksrieuterxz",
+          "-_______________________________________________-_______________________________________________---z-z----z----zyv0kzwrhOJgbWUXxttjxzyxvooyxnxz-",
+          "________________________________________________________________________________________________-----zzzzzzzyyyyxxxxwwvvvusqnlnrorvy--yuryyzzy-y"
         ]
       }
     },
@@ -2656,7 +2661,9 @@
           247
         ],
         "synthesis": "sinusoidal-noise-v1",
-        "refinement_passes": 7
+        "refinement_passes": 7,
+        "calibration": "joint-v1",
+        "joint_passes": 18
       },
       "licence_evidence": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/LICENSE",
       "credits": "Sample editing by Elan Hickler / Soundemote",

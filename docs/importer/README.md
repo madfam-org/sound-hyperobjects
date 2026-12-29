@@ -100,8 +100,75 @@ outside the repository.
    shared RMS contour per 32 samples, compensated for the graph's attack.
 6. Write the five layers and their connections to the modal probe in the
    graph. Update the source-to-graph digest only during a reviewed version
-   change. No samples, inverse transforms or external file references are
-   needed for playback. The public provenance remains in `meta`.
+   change. The model stores oscillator controls, noise statistics and
+   dynamics. Playback needs no source samples or external file references.
+   The public provenance remains in `meta`.
+
+### Joint calibration
+
+An optional `calibration` field in the source lock selects version 0.2.2.
+A row without this field replays the original 0.2.1 fit. All recipes use
+the same nodes, frequency limits, channel layout and renderer.
+
+The [locked settings](sources.py) admit quieter events in the short
+windows. The two thresholds below are fractions of window reference
+power. The oscillator caps still apply.
+
+| Calibration | 512 samples | 128 samples | Joint passes | Momentum | Search the remainder |
+| --- | ---: | ---: | ---: | ---: | --- |
+| `joint-v1` | 0.0176% | 0.0396% | 18 | 0.70 | No |
+| `pursuit-v1` | 0.0176% | 0.0396% | 18 | 0.70 | Yes |
+| `joint-v2` | 0.0088% | 0.0198% | 38 | 0.82 | No |
+| `pursuit-v2` | 0.0088% | 0.0198% | 38 | 0.82 | Yes |
+
+For either pursuit setting, each layer can spend its remaining slots on
+frequencies missed by the strongest peaks. Make a preliminary fit of
+up to 24, 12 or 4 peaks in each respective layer with four refinement
+passes. Search the remainder for local maxima away from those bins and
+their immediate neighbors. In each frame, use these new bins only when
+enough clear the original threshold to fill the remaining slots. Refine
+frequency positions from the layer input at these bins. Then run the same
+seven passes per layer. This is useful for irregular bursts such as
+crackling fire.
+
+Next predict the sum of all three layers. Each layer projects the same
+difference from the target onto its own fixed frequencies. Update the
+complex amplitudes by 0.49 times that projection plus the momentum times
+the preceding update. Choose the lowest summed squared error, including
+the starting point. Keep the update only if it still reduces error after
+level and phase quantization. Then fit the noise bands and contour as in
+steps 5 and 6. All this work happens in the importer.
+
+### Texture and review
+
+The default texture seed is 9374. A different noise pattern can preserve
+the timing or width of the original better at the same band powers and
+coherence. The optional `texture_seed` selects one of four other fixed
+patterns shared across the entire library. Only the graph's noise node
+needs this integer during playback.
+
+Randomized phase can weaken quiet high frequencies when the windows
+overlap. A reviewed `high_band_compensation` setting raises quiet levels
+in the eight bands starting at FFT bin 181 (7,795 Hz). A stored attenuation
+of 60 to 70.5 dB per bin is reduced by 1.5 dB. From 72 through 93 dB it
+is reduced by 3 dB. Active tones, stronger noise, lower bands, stereo
+coherence and silent codes are unchanged. The setting is recorded in the
+source lock and the graph's analysis metadata. The corrected band levels
+use the existing representation.
+
+The release compares complete renders against the same credited frames
+using the [Vibes listening audit](https://github.com/madfam-org/vibes/blob/main/docs/listening.md#fidelity-of-the-fitted-graphs).
+We select the joint version only when both spectral error and weighted
+band error decrease, and neither waveform nor envelope similarity falls.
+Stereo studies must also preserve or improve the interchannel similarity
+error. For upper-band compensation we also require lower absolute error
+in the 8–20 kHz power share, lower error in quiet mel bands, and lower
+weighted band error than the same fit without compensation. It must keep
+at least 90% of the spectral and waveform gains over 0.2.1. The quiet
+comparison uses reference magnitudes between 40 and 80 dB below the
+maximum, with an 80 dB floor for both signals. This selection happens
+once during review. The source lock records the decision so that playback
+and replay never need a scoring service.
 
 The [control specification](https://github.com/madfam-org/hyperobjects-spec/blob/main/docs/SOUND_COMPLEXES.md)
 describes the field encoding and an independent renderer. The result simulates

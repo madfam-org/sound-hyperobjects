@@ -1832,7 +1832,7 @@
       "id": "texture",
       "type": "noise_bands",
       "params": {
-        "seed": 9374,
+        "seed": 63521,
         "gain_db": 0,
         "rows": [
           "qqponnmlmmnopqrsuyzvtttuvwy_vx_zzy-vxtvvwwxyyyz-oooonmlkjjklmmnopqqponoopqs_uu_z_-_-_wxyzzz_____136BJTbgknprsuvxzymloqsttuyIjyfbwwyyy-yyz-------",
@@ -2605,7 +2605,9 @@
           260
         ],
         "synthesis": "sinusoidal-noise-v1",
-        "refinement_passes": 7
+        "refinement_passes": 7,
+        "calibration": "joint-v1",
+        "joint_passes": 18
       },
       "licence_evidence": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/LICENSE",
       "credits": "Sample editing by Elan Hickler / Soundemote",

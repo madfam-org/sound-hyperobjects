@@ -25,10 +25,12 @@ models from the pinned sources. Geometry retains its own notice and licence.
 
 ## Listen from a single graph
 
-Each of the 1,127 version 0.2.1 studies adds moving tones, fast details,
+Each of the 1,127 recording-based studies adds moving tones, fast details,
 short bursts, stochastic texture and a loudness contour to the original
 frequency probe. The 12 connected nodes can reproduce the selected interval
 offline. The original recording is needed only to refit or compare it.
+Versions 0.2.1 and 0.2.2 use the same graph format. Version 0.2.2 refines
+the overlapping layers together where this improves the measured fit.
 
 Install the [shared sound pack](https://github.com/madfam-org/hyperobjects-spec/blob/main/docs/SOUND_COMPLEXES.md)
 with the base specification. Run this from the repository root, using a new
