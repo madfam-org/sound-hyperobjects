@@ -5,7 +5,7 @@ import time
 from pathlib import Path
 
 from analysis import extract
-from synthesis import METHOD, fit
+from synthesis import METHOD, PASSES, fit
 from sources import (LOCK, ROOT, METADATA, ZENODO, check_credit, check_source, metadata,
                      provenance, read_lock, request, require, retrieve, sha, verify_audio)
 
@@ -24,6 +24,7 @@ def render(row, raw):
     modes, attack, study, analysis = extract(raw)
     layers = fit(raw, analysis, modes, study['hz'], attack)
     analysis['synthesis'] = METHOD
+    analysis['refinement_passes'] = PASSES
     settings = dict(family=row['family'], tags=row['tags'], **study)
     graph = {
         'version': '1.2.0', 'kernel': 'sound', 'units': 'mm',
@@ -45,7 +46,7 @@ def render(row, raw):
              f"at {analysis['rate_hz']} Hz. The lowest retained peak sets the reference. "
              "Moving oscillators, short transients, noise bands and a shared level contour "
              "approximate the excerpt independently. The reference need not be a musical pitch.")
-    project = dict(contract='sound.complex.v1', slug=row['slug'], version='0.2.0', name=row['name'],
+    project = dict(contract='sound.complex.v1', slug=row['slug'], version='0.2.1', name=row['name'],
                    licence='MIT', basis=basis, graph_file='sound.graph.json')
     return {'project.json': encode(project), 'sound.graph.json': encode(graph),
             'docs/README.md': notes(row, graph).encode()}

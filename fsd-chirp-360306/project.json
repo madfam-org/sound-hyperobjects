@@ -1,7 +1,7 @@
 {
   "contract": "sound.complex.v1",
   "slug": "fsd-chirp-360306",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "name": {
     "en": "Chirp · 360306",
     "es": "Trino · 360306"

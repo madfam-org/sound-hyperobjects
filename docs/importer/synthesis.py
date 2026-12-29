@@ -13,6 +13,7 @@ DIGITS = np.frombuffer(b'0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrs
 BINS = [*range(1, 27), 29, 33, 38, 43, 49, 56, 64, 73, 83, 95, 108, 123, 140,
         159, 181, 206, 235, 267, 304, 347, 395, 450, 512]
 METHOD = 'sinusoidal-noise-v1'
+PASSES = 7
 
 
 def fields(numbers, width):
@@ -49,7 +50,51 @@ def resonance(f, t, modes, hz):
     return 1+bias
 
 
-def oscillators(x, n, limit, modes, hz, reference, minimum):
+def predictor(shape, n, row, center, nearest, length):
+    """Reuse the graph renderer's 11-bin Hann lobes throughout one layer fit."""
+    bins = nearest[:, None]+np.arange(-5, 6)
+    kernel = lobe(bins-center[:, None])
+    index = (row[:, None], np.minimum(abs(bins), n//2))
+    positive = bins > 0
+    window = np.hanning(n+1)[:-1]
+    spectrum = np.empty(shape, dtype=np.complex128)
+
+    def predict(coeff):
+        spectrum.fill(0)
+        for c in range(shape[1]):
+            lobes = coeff[:, c, None]*kernel
+            np.add.at(spectrum[:, c], index, np.where(positive, lobes, lobes.conj()))
+        spectrum[:, :, 0] = spectrum[:, :, -1] = 0
+        spectrum[:, :, 1::2] *= -1
+        frames = np.fft.irfft(spectrum, axis=-1) * (n/6) * window
+        # Frames four hops apart are disjoint. Add each group in one operation.
+        y = np.zeros((len(frames)*n//4+n, shape[1]))
+        for group in range(4):
+            block = frames[group::4].transpose(0, 2, 1).reshape(-1, shape[1])
+            start = group*n//4
+            y[start:start+len(block)] += block
+        return y[3*n//4:3*n//4+length]
+    return predict
+
+
+def refine(x, n, coeff, predict, project, passes):
+    """Correct amplitude and phase at fixed frequencies, across overlapping frames."""
+    if not len(coeff) or not passes:
+        return coeff
+    best, loss = coeff, np.inf
+    velocity = 0
+    for step in range(passes+1):
+        error = x-predict(coeff)
+        energy = np.sum(error*error)
+        if energy < loss:
+            best, loss = coeff, energy
+        if step < passes:
+            velocity = .55*velocity + 1.2*project(analyze(error, n))
+            coeff = coeff+velocity
+    return best
+
+
+def oscillators(x, n, limit, modes, hz, reference, minimum, *, passes=PASSES):
     s = analyze(x, n)
     s[:, :, 0] = s[:, :, -1] = 0
     power = (np.abs(s)**2).mean(axis=1)
@@ -64,7 +109,7 @@ def oscillators(x, n, limit, modes, hz, reference, minimum):
     signal = np.pad(np.mean(reference**2, axis=1), (3*n//4, n-1))
     windows = np.lib.stride_tricks.sliding_window_view(signal, n)[::n//4]
     total = (windows * np.hanning(n+1)[:-1]**2).sum(axis=1)*8/n
-    floor = total*(.0018 if n == 128 else .0008)
+    floor = total*(.00099 if n == 128 else .00044)
     power_at = np.take_along_axis(peaks, choices, axis=1)
     keep = (power_at > threshold[:, None]) & (
         (np.arange(limit) < minimum) | (power_at > floor[:, None]))
@@ -78,8 +123,15 @@ def oscillators(x, n, limit, modes, hz, reference, minimum):
     nearest = np.floor(center+.5).astype(int)
     bins = nearest[:, None]+np.arange(-2, 3)
     kernel = lobe(bins-center[:, None]) * ((bins > 0) & (bins < n//2))
-    values = s.transpose(0, 2, 1)[row[:, None], bins.clip(0, n//2)]
-    coeff = np.sum(values*kernel[:, :, None], axis=1) / np.sum(kernel**2, axis=1)[:, None]
+    index = (row[:, None], bins.clip(0, n//2))
+    weights = kernel/np.sum(kernel**2, axis=1)[:, None]
+
+    def project(spectrum):
+        values = spectrum.transpose(0, 2, 1)[index]
+        return np.sum(values*weights[:, :, None], axis=1)
+
+    predict = predictor(s.shape, n, row, center, nearest, len(x))
+    coeff = refine(x, n, project(s), predict, project, passes)
     color = resonance(f10/10, np.maximum(0, (row-1)*n/(4*RATE)), modes, hz)[:, None]
     # One quarter dB of attenuation, one 512th of a cycle. 511 is hard silence.
     level = np.rint(-80*np.log10(np.maximum(np.abs(coeff)/color, 1e-10))).clip(0, 511)
@@ -88,30 +140,15 @@ def oscillators(x, n, limit, modes, hz, reference, minimum):
     offsets = np.r_[0, np.bincount(row, minlength=len(s)).cumsum()]
     rows = [controls[i:j].tobytes().decode('ascii') for i, j in zip(offsets, offsets[1:])]
 
-    # Predict what the independent synthesizer will actually produce. Use the
-    # same compact 11-bin Hann kernel and fold negative bins by conjugation.
+    # Pass only the quantized prediction on to the next, shorter layer.
     z = np.where(level < 511, color*10**(-level/80), 0) * np.exp((2j*np.pi/512)*phase)
-    bins = nearest[:, None]+np.arange(-5, 6)
-    kernel = lobe(bins-center[:, None])
-    s.fill(0)
-    for c in range(x.shape[1]):
-        lobes = z[:, c, None]*kernel
-        np.add.at(s[:, c], (row[:, None], np.minimum(abs(bins), n//2)),
-                  np.where(bins > 0, lobes, lobes.conj()))
-    s[:, :, 0] = s[:, :, -1] = 0
-    s[:, :, 1::2] *= -1
-    frames = np.fft.irfft(s, axis=-1) * (n/6) * np.hanning(n+1)[:-1]
-    y = np.zeros((len(frames)*n//4+n, x.shape[1]))
-    for i, frame in enumerate(frames):
-        start = i*n//4
-        y[start:start+n] += frame.T
     if n == 128:
         indices = fields(np.arange(len(rows)), 3)
         events = [i.tobytes().decode('ascii')+r for i, r in zip(indices, rows) if r]
         controls = dict(gain_db=0, events=events)
     else:
         controls = dict(window=n, gain_db=0, rows=rows)
-    return controls, y[3*n//4:3*n//4+len(x)]
+    return controls, predict(z)
 
 
 def noise(x):

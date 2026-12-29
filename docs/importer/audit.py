@@ -26,7 +26,8 @@ def check():
                 a['end_frame']-a['start_frame'] <= 4*a['rate_hz'], slug)
         require(a['peak_bins'] == sorted(set(a['peak_bins'])), slug)
         require(len(graph['nodes'][2]['params']['modes']) == len(a['peak_bins']), slug)
-        require(a.get('synthesis') == 'sinusoidal-noise-v1' and a['rate_hz'] == 44100, slug)
+        require(a.get('synthesis') == 'sinusoidal-noise-v1' and a.get('refinement_passes') == 7
+                and a['rate_hz'] == 44100, slug)
         require([n['type'] for n in graph['nodes']] == [
             'drive', 'excite', 'partials', 'decay', 'resonate', 'envelope',
             'sinusoids', 'sinusoids', 'transients', 'noise_bands', 'contour', 'resynthesize',
@@ -36,7 +37,7 @@ def check():
                 and motion['channels'] == a['channels'], slug)
         study = graph['meta']['study']
         project = json.loads((file.parent/'project.json').read_bytes())
-        require(project['version'] == '0.2.0' and graph['outputs'] == {'voice': 'voice'}
+        require(project['version'] == '0.2.1' and graph['outputs'] == {'voice': 'voice'}
                 and graph['nodes'][-1]['params']['reference_hz'] == study['hz'], slug)
         require(row['name'] == project['name'] and row['family'] == study['family']
                 and row['tags'] == study['tags'], slug)

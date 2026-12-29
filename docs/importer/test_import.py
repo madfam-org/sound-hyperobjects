@@ -9,7 +9,7 @@ import numpy as np
 
 from analysis import decode, extract, pcm
 from sources import ROOT, check_credit, check_source, provenance, read_lock, verify_audio
-from synthesis import fields, fit
+from synthesis import fields, fit, oscillators
 
 
 def fixture(samples, width):
@@ -22,6 +22,28 @@ def fixture(samples, width):
 
 
 class TestImport(unittest.TestCase):
+    def test_overlap_fit_improves_a_sweep_without_adding_oscillators(self):
+        t = np.arange(23579)/44100
+        phase = 2*np.pi*(200*t+2000*t**2)
+        x = (.43*np.minimum(t*100, 1)[:, None] *
+             np.stack([np.sin(phase), np.sin(phase+.3)], axis=1))
+        args = (x, 512, 20, [], 440, x, 8)
+        initial, before = oscillators(*args, passes=0)
+        refined, after = oscillators(*args)
+        # Nine radix-64 characters per stereo oscillator. Only levels and phases change.
+        for a, b in zip(initial['rows'], refined['rows'], strict=True):
+            self.assertEqual(len(a), len(b))
+            for k in range(0, len(a), 9):
+                self.assertEqual(a[k:k+3], b[k:k+3])
+        self.assertLess(np.linalg.norm(x-after), .5*np.linalg.norm(x-before))
+        self.assertLess(np.linalg.norm(x-after), .012*np.linalg.norm(x))
+
+    def test_empty_transient_layer_does_not_invent_a_signal(self):
+        x = np.zeros((731, 1))
+        controls, prediction = oscillators(x, 128, 7, [], 440, x, 0)
+        self.assertEqual(controls['events'], [])
+        np.testing.assert_array_equal(prediction, x)
+
     def test_stereo_fit_is_deterministic_and_keeps_the_chosen_interval(self):
         t = np.arange(9121)/44100
         phase = 2*np.pi*(280*t + 1700*t**2)
