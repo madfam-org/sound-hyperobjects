@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "shore-break",
+  "version": "0.1.0",
+  "name": {
+    "en": "Breaking wave",
+    "es": "Ola al romper"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A broad wash of noise falls in pitch while the bright bands decay first, suggesting retreating foam. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

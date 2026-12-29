@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "tree-frog",
+  "version": "0.1.0",
+  "name": {
+    "en": "Tree frog call",
+    "es": "Llamada de rana arborícola"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A descending series of short pulses emphasises the second mode above the drive. The call is an imagined pond sound. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

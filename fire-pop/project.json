@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "fire-pop",
+  "version": "0.1.0",
+  "name": {
+    "en": "Ember pop",
+    "es": "Chasquido de brasa"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A short noisy attack gives way to a small low snap as the high bands drop away. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

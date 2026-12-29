@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "bowed-string",
+  "version": "0.1.0",
+  "name": {
+    "en": "Bowed string",
+    "es": "Cuerda frotada"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A prominent second harmonic and many softer upper harmonics sustain the grain of a bow stroke. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

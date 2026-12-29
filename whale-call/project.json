@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "whale-call",
+  "version": "0.1.0",
+  "name": {
+    "en": "Whale call",
+    "es": "Llamada de ballena"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. Slowly falling harmonics give the impression of a large underwater call. This is an invented contour without species data. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

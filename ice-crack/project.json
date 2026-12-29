@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "ice-crack",
+  "version": "0.1.0",
+  "name": {
+    "en": "Cracking ice",
+    "es": "Crujido de hielo"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A sharp onset and steep downward sweep leave a thin, pitched tail after the crack. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

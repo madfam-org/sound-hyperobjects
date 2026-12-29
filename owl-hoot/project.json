@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "owl-hoot",
+  "version": "0.1.0",
+  "name": {
+    "en": "Owl hoot",
+    "es": "Ulular de búho"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. Soft onset, low pitch and a gentle dip evoke a single hollow hoot. This invented call has no species attribution. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

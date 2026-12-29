@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "wolf-howl",
+  "version": "0.1.0",
+  "name": {
+    "en": "Wolf howl",
+    "es": "Aullido de lobo"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. A long upward bend across strong first and second harmonics suggests a distant howl. The contour is invented. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}

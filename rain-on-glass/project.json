@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "rain-on-glass",
+  "version": "0.1.0",
+  "name": {
+    "en": "Rain on glass",
+    "es": "Lluvia sobre vidrio"
+  },
+  "licence": "MIT",
+  "basis": "Original modal study. Brief ripples of noise and a bright third mode suggest droplets tapping a ringing pane. All frequencies, gains, timings and motion are hand-set estimates. No recording or measurement was used.",
+  "graph_file": "sound.graph.json"
+}
