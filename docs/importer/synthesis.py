@@ -4,9 +4,12 @@ Only the importer sees audio. Each exported control is an integer in documented
 physical units. The forward pass hears the quantized oscillators before fitting
 the next layer. No samples, difference signal or inverse transform is exported.
 """
+from typing import Callable, NamedTuple
+
 import numpy as np
 
 from analysis import decode
+from sources import CALIBRATIONS, TEXTURE_SEEDS
 
 RATE = 44100
 DIGITS = np.frombuffer(b'0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_', 'u1')
@@ -14,6 +17,14 @@ BINS = [*range(1, 27), 29, 33, 38, 43, 49, 56, 64, 73, 83, 95, 108, 123, 140,
         159, 181, 206, 235, 267, 304, 347, 395, 450, 512]
 METHOD = 'sinusoidal-noise-v1'
 PASSES = 7
+
+
+class Layer(NamedTuple):
+    """Temporary fitting operators. Only quantized controls leave the importer."""
+    coeff: np.ndarray
+    predict: Callable
+    correction: Callable
+    quantize: Callable
 
 
 def fields(numbers, width):
@@ -94,7 +105,28 @@ def refine(x, n, coeff, predict, project, passes):
     return best
 
 
-def oscillators(x, n, limit, modes, hz, reference, minimum, *, passes=PASSES):
+def pursue(error, n, choices, keep, threshold, count):
+    """Spend the remaining slots on frequencies missed by the strongest tones."""
+    spectrum = analyze(error, n)
+    spectrum[:, :, 0] = spectrum[:, :, -1] = 0
+    residual = (np.abs(spectrum)**2).mean(axis=1)
+    residual[:, 1:-1] *= ((residual[:, 1:-1] > residual[:, :-2]) &
+                          (residual[:, 1:-1] >= residual[:, 2:]))
+    # Exclude the retained bins and their immediate neighbours. Never increase
+    # a frame's oscillator count or add a transient to an inactive frame.
+    for offset in (-1, 0, 1):
+        bins = (choices[:, :count]+offset).clip(0, n//2)
+        np.put_along_axis(residual, bins, 0, axis=1)
+    remaining = choices.shape[1]-count
+    extra = np.argsort(-residual, axis=1, kind='stable')[:, :remaining]
+    power = np.take_along_axis(residual, extra, axis=1)
+    enough = ((power > threshold[:, None]) | ~keep[:, count:]).all(axis=1)
+    choices[enough, count:] = extra[enough]
+
+
+def estimate(x, n, limit, modes, hz, reference, minimum, *, passes=PASSES,
+             short_floor=1, pursuit=False):
+    """Select fixed frequencies and obtain the operators for one oscillator bank."""
     s = analyze(x, n)
     s[:, :, 0] = s[:, :, -1] = 0
     power = (np.abs(s)**2).mean(axis=1)
@@ -110,9 +142,18 @@ def oscillators(x, n, limit, modes, hz, reference, minimum, *, passes=PASSES):
     windows = np.lib.stride_tricks.sliding_window_view(signal, n)[::n//4]
     total = (windows * np.hanning(n+1)[:-1]**2).sum(axis=1)*8/n
     floor = total*(.00099 if n == 128 else .00044)
+    if n != 2048:
+        # Let short layers keep quieter events. The per-window caps are unchanged.
+        floor *= short_floor
     power_at = np.take_along_axis(peaks, choices, axis=1)
     keep = (power_at > threshold[:, None]) & (
         (np.arange(limit) < minimum) | (power_at > floor[:, None]))
+    if pursuit:
+        count = {2048: 24, 512: 12, 128: 4}[n]
+        if keep[:, count:].any():
+            first = estimate(x, n, count, modes, hz, reference, min(count, minimum),
+                             passes=4, short_floor=short_floor)
+            pursue(x-first.predict(first.coeff), n, choices, keep, threshold, count)
     row, rank = np.nonzero(keep)
     k = choices[row, rank]
     magnitude = np.sqrt(power)
@@ -133,36 +174,105 @@ def oscillators(x, n, limit, modes, hz, reference, minimum, *, passes=PASSES):
     predict = predictor(s.shape, n, row, center, nearest, len(x))
     coeff = refine(x, n, project(s), predict, project, passes)
     color = resonance(f10/10, np.maximum(0, (row-1)*n/(4*RATE)), modes, hz)[:, None]
-    # One quarter dB of attenuation, one 512th of a cycle. 511 is hard silence.
-    level = np.rint(-80*np.log10(np.maximum(np.abs(coeff)/color, 1e-10))).clip(0, 511)
-    phase = np.rint(np.angle(coeff)*(512/(2*np.pi))) % 512
-    controls = fields(np.column_stack([f10, 512*level+phase]), 3)
-    offsets = np.r_[0, np.bincount(row, minlength=len(s)).cumsum()]
-    rows = [controls[i:j].tobytes().decode('ascii') for i, j in zip(offsets, offsets[1:])]
 
-    # Pass only the quantized prediction on to the next, shorter layer.
-    z = np.where(level < 511, color*10**(-level/80), 0) * np.exp((2j*np.pi/512)*phase)
-    if n == 128:
-        indices = fields(np.arange(len(rows)), 3)
-        events = [i.tobytes().decode('ascii')+r for i, r in zip(indices, rows) if r]
-        controls = dict(gain_db=0, events=events)
-    else:
-        controls = dict(window=n, gain_db=0, rows=rows)
-    return controls, predict(z)
+    def correction(error):
+        return project(analyze(error, n))
+
+    def quantize(coeff):
+        # One quarter dB of attenuation, one 512th of a cycle. 511 is hard silence.
+        level = np.rint(-80*np.log10(np.maximum(np.abs(coeff)/color, 1e-10))).clip(0, 511)
+        phase = np.rint(np.angle(coeff)*(512/(2*np.pi))) % 512
+        controls = fields(np.column_stack([f10, 512*level+phase]), 3)
+        offsets = np.r_[0, np.bincount(row, minlength=len(s)).cumsum()]
+        rows = [controls[i:j].tobytes().decode('ascii') for i, j in zip(offsets, offsets[1:])]
+
+        z = np.where(level < 511, color*10**(-level/80), 0) * np.exp((2j*np.pi/512)*phase)
+        if n == 128:
+            indices = fields(np.arange(len(rows)), 3)
+            events = [i.tobytes().decode('ascii')+r for i, r in zip(indices, rows) if r]
+            controls = dict(gain_db=0, events=events)
+        else:
+            controls = dict(window=n, gain_db=0, rows=rows)
+        return controls, predict(z)
+
+    return Layer(coeff, predict, correction, quantize)
 
 
-def noise(x):
+def quantized_mix(x, layers, coeffs):
+    """Predict exactly what the stored levels and phases will contribute."""
+    residual = x.copy()
+    params = []
+    for layer, coeff in zip(layers, coeffs, strict=True):
+        controls, wave = layer.quantize(coeff)
+        residual -= wave
+        params.append(controls)
+    return params, residual
+
+
+def refine_together(x, layers, settings):
+    """Refine all time scales against one shared prediction at fixed frequencies."""
+    coeffs = [layer.coeff for layer in layers]
+    velocity = [0] * len(layers)
+    best, loss = coeffs, np.inf
+    for step in range(settings.passes + 1):
+        error = x.copy()
+        for layer, coeff in zip(layers, coeffs, strict=True):
+            error -= layer.predict(coeff)
+        energy = np.sum(error*error)
+        if energy < loss:
+            best, loss = coeffs, energy
+        if step < settings.passes:
+            velocity = [settings.momentum*v + .49*layer.correction(error)
+                        for v, layer in zip(velocity, layers, strict=True)]
+            coeffs = [c+v for c, v in zip(coeffs, velocity, strict=True)]
+    return quantized_mix(x, layers, best)
+
+
+def decompose(x, modes, hz, *, calibration=None):
+    """The next bank always fits the remainder after quantizing the previous bank."""
+    settings = CALIBRATIONS[calibration] if calibration is not None else None
+    layers, params = [], []
+    residual = x.copy()
+    for n, limit, minimum in ((2048, 40, 18), (512, 20, 8), (128, 7, 0)):
+        layer = estimate(residual, n, limit, modes if n == 2048 else [], hz, x, minimum,
+                         short_floor=settings.short_floor if settings else 1,
+                         pursuit=settings.pursuit if settings else False)
+        controls, wave = layer.quantize(layer.coeff)
+        params.append(controls)
+        residual -= wave
+        if settings:
+            layers.append(layer)
+    if settings:
+        candidate, error = refine_together(x, layers, settings)
+        # The best unquantized fit can round unfavorably. Compare stored predictions.
+        if np.sum(error*error) < np.sum(residual*residual):
+            return candidate, error
+    return params, residual
+
+
+def compensate_levels(levels):
+    """Correct quiet upper bands after randomized overlap. Preserve hard silence."""
+    # Bin 181 starts the first band whose center exceeds 8 kHz. The two
+    # thresholds are -60 and -72 dB per bin in the normalized fit.
+    upper = np.asarray(BINS[:-1]) >= 181
+    change = (levels >= 40).astype(int) + (levels >= 48)
+    return np.where(upper & (levels < 63), levels-change, levels)
+
+
+def noise(x, seed=TEXTURE_SEEDS[0], *, high_band_compensation=False):
     """Discard noise phase. Preserve energy and real stereo coherence per band."""
     s = analyze(x, 1024)
     power = np.add.reduceat(np.abs(s)**2, BINS, axis=-1)[:, :, :-1]
     mean = power/np.diff(BINS)
     level = np.rint(-10/1.5*np.log10(np.maximum(mean, 1e-14))).clip(0, 63)
+    if high_band_compensation:
+        level = compensate_levels(level)
     if x.shape[1] == 2:
         cross = np.add.reduceat((s[:, 0]*s[:, 1].conj()).real, BINS, axis=-1)[:, :-1]
         corr = cross/np.sqrt(power[:, 0]*power[:, 1]+1e-34)
         level = np.column_stack((level, np.rint(corr.clip(-1, 1)*31+31)[:, None, :]))
     rows = [r.tobytes().decode('ascii') for r in fields(level, 1)]
-    return dict(seed=9374, gain_db=0, rows=rows)
+    return dict(seed=seed, gain_db=0, rows=rows)
 
 
 def contour(x, attack):
@@ -176,7 +286,12 @@ def contour(x, attack):
     return dict(samples=len(x), channels=x.shape[1], levels=fields(db, 2).tobytes().decode('ascii'))
 
 
-def fit(raw, analysis, modes, hz, attack):
+def fit(raw, analysis, modes, hz, attack, *, calibration=None, texture_seed=TEXTURE_SEEDS[0],
+        high_band_compensation=False):
+    if calibration is not None and calibration not in CALIBRATIONS:
+        raise ValueError('unknown calibration')
+    if type(texture_seed) is not int or texture_seed not in TEXTURE_SEEDS:
+        raise ValueError('unknown texture seed')
     channels, rate = decode(raw)
     x = channels[analysis['start_frame']:analysis['end_frame']]
     if rate != RATE or x.shape[1] not in (1, 2) or not 64 <= len(x) <= 4*rate:
@@ -186,14 +301,13 @@ def fit(raw, analysis, modes, hz, attack):
     if not peak > 1e-7:
         raise ValueError('no usable signal')
     x *= .8/peak
-    steady, y = oscillators(x, 2048, 40, modes, hz, x, 18)
-    detail, z = oscillators(x-y, 512, 20, [], hz, x, 8)
-    attacks, w = oscillators(x-y-z, 128, 7, [], hz, x, 0)
+    (steady, detail, attacks), residual = decompose(x, modes, hz, calibration=calibration)
     return [
         dict(id='steady', type='sinusoids', params=steady),
         dict(id='detail', type='sinusoids', params=detail),
         dict(id='attacks', type='transients', params=attacks),
-        dict(id='texture', type='noise_bands', params=noise(x-y-z-w)),
+        dict(id='texture', type='noise_bands',
+             params=noise(residual, texture_seed, high_band_compensation=high_band_compensation)),
         dict(id='motion', type='contour', params=contour(x, attack)),
         dict(id='voice', type='resynthesize', params=dict(reference_hz=hz),
              inputs=dict(model='output', steady='steady', detail='detail',

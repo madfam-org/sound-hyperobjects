@@ -2,7 +2,7 @@
 import json
 from collections import Counter
 
-from sources import LICENCES, ROOT, provenance, read_lock, require, sha
+from sources import CALIBRATIONS, LICENCES, ROOT, TEXTURE_SEEDS, provenance, read_lock, require, sha
 
 
 def check():
@@ -33,11 +33,18 @@ def check():
             'sinusoids', 'sinusoids', 'transients', 'noise_bands', 'contour', 'resynthesize',
         ], slug)
         motion = graph['nodes'][-2]['params']
+        require(graph['nodes'][-3]['params']['seed'] == row.get('texture_seed', TEXTURE_SEEDS[0]),
+                'noise realization ' + slug)
         require(motion['samples'] == a['end_frame']-a['start_frame']
                 and motion['channels'] == a['channels'], slug)
         study = graph['meta']['study']
         project = json.loads((file.parent/'project.json').read_bytes())
-        require(project['version'] == '0.2.1' and graph['outputs'] == {'voice': 'voice'}
+        joint = 'calibration' in row
+        passes = CALIBRATIONS[row['calibration']].passes if joint else None
+        require(a.get('calibration') == row.get('calibration') and a.get('joint_passes') == passes,
+                slug)
+        require(a.get('high_band_compensation') is row.get('high_band_compensation'), slug)
+        require(project['version'] == ('0.2.2' if joint else '0.2.1') and graph['outputs'] == {'voice': 'voice'}
                 and graph['nodes'][-1]['params']['reference_hz'] == study['hz'], slug)
         require(row['name'] == project['name'] and row['family'] == study['family']
                 and row['tags'] == study['tags'], slug)

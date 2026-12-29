@@ -6,8 +6,9 @@ from pathlib import Path
 
 from analysis import extract
 from synthesis import METHOD, PASSES, fit
-from sources import (LOCK, ROOT, METADATA, ZENODO, check_credit, check_source, metadata,
-                     provenance, read_lock, request, require, retrieve, sha, verify_audio)
+from sources import (CALIBRATIONS, LOCK, ROOT, METADATA, TEXTURE_SEEDS, ZENODO, check_credit,
+                     check_source, metadata, provenance, read_lock, request, require, retrieve,
+                     sha, verify_audio)
 
 # Compare with a stable hand-authored control. Never substitute its model for the source.
 CONTROLS = {'nature': 'rain-on-glass', 'animals': 'warbler-call',
@@ -22,9 +23,18 @@ def render(row, raw):
     p = row['provenance']
     verify_audio(p, raw)
     modes, attack, study, analysis = extract(raw)
-    layers = fit(raw, analysis, modes, study['hz'], attack)
+    calibration = row.get('calibration')
+    compensate = row.get('high_band_compensation', False)
+    layers = fit(raw, analysis, modes, study['hz'], attack, calibration=calibration,
+                 texture_seed=row.get('texture_seed', TEXTURE_SEEDS[0]),
+                 high_band_compensation=compensate)
     analysis['synthesis'] = METHOD
     analysis['refinement_passes'] = PASSES
+    if calibration:
+        analysis['calibration'] = calibration
+        analysis['joint_passes'] = CALIBRATIONS[calibration].passes
+    if compensate:
+        analysis['high_band_compensation'] = True
     settings = dict(family=row['family'], tags=row['tags'], **study)
     graph = {
         'version': '1.2.0', 'kernel': 'sound', 'units': 'mm',
@@ -46,7 +56,8 @@ def render(row, raw):
              f"at {analysis['rate_hz']} Hz. The lowest retained peak sets the reference. "
              "Moving oscillators, short transients, noise bands and a shared level contour "
              "approximate the excerpt independently. The reference need not be a musical pitch.")
-    project = dict(contract='sound.complex.v1', slug=row['slug'], version='0.2.1', name=row['name'],
+    project = dict(contract='sound.complex.v1', slug=row['slug'], version='0.2.2' if calibration else '0.2.1',
+                   name=row['name'],
                    licence='MIT', basis=basis, graph_file='sound.graph.json')
     return {'project.json': encode(project), 'sound.graph.json': encode(graph),
             'docs/README.md': notes(row, graph).encode()}

@@ -1865,7 +1865,12 @@
       "type": "transients",
       "params": {
         "gain_db": 0,
-        "events": []
+        "events": [
+          "00O1q9OwJKRg",
+          "00s1Q9P88LVn",
+          "00t1OtVtiOJM",
+          "00u1PZTMNL6E"
+        ]
       }
     },
     {
@@ -1877,14 +1882,14 @@
         "rows": [
           "________________________________--_--_____-__-yx-____-z-_________________________-___-z-zyyzyxwv--zzzzzywuuvyXOPRSRRQRTZgsyyrpfcbUWVGAE965522110",
           "sx__-ustxzy_-vuwxwx-xutuwxvxwx-vuvxwvwwvxwwxwvusqv_ztqrwxvyxvvxyuuxxussw_wxyww_xwwxxywvuuuuvutsq-zft-zz-TvvlpVMldMQaNKIJ5XuwYVXdaQUYIHLI76643210",
-          "puwsrnmuvvsw_ssxxsxzsvqpvquyuw_wvxzzxxxvzzxzzyyvluppnloxusvuontvnpv_vpmt_uz_uyzywyyy_yxvyxxyxxvtp3LSDbm-0Yxuv41Sb2tP1z01rHSqERfdVKPcRURQDEGF9741",
-          "mrrrmijnqqqstpmmkjjjijko_prxx__zwy-_--xw__z-____immmjimqqvxpuifeddgijijouvy_y___xyz----xz_-_____QRDNEHF017zzw03ITafaXP76z7C85liYYWRVUcNYTVXWPaTS",
-          "hmnsmjkntuxrrlrkikgfhhinsrtw-___wx_---yw__z_____jllokjkouxrvogaZZbfgiklotz_____zwwy---yzz_z_____712349821DewfN6VZpudZQ70XCHThghPkSNdTRTWaTTcPdZX",
-          "fjpprpqxrswrkikllqjhpjlsmrzx-__wvwzy-zyx-_z-____ghlqquopoovojdbbcgnpmtrwvu_____vwwx__zwx-_x-____951106Vqnwzqil-jb0mN008CQLGfgBaEnTMdcMUeaNYZSeWX",
-          "glytrvvrnorojhjrltmllmoqos____-wvvxy-yyuy_zz____iiquutrjhktmjetiplsqppqsqq____zwxvy--zuv__y-____QYaMXGlwqfykpuc0-1w5106fzYKWRLmEnKPdbQSUiQVSSYOR",
-          "hl_wposplnonmkvlklp_xxxzrs____v-wvx-_xyu-_-_____qkp-trmkgefddcflikru_vvsprz___y_vuzzzyuw__z_____ty-fG50Wst-xvzB-SMP08030si5C8IphWITabfbWjTOSRcNS",
-          "omqspqqtnmmmlknunlvw___ysr-_zww_wvx__yxv__-_____jnpqs_npifdcabdgjjs_w___svw_z_-_vu--_zvx__y-____Nxg9N6S1z-----urFI020z5fnSL327asYcMMghadUPOVOXWa",
-          "lnrrwzyvqprowkknllsw____vuy_xw-_xw-zzzyv-_--____ilqrs_pjivijffmfkimqxwwvrpu-z_vyxvy-_zvv__x_____8B1VS-vvrIkwcp2QdSRAJ96vrdLN67JsVXRZeaUIMTQPNYYe",
+          "puwsrnmuvvsw_ssxxsxztvqpvqtyuw_wvxzzxxxvzzxzzyyvluppnloyurwuoouunpv_vpmt-uz_uyzywyyy_yxvyxxyxxvtp4MRDbn-1Xwwx32Ua2sQ0y01rHSqERfdVKPcRURQDEGF9741",
+          "mqqsmiimpvroommnmklkjklnspqxx__zwy-_--xw__z-____ipnkiissplmkkoihefjmlihjlnrwy___xyz----xz_-_____JKWZ68DsynAoo108MWcOCB5JlOVY5liXYWRVUcNYTVXWPaTS",
+          "immplijlorpnojmnjnihkikrrpqw-___wx_---yw__z_____horlijmnljjjgfcaadkomihhikot___zwwy---yzz_z_____822M102ZsvkYysRGRn-J3302zbXdrdgPkSNdTRTWaTTcPdZX",
+          "fjopqpqsrqtolhjmlnjinkmtopwxz__wvwzy-zyx-_z-____ghlpoqplrkpphccbdgmrtmpnnqty___vwwx__zwx-_x-____A744B74m9-XyXs-iY4CA40G7cdWZm9aEnTMdcMUeaNYZSeWX",
+          "glysrwwqnorojijrmsmllmnqos____-wvvxy-yyuy_zz____iiqtwtqihlrnifqiqmqoqorrpq-___zwxvy--zuv__y-____PZVUb6iwphriquk0-1z4206byWLWRLmEnKPdbQSUiQVSSYOR",
+          "ikrqopuqop_sonoomlnurxqtptz___v-wvx-_xyu-_-_____vjovsqjfgkoklgikooknqrxpmpt___y_vuzzzyuw__z_____-y-wrnkraVwgkzE28ypiUlwkwanKCIphWITabfbWjTOSRcNS",
+          "slpvpqqttssurnosmmutusssrsv_zww_wvx__yxv__-_____ilorolhglpmighrmknjlqztpmnrz-_-_vu--_zvx__y-____Pxx0gzyz0Jv--yM-tpxdE7z-ubnF36asYcMMghadUPOVOXWa",
+          "lmtsvyytrrqqtljoklrx_-__zux_xw-_xw-zzzyv-_--____imqpoqljnlmrihlhhkjwr_syqot-z_vyxvy-_zvv__x_____DB7hOn-zfJmSKgHClMOe90Z-qfYR67JsVXRZeaUIMTQPNYYe",
           "qnqqruu_tqpqumihinptxxyy_wuzz--xvtyyzyxv-_y-____jltyvusllnnnqjffiijorrtwuqpw__ttxuw---vu__w_____C0780Ou1EOSOHPIIbqHaoB1kkaryKNGXUVVZWcTQQZURJecb",
           "npqpttut-uxwvrnjnmnoxttx-_pw_xxuuuvywwwuz_y-____lmrryuqptwrwqkijnlmrqyt-__oxxwvqvtwz-zvtz_w_____I003-W10--FmmP8B1s08XB010duvYUhKWlJMYUXdIWRXRcYa",
           "mjlztrrpqsvuwxxpmkknppsy__ptxttwuutvvuutz_z_-___njkstttprptuuqpsjjkjloty-_qwtrutuvwvzxttz-x_____300E0SO3IN0ipNVajza2001DMLsrMKdQRlTUbMYfQQNbaaRZ",
@@ -2653,7 +2658,9 @@
           109
         ],
         "synthesis": "sinusoidal-noise-v1",
-        "refinement_passes": 7
+        "refinement_passes": 7,
+        "calibration": "joint-v2",
+        "joint_passes": 38
       },
       "licence_evidence": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/LICENSE",
       "credits": "Sample editing by Elan Hickler / Soundemote",

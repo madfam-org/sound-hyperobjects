@@ -8,8 +8,10 @@ import wave
 import numpy as np
 
 from analysis import decode, extract, pcm
-from sources import ROOT, check_credit, check_source, provenance, read_lock, verify_audio
-from synthesis import fields, fit, oscillators
+from sources import (CALIBRATIONS, ROOT, TEXTURE_SEEDS, check_credit, check_source, provenance,
+                     read_lock, verify_audio)
+from synthesis import (BINS, compensate_levels, decompose, estimate, fields, fit, noise,
+                       quantized_mix, refine_together)
 
 
 def fixture(samples, width):
@@ -28,8 +30,10 @@ class TestImport(unittest.TestCase):
         x = (.43*np.minimum(t*100, 1)[:, None] *
              np.stack([np.sin(phase), np.sin(phase+.3)], axis=1))
         args = (x, 512, 20, [], 440, x, 8)
-        initial, before = oscillators(*args, passes=0)
-        refined, after = oscillators(*args)
+        simple = estimate(*args, passes=0)
+        layered = estimate(*args)
+        initial, before = simple.quantize(simple.coeff)
+        refined, after = layered.quantize(layered.coeff)
         # Nine radix-64 characters per stereo oscillator. Only levels and phases change.
         for a, b in zip(initial['rows'], refined['rows'], strict=True):
             self.assertEqual(len(a), len(b))
@@ -38,10 +42,120 @@ class TestImport(unittest.TestCase):
         self.assertLess(np.linalg.norm(x-after), .5*np.linalg.norm(x-before))
         self.assertLess(np.linalg.norm(x-after), .012*np.linalg.norm(x))
 
+    def test_joint_refinement_tracks_stereo_texture_without_changing_frequencies(self):
+        t = np.arange(24576)/44100
+        phase = 2*np.pi*(410*t+2800*t*t)
+        x = np.random.default_rng(86).normal(size=(len(t), 2))*.1
+        x[:, 0] += .24*np.sin(phase)
+        x[:, 1] += .23*np.sin(phase+.8)
+        x *= np.exp(-3*t)[:, None]
+        layers, error = [], x.copy()
+        for n, limit, minimum in ((2048, 40, 18), (512, 20, 8), (128, 7, 0)):
+            layer = estimate(error, n, limit, [], 440, x, minimum, short_floor=.4)
+            layers.append(layer)
+            error -= layer.quantize(layer.coeff)[1]
+        initial, before = quantized_mix(x, layers, [layer.coeff for layer in layers])
+        fitted, after = refine_together(x, layers, CALIBRATIONS['joint-v1'])
+        np.testing.assert_array_equal(before, error)
+        self.assertLess(np.linalg.norm(after), .75*np.linalg.norm(before))
+        # Stereo rows store three frequency digits and six level/phase digits.
+        # In the short bank each active frame also starts with its three-digit ID.
+        for previous, updated in zip(initial, fitted, strict=True):
+            key = 'events' if 'events' in previous else 'rows'
+            header = 3 if key == 'events' else 0
+            for a, b in zip(previous[key], updated[key], strict=True):
+                self.assertEqual(len(a), len(b))
+                self.assertEqual(a[:header], b[:header])
+                for k in range(header, len(a), 9):
+                    self.assertEqual(a[k:k+3], b[k:k+3])
+        controls, residual = decompose(x, [], 440, calibration='joint-v1')
+        self.assertEqual(fitted, controls)
+        np.testing.assert_array_equal(after, residual)
+
+    def test_pursuit_allocates_the_same_peak_budget_to_broadband_attacks(self):
+        t = np.arange(8192)/44100
+        x = np.random.default_rng(83422).normal(size=(len(t), 1))*.11
+        x *= np.exp(-6*t)[:, None]
+        original, before = decompose(x, [], 440, calibration='joint-v1')
+        adaptive, after = decompose(x, [], 440, calibration='pursuit-v1')
+        self.assertLess(np.linalg.norm(after), .9*np.linalg.norm(before))
+        # The first layer sees the same input in both cases. Later layers
+        # see a different residual and must stay under their per-frame caps.
+        self.assertEqual(list(map(len, original[0]['rows'])), list(map(len, adaptive[0]['rows'])))
+        self.assertNotEqual(original[0], adaptive[0])
+        self.assertTrue(all(len(r) <= 40*6 for r in adaptive[0]['rows']))
+        self.assertTrue(all(len(r) <= 20*6 for r in adaptive[1]['rows']))
+        self.assertTrue(all(3 < len(r) <= 3+7*6 for r in adaptive[2]['events']))
+        again, residual = decompose(x, [], 440, calibration='pursuit-v1')
+        self.assertEqual(adaptive, again)
+        np.testing.assert_array_equal(after, residual)
+
+    def test_longer_refinement_keeps_the_same_graph_contract(self):
+        x = np.random.default_rng(52).normal(0, .024, (2703, 2))
+        for name in ('joint-v2', 'pursuit-v2'):
+            params, residual = decompose(x, [], 440, calibration=name)
+            self.assertLess(np.linalg.norm(residual), np.linalg.norm(x))
+            self.assertEqual(CALIBRATIONS[name].passes, 38)
+            self.assertEqual([p['window'] for p in params[:2]], [2048, 512])
+            self.assertTrue(all(len(r) <= 40*9 for r in params[0]['rows']))
+            self.assertTrue(all(len(r) <= 20*9 for r in params[1]['rows']))
+            self.assertTrue(all(3 < len(r) <= 3+7*9 for r in params[2]['events']))
+
+    def test_calibration_is_opt_in_and_known(self):
+        row = copy.deepcopy(next(iter(read_lock().values())))
+        row.pop('calibration', None)
+        row.pop('texture_seed', None)
+        row.pop('high_band_compensation', None)
+        check_source(row)
+        for method in CALIBRATIONS:
+            check_source({**row, 'calibration': method})
+        with self.assertRaisesRegex(ValueError, 'unknown calibration'):
+            check_source({**row, 'calibration': 'unknown'})
+        check_source({**row, 'calibration': 'joint-v2', 'high_band_compensation': True})
+        for value in (False, 'yes', 1):
+            with self.assertRaisesRegex(ValueError, 'unknown high band compensation'):
+                check_source({**row, 'calibration': 'joint-v2', 'high_band_compensation': value})
+
+    def test_compensation_preserves_silence_coherence_and_strong_bands(self):
+        values = np.broadcast_to(np.arange(64)[:, None, None], (64, 2, 48))
+        changed = compensate_levels(values)
+        split = BINS.index(181)
+        np.testing.assert_array_equal(changed[:, :, :split], values[:, :, :split])
+        np.testing.assert_array_equal(changed[:40], values[:40])
+        np.testing.assert_array_equal(changed[40:48, :, split:], values[40:48, :, split:]-1)
+        np.testing.assert_array_equal(changed[48:63, :, split:], values[48:63, :, split:]-2)
+        np.testing.assert_array_equal(changed[63], values[63])
+        x = np.random.default_rng(19).normal(0, .002, (4097, 2))
+        plain = noise(x)['rows']
+        corrected = noise(x, high_band_compensation=True)['rows']
+        self.assertNotEqual(plain, corrected)
+        self.assertEqual([r[96:] for r in plain], [r[96:] for r in corrected])
+
+    def test_reviewed_noise_seeds_preserve_all_measured_bands(self):
+        row = copy.deepcopy(next(iter(read_lock().values())))
+        row.pop('calibration', None)
+        row.pop('texture_seed', None)
+        row.pop('high_band_compensation', None)
+        x = np.random.default_rng(11).normal(0, .05, (2049, 2))
+        default = noise(x)
+        self.assertEqual(default['seed'], 9374)
+        for seed in TEXTURE_SEEDS[1:]:
+            check_source({**row, 'calibration': 'joint-v1', 'texture_seed': seed})
+            self.assertEqual(noise(x, seed), {**default, 'seed': seed})
+        for seed in (0, True, 9374, -1, 2**32, float(TEXTURE_SEEDS[1]), 'unlisted'):
+            with self.assertRaisesRegex(ValueError, 'unknown texture seed'):
+                check_source({**row, 'calibration': 'joint-v1', 'texture_seed': seed})
+        with self.assertRaisesRegex(ValueError, 'unknown texture seed'):
+            check_source({**row, 'texture_seed': TEXTURE_SEEDS[1]})
+
     def test_empty_transient_layer_does_not_invent_a_signal(self):
         x = np.zeros((731, 1))
-        controls, prediction = oscillators(x, 128, 7, [], 440, x, 0)
+        layer = estimate(x, 128, 7, [], 440, x, 0)
+        controls, prediction = layer.quantize(layer.coeff)
         self.assertEqual(controls['events'], [])
+        layers, residual = decompose(x, [], 440, calibration='joint-v1')
+        self.assertEqual(layers[-1]['events'], [])
+        np.testing.assert_array_equal(residual, x)
         np.testing.assert_array_equal(prediction, x)
 
     def test_stereo_fit_is_deterministic_and_keeps_the_chosen_interval(self):
