@@ -79,19 +79,26 @@ outside the repository.
 2. Use centered, overlapping Hann windows with a quarter-window hop. Select
    local spectral maxima across the channels, interpolate frequency to
    tenths of a Hz and fit complex amplitude against a five-bin Hann lobe.
-   Quantize each channel to quarter dB and 1/512 cycle phase. The steady
-   layer accounts for the modal resonator's tuning, gain and decay.
-3. Predict the quantized oscillators before fitting the next layer against
+3. Hold the selected frequencies fixed and refine their amplitudes and phases
+   over seven passes. Predict the overlapping windows with the renderer’s
+   11-bin Hann lobes. Project the difference back onto the same oscillators.
+   Each step adds 1.2 times that correction and 0.55 times the previous step.
+   Keep the coefficients with the lowest summed squared error, including
+   the initial estimate as a candidate. Quantize each channel to quarter dB
+   and 1/512 cycle phase. The steady layer accounts for the modal resonator’s
+   tuning, gain and decay. The passes run only during calibration.
+4. Predict the quantized oscillators before fitting the next layer against
    what remains. The windows shrink from 2,048 to 512 to 128 samples with
    caps of 40, 20 and 7 oscillators. The first two retain up to 18 and 8
-   significant peaks before a stricter energy test. The transient branch
-   stores only active events. A frame-relative −48 dB power threshold and
-   an absolute noise floor apply to every layer.
-4. Reduce the remainder to 48 band powers at 1,024 samples and, for stereo,
+   significant peaks before a stricter energy test. Further peaks must
+   exceed 0.044% of the window’s reference power. The transient branch
+   requires 0.099% and stores only active events. A frame-relative −48 dB
+   power threshold and an absolute noise floor apply to every layer.
+5. Reduce the remainder to 48 band powers at 1,024 samples and, for stereo,
    one signed interchannel coherence per band. Discard residual phase. The
    renderer generates the texture from a declared seed. Encode an unsigned,
    shared RMS contour per 32 samples, compensated for the graph's attack.
-5. Write the five layers and their connections to the modal probe in the
+6. Write the five layers and their connections to the modal probe in the
    graph. Update the source-to-graph digest only during a reviewed version
    change. No samples, inverse transforms or external file references are
    needed for playback. The public provenance remains in `meta`.

@@ -25,7 +25,7 @@ models from the pinned sources. Geometry retains its own notice and licence.
 
 ## Listen from a single graph
 
-Each of the 1,127 version 0.2.0 studies adds moving tones, fast details,
+Each of the 1,127 version 0.2.1 studies adds moving tones, fast details,
 short bursts, stochastic texture and a loudness contour to the original
 frequency probe. The 12 connected nodes can reproduce the selected interval
 offline. The original recording is needed only to refit or compare it.
