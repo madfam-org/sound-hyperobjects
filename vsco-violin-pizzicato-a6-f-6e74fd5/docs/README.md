@@ -1,0 +1,27 @@
+# Solo violin pizzicato · A6 f / Violín solista pizzicato · A6 f
+
+[Open in Vibes](https://vibes-lab.madfam.io/#vsco-violin-pizzicato-a6-f-6e74fd5) · [Graph](../sound.graph.json) · [Manifest](../project.json)
+
+The model starts at 414.25 Hz. The strongest of its 12 modes is near 3486.03 Hz
+and takes an estimated 0.3144 s to fall 60 dB. Try [Bronze bowl](../../bronze-bowl/docs/README.md)
+at the same frequency. Listen for the balance between noise and tone. The
+preview mixes in 16.7% filtered noise here and 1.8% in the comparison.
+
+El modelo comienza en 414.25 Hz. El modo de mayor amplitud está cerca de 3486.03 Hz
+y tarda aproximadamente 0.3144 s en caer 60 dB. Prueba [Cuenco de bronce](../../bronze-bowl/docs/README.md)
+a la misma frecuencia. Compara el ruido filtrado de este modelo (16.7%)
+con el del otro (1.8%).
+
+## Source / Origen
+
+[VSCO 2 CE · 6e74fd53eeb0bc387c63367b9813ad31afe411c9](https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Violin/Pizz/LLVln_Pizz_A6_f_RR1.wav) by Versilian Studios / Sam Gossner, Ivy Audio / Simon Dalzell · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+[VSCO 2 Community Edition](https://versilian-studios.com/vsco-community/). Sample editing by Elan Hickler / Soundemote.
+
+Analysis uses frames [0, 39707) at 44100 Hz.
+The [method](../../docs/importer/README.md) produces a simulation from a short excerpt.
+La simulación resume un fragmento del audio original. No contiene la grabación.
+
+WAV SHA-256 `667b41d61ec54a033ff1f7024cff95ba6162f4d4bdb8b595740f306fd8588460`
+
+[MIT graph](../../LICENSE) · [Attribution and source terms](../../NOTICE.md)

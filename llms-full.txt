@@ -2,14 +2,15 @@
 
 ## Collection
 
-The [index](README.md#browse-the-collection) groups 32 original MIT simulations
-into instruments, nature, voices and animals. Each cartridge includes a
+The [index](README.md#browse-the-collection) lists 32 hand-authored graphs and
+the [source directory](docs/CATALOGUE.md) adds 1,127 models from CC0 recordings.
+Keep [upstream terms](NOTICE.md) with each model. Each cartridge includes a
 `project.json` manifest with the origin of its estimates, a native
 `sound.graph.json` graph and bilingual listening notes under `docs/`.
 Keep recordings, scores, geometry and generated banks outside the cartridges.
 
 The two plucks can be paired with a fretted neck. Struck tine requires a
-pitched tine for a bank. The 29 independent studies take a frequency in Hz
+pitched tine for a bank. The independent studies take a frequency in Hz
 through `excite` and carry browser preview settings under `meta.study`.
 They have role `probe` and contribute no instrument targets.
 

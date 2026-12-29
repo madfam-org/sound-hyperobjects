@@ -1,0 +1,176 @@
+{
+  "version": "1.2.0",
+  "kernel": "sound",
+  "units": "mm",
+  "nodes": [
+    {
+      "id": "input",
+      "type": "drive"
+    },
+    {
+      "id": "contact",
+      "type": "excite",
+      "inputs": {
+        "drive": "input"
+      }
+    },
+    {
+      "id": "partials",
+      "type": "partials",
+      "params": {
+        "modes": [
+          {
+            "ratio": 1,
+            "gain": 0.080272,
+            "t60_s": 8
+          },
+          {
+            "ratio": 1.6968294,
+            "gain": 1.0,
+            "t60_s": 8
+          },
+          {
+            "ratio": 3.4020905,
+            "gain": 0.396669,
+            "t60_s": 8
+          },
+          {
+            "ratio": 5.0960542,
+            "gain": 0.242399,
+            "t60_s": 8
+          },
+          {
+            "ratio": 6.802344,
+            "gain": 0.132779,
+            "t60_s": 8
+          },
+          {
+            "ratio": 10.1968478,
+            "gain": 0.170603,
+            "t60_s": 8
+          },
+          {
+            "ratio": 13.5939968,
+            "gain": 0.0862,
+            "t60_s": 8
+          },
+          {
+            "ratio": 16.9950402,
+            "gain": 0.07419,
+            "t60_s": 8
+          },
+          {
+            "ratio": 18.6913369,
+            "gain": 0.082114,
+            "t60_s": 8
+          },
+          {
+            "ratio": 20.3975164,
+            "gain": 0.076286,
+            "t60_s": 8
+          },
+          {
+            "ratio": 25.5007899,
+            "gain": 0.062471,
+            "t60_s": 8
+          },
+          {
+            "ratio": 27.1921636,
+            "gain": 0.065707,
+            "t60_s": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "damping",
+      "type": "decay",
+      "inputs": {
+        "modes": "partials"
+      },
+      "params": {
+        "factor": 1
+      }
+    },
+    {
+      "id": "body",
+      "type": "resonate",
+      "inputs": {
+        "excitation": "contact",
+        "modes": "damping"
+      }
+    },
+    {
+      "id": "output",
+      "type": "envelope",
+      "inputs": {
+        "spectrum": "body"
+      },
+      "params": {
+        "attack_ms": 9.4785
+      }
+    }
+  ],
+  "outputs": {
+    "voice": "output"
+  },
+  "meta": {
+    "licence": "MIT",
+    "notice": "MIT License\n\nCopyright (c) 2026 Innovaciones MADFAM S.A.S. de C.V.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "study": {
+      "family": "instruments",
+      "tags": [
+        "strings",
+        "double bass",
+        "vibrato",
+        "f#1",
+        "orchestra",
+        "vsco"
+      ],
+      "hz": 54.438,
+      "duration_s": 3.528,
+      "end_ratio": 1,
+      "noise": 0.0578,
+      "pulse_hz": 0,
+      "depth": 0
+    },
+    "provenance": {
+      "library": "VSCO 2 CE",
+      "id": "cb95407f5853c21b4544a117bcca9cf074f45e71",
+      "creator": "Versilian Studios / Sam Gossner, Ivy Audio / Simon Dalzell",
+      "licence": "CC0-1.0",
+      "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Solo%20Contrabass/SusVib/BKCtbss_SusVib_F%231_v1_rr1.wav",
+      "revision": "52ceb8232052f43e60090dbdccc6eff7d0252ac2",
+      "member": "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#1_v1_rr1.wav",
+      "sha256": "dbf26625b7e12392fb8222f75b82fc2e48d3121cbb9b7b7ebe6361225b9a2313",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "analysis": {
+        "method": "modal-sketch-v1",
+        "rate_hz": 44100,
+        "channels": 2,
+        "source_frames": 288366,
+        "start_frame": 111966,
+        "end_frame": 288366,
+        "fft_size": 4096,
+        "hop_frames": 441,
+        "peak_bins": [
+          5,
+          9,
+          17,
+          26,
+          34,
+          52,
+          69,
+          86,
+          95,
+          103,
+          129,
+          137
+        ]
+      },
+      "licence_evidence": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/LICENSE",
+      "credits": "Sample editing by Elan Hickler / Soundemote",
+      "homepage": "https://versilian-studios.com/vsco-community/"
+    }
+  }
+}

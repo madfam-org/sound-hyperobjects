@@ -1,0 +1,28 @@
+# Bird · 346210 / Ave · 346210
+
+[Open in Vibes](https://vibes-lab.madfam.io/#fsd-bird-346210) · [Graph](../sound.graph.json) · [Manifest](../project.json)
+
+The model starts at 43.066 Hz. The strongest of its 12 modes is near 43.07 Hz
+and takes an estimated 8 s to fall 60 dB. Try [Warbler call](../../warbler-call/docs/README.md)
+at the same frequency. Listen for the balance between noise and tone. The
+preview mixes in 33.0% filtered noise here and 2.5% in the comparison.
+
+El modelo comienza en 43.066 Hz. El modo de mayor amplitud está cerca de 43.07 Hz
+y tarda aproximadamente 8 s en caer 60 dB. Prueba [Canto de reinita](../../warbler-call/docs/README.md)
+a la misma frecuencia. Compara el ruido filtrado de este modelo (33.0%)
+con el del otro (2.5%).
+
+## Source / Origen
+
+[FSD50K · 346210](https://freesound.org/people/BThayer56/sounds/346210/) by BThayer56 · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+FSD50K v1.0 · Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font and Xavier Serra.
+Selected and relabelled for spectral analysis. [Dataset](https://doi.org/10.5281/zenodo.4060432) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Analysis uses frames [30870, 207270) at 44100 Hz.
+The [method](../../docs/importer/README.md) produces a simulation from a short excerpt.
+La simulación resume un fragmento del audio original. No contiene la grabación.
+
+WAV SHA-256 `05e587fade4f1b267870d14943158ed1fb260d31ece5f0797faa94e9aaa19fdf`
+
+[MIT graph](../../LICENSE) · [Attribution and source terms](../../NOTICE.md)

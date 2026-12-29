@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-bass-drum-v3-a-5f068b4",
+  "version": "0.1.0",
+  "name": {
+    "en": "Bass drum · v3 · A",
+    "es": "Bombo · v3 · A"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Percussion/BDrumNewhit_v3_rr1_Sum.wav). 7 peaks from frames 0 to 91770 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

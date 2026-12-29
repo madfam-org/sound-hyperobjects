@@ -1,0 +1,176 @@
+{
+  "version": "1.2.0",
+  "kernel": "sound",
+  "units": "mm",
+  "nodes": [
+    {
+      "id": "input",
+      "type": "drive"
+    },
+    {
+      "id": "contact",
+      "type": "excite",
+      "inputs": {
+        "drive": "input"
+      }
+    },
+    {
+      "id": "partials",
+      "type": "partials",
+      "params": {
+        "modes": [
+          {
+            "ratio": 1,
+            "gain": 1.0,
+            "t60_s": 1.1947
+          },
+          {
+            "ratio": 1.2886401,
+            "gain": 0.216527,
+            "t60_s": 0.3773
+          },
+          {
+            "ratio": 1.649668,
+            "gain": 0.043618,
+            "t60_s": 0.2515
+          },
+          {
+            "ratio": 2.028411,
+            "gain": 0.034713,
+            "t60_s": 0.3144
+          },
+          {
+            "ratio": 3.2085913,
+            "gain": 0.16358,
+            "t60_s": 0.3144
+          },
+          {
+            "ratio": 3.6081422,
+            "gain": 0.044569,
+            "t60_s": 0.2515
+          },
+          {
+            "ratio": 4.6446312,
+            "gain": 0.048644,
+            "t60_s": 0.3144
+          },
+          {
+            "ratio": 4.8926502,
+            "gain": 0.0249,
+            "t60_s": 0.3144
+          },
+          {
+            "ratio": 5.5394437,
+            "gain": 0.018776,
+            "t60_s": 0.2515
+          },
+          {
+            "ratio": 6.1054698,
+            "gain": 0.017112,
+            "t60_s": 0.3144
+          },
+          {
+            "ratio": 6.3851849,
+            "gain": 0.028704,
+            "t60_s": 0.2515
+          },
+          {
+            "ratio": 8.2181515,
+            "gain": 0.019431,
+            "t60_s": 0.3144
+          }
+        ]
+      }
+    },
+    {
+      "id": "damping",
+      "type": "decay",
+      "inputs": {
+        "modes": "partials"
+      },
+      "params": {
+        "factor": 1
+      }
+    },
+    {
+      "id": "body",
+      "type": "resonate",
+      "inputs": {
+        "excitation": "contact",
+        "modes": "damping"
+      }
+    },
+    {
+      "id": "output",
+      "type": "envelope",
+      "inputs": {
+        "spectrum": "body"
+      },
+      "params": {
+        "attack_ms": 9.4785
+      }
+    }
+  ],
+  "outputs": {
+    "voice": "output"
+  },
+  "meta": {
+    "licence": "MIT",
+    "notice": "MIT License\n\nCopyright (c) 2026 Innovaciones MADFAM S.A.S. de C.V.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "study": {
+      "family": "instruments",
+      "tags": [
+        "percussion",
+        "wood",
+        "log drum high",
+        "hit",
+        "orchestra",
+        "vsco"
+      ],
+      "hz": 155.855,
+      "duration_s": 0.398,
+      "end_ratio": 1,
+      "noise": 0.0225,
+      "pulse_hz": 0,
+      "depth": 0
+    },
+    "provenance": {
+      "library": "VSCO 2 CE",
+      "id": "3a48d67c5a28429eb5bca9f4a51151a50770b0b1",
+      "creator": "Versilian Studios / Sam Gossner, Ivy Audio / Simon Dalzell",
+      "licence": "CC0-1.0",
+      "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Percussion/LogDrumHi_MedM_v2_rr1_Sum.wav",
+      "revision": "52ceb8232052f43e60090dbdccc6eff7d0252ac2",
+      "member": "Percussion/LogDrumHi_MedM_v2_rr1_Sum.wav",
+      "sha256": "8c4f61b36a13a8559f1777845ee9795bec52e07d2e86f05d50097bee6abd08b0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "analysis": {
+        "method": "modal-sketch-v1",
+        "rate_hz": 44100,
+        "channels": 2,
+        "source_frames": 68145,
+        "start_frame": 0,
+        "end_frame": 68145,
+        "fft_size": 4096,
+        "hop_frames": 441,
+        "peak_bins": [
+          14,
+          19,
+          24,
+          29,
+          46,
+          52,
+          67,
+          71,
+          80,
+          88,
+          92,
+          119
+        ]
+      },
+      "licence_evidence": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/LICENSE",
+      "credits": "Sample editing by Elan Hickler / Soundemote",
+      "homepage": "https://versilian-studios.com/vsco-community/"
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "version": "1.2.0",
+  "kernel": "sound",
+  "units": "mm",
+  "nodes": [
+    {
+      "id": "input",
+      "type": "drive"
+    },
+    {
+      "id": "contact",
+      "type": "excite",
+      "inputs": {
+        "drive": "input"
+      }
+    },
+    {
+      "id": "partials",
+      "type": "partials",
+      "params": {
+        "modes": [
+          {
+            "ratio": 1,
+            "gain": 0.150835,
+            "t60_s": 8
+          },
+          {
+            "ratio": 1.3354057,
+            "gain": 0.227495,
+            "t60_s": 8
+          },
+          {
+            "ratio": 1.6686045,
+            "gain": 0.171374,
+            "t60_s": 8
+          },
+          {
+            "ratio": 2.0005539,
+            "gain": 0.251346,
+            "t60_s": 8
+          },
+          {
+            "ratio": 2.3303407,
+            "gain": 0.275707,
+            "t60_s": 8
+          },
+          {
+            "ratio": 2.6707843,
+            "gain": 0.215082,
+            "t60_s": 8
+          },
+          {
+            "ratio": 3.001311,
+            "gain": 1.0,
+            "t60_s": 8
+          },
+          {
+            "ratio": 3.3320653,
+            "gain": 0.461816,
+            "t60_s": 8
+          },
+          {
+            "ratio": 3.6735952,
+            "gain": 0.232038,
+            "t60_s": 8
+          },
+          {
+            "ratio": 4.0063403,
+            "gain": 0.306695,
+            "t60_s": 8
+          },
+          {
+            "ratio": 4.3315601,
+            "gain": 0.212711,
+            "t60_s": 8
+          },
+          {
+            "ratio": 4.6806783,
+            "gain": 0.169518,
+            "t60_s": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "damping",
+      "type": "decay",
+      "inputs": {
+        "modes": "partials"
+      },
+      "params": {
+        "factor": 1
+      }
+    },
+    {
+      "id": "body",
+      "type": "resonate",
+      "inputs": {
+        "excitation": "contact",
+        "modes": "damping"
+      }
+    },
+    {
+      "id": "output",
+      "type": "envelope",
+      "inputs": {
+        "spectrum": "body"
+      },
+      "params": {
+        "attack_ms": 26.4399
+      }
+    }
+  ],
+  "outputs": {
+    "voice": "output"
+  },
+  "meta": {
+    "licence": "MIT",
+    "notice": "MIT License\n\nCopyright (c) 2026 Innovaciones MADFAM S.A.S. de C.V.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "study": {
+      "family": "instruments",
+      "tags": [
+        "brass",
+        "trumpet",
+        "straight mute",
+        "a#2",
+        "orchestra",
+        "vsco"
+      ],
+      "hz": 698.706,
+      "duration_s": 3.989,
+      "end_ratio": 1,
+      "noise": 0.1667,
+      "pulse_hz": 0,
+      "depth": 0
+    },
+    "provenance": {
+      "library": "VSCO 2 CE",
+      "id": "a0f42b26ba04a6ca0aca33bd1fe5ff02b7c0efb4",
+      "creator": "Versilian Studios / Sam Gossner, Ivy Audio / Simon Dalzell",
+      "licence": "CC0-1.0",
+      "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_A%232_v3_rr1.wav",
+      "revision": "52ceb8232052f43e60090dbdccc6eff7d0252ac2",
+      "member": "Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_A#2_v3_rr1.wav",
+      "sha256": "df6a1a0e2f619759acebabeee8ede7b25ea907d45b90677c5a5e423b9edce9b3",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "analysis": {
+        "method": "modal-sketch-v1",
+        "rate_hz": 44100,
+        "channels": 2,
+        "source_frames": 272925,
+        "start_frame": 0,
+        "end_frame": 176400,
+        "fft_size": 4096,
+        "hop_frames": 441,
+        "peak_bins": [
+          65,
+          87,
+          108,
+          130,
+          151,
+          173,
+          195,
+          216,
+          238,
+          260,
+          281,
+          304
+        ]
+      },
+      "licence_evidence": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/LICENSE",
+      "credits": "Sample editing by Elan Hickler / Soundemote",
+      "homepage": "https://versilian-studios.com/vsco-community/"
+    }
+  }
+}

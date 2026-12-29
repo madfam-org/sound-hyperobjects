@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "fsd-thunder-35385",
+  "version": "0.1.0",
+  "name": {
+    "en": "Thunder · 35385",
+    "es": "Trueno · 35385"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from FSD50K (FSD50K.eval_audio/35385.wav). 12 peaks from frames 25137 to 201537 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

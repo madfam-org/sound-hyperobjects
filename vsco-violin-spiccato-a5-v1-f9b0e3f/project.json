@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-violin-spiccato-a5-v1-f9b0e3f",
+  "version": "0.1.0",
+  "name": {
+    "en": "Solo violin spiccato · A5 v1",
+    "es": "Violín solista spiccato · A5 v1"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Strings/Solo Violin/spic/LLVln_spic_A5_v1_rr2.wav). 12 peaks from frames 0 to 39919 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

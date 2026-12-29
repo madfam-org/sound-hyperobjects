@@ -1,0 +1,28 @@
+# Wind · 113176 / Viento · 113176
+
+[Open in Vibes](https://vibes-lab.madfam.io/#fsd-wind-113176) · [Graph](../sound.graph.json) · [Manifest](../project.json)
+
+The model starts at 43.066 Hz. The strongest of its 12 modes is near 421.09 Hz
+and takes an estimated 8 s to fall 60 dB. Try [Rain on glass](../../rain-on-glass/docs/README.md)
+at the same frequency. Listen for the balance between noise and tone. The
+preview mixes in 14.8% filtered noise here and 34.0% in the comparison.
+
+El modelo comienza en 43.066 Hz. El modo de mayor amplitud está cerca de 421.09 Hz
+y tarda aproximadamente 8 s en caer 60 dB. Prueba [Lluvia sobre vidrio](../../rain-on-glass/docs/README.md)
+a la misma frecuencia. Compara el ruido filtrado de este modelo (14.8%)
+con el del otro (34.0%).
+
+## Source / Origen
+
+[FSD50K · 113176](https://freesound.org/people/Fasolt/sounds/113176/) by Fasolt · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+FSD50K v1.0 · Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font and Xavier Serra.
+Selected and relabelled for spectral analysis. [Dataset](https://doi.org/10.5281/zenodo.4060432) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Analysis uses frames [54243, 230643) at 44100 Hz.
+The [method](../../docs/importer/README.md) produces a simulation from a short excerpt.
+La simulación resume un fragmento del audio original. No contiene la grabación.
+
+WAV SHA-256 `0e186d5208299c584ba71ece60e806efe2f59bf0cfb18eaf6740d540c8271224`
+
+[MIT graph](../../LICENSE) · [Attribution and source terms](../../NOTICE.md)

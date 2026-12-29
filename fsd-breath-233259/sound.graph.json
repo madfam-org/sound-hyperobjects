@@ -1,0 +1,184 @@
+{
+  "version": "1.2.0",
+  "kernel": "sound",
+  "units": "mm",
+  "nodes": [
+    {
+      "id": "input",
+      "type": "drive"
+    },
+    {
+      "id": "contact",
+      "type": "excite",
+      "inputs": {
+        "drive": "input"
+      }
+    },
+    {
+      "id": "partials",
+      "type": "partials",
+      "params": {
+        "modes": [
+          {
+            "ratio": 1,
+            "gain": 1.0,
+            "t60_s": 6.8536
+          },
+          {
+            "ratio": 2.8846997,
+            "gain": 0.17373,
+            "t60_s": 8
+          },
+          {
+            "ratio": 3.9830429,
+            "gain": 0.09981,
+            "t60_s": 8
+          },
+          {
+            "ratio": 4.5337402,
+            "gain": 0.084684,
+            "t60_s": 7.4195
+          },
+          {
+            "ratio": 6.1315816,
+            "gain": 0.160149,
+            "t60_s": 7.168
+          },
+          {
+            "ratio": 7.6390055,
+            "gain": 0.116993,
+            "t60_s": 4.7158
+          },
+          {
+            "ratio": 9.1016814,
+            "gain": 0.131034,
+            "t60_s": 2.2636
+          },
+          {
+            "ratio": 9.9079031,
+            "gain": 0.132939,
+            "t60_s": 2.0749
+          },
+          {
+            "ratio": 10.4900162,
+            "gain": 0.153326,
+            "t60_s": 2.2007
+          },
+          {
+            "ratio": 28.1666837,
+            "gain": 0.123072,
+            "t60_s": 1.3833
+          },
+          {
+            "ratio": 30.0650638,
+            "gain": 0.106787,
+            "t60_s": 1.0689
+          },
+          {
+            "ratio": 38.9981773,
+            "gain": 0.087875,
+            "t60_s": 1.1318
+          }
+        ]
+      }
+    },
+    {
+      "id": "damping",
+      "type": "decay",
+      "inputs": {
+        "modes": "partials"
+      },
+      "params": {
+        "factor": 1
+      }
+    },
+    {
+      "id": "body",
+      "type": "resonate",
+      "inputs": {
+        "excitation": "contact",
+        "modes": "damping"
+      }
+    },
+    {
+      "id": "output",
+      "type": "envelope",
+      "inputs": {
+        "spectrum": "body"
+      },
+      "params": {
+        "attack_ms": 39.4104
+      }
+    }
+  ],
+  "outputs": {
+    "voice": "output"
+  },
+  "meta": {
+    "licence": "MIT",
+    "notice": "MIT License\n\nCopyright (c) 2026 Innovaciones MADFAM S.A.S. de C.V.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "study": {
+      "family": "voices",
+      "tags": [
+        "air",
+        "breath",
+        "inhale",
+        "exhale"
+      ],
+      "hz": 48.829,
+      "duration_s": 1.591,
+      "end_ratio": 1,
+      "noise": 0.4245,
+      "pulse_hz": 0,
+      "depth": 0
+    },
+    "provenance": {
+      "library": "FSD50K",
+      "id": "233259",
+      "creator": "xavimuse",
+      "licence": "CC0-1.0",
+      "url": "https://freesound.org/people/xavimuse/sounds/233259/",
+      "revision": "4060432",
+      "member": "FSD50K.eval_audio/233259.wav",
+      "sha256": "61d754eae534ce1105f3c46e72c9b80b8625f822a38b45130aa52dd8c9514810",
+      "part": "FSD50K.eval_audio.z01",
+      "offset": 874051213,
+      "compressed_size": 97414,
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "analysis": {
+        "method": "modal-sketch-v1",
+        "rate_hz": 44100,
+        "channels": 1,
+        "source_frames": 73159,
+        "start_frame": 0,
+        "end_frame": 73159,
+        "fft_size": 4096,
+        "hop_frames": 441,
+        "peak_bins": [
+          5,
+          13,
+          18,
+          21,
+          28,
+          35,
+          41,
+          45,
+          48,
+          128,
+          136,
+          177
+        ]
+      },
+      "licence_evidence": "https://zenodo.org/api/records/4060432/files/FSD50K.metadata.zip/content",
+      "metadata_sha256": "9a738e032546f9a2c6e3d04566928d04a65fb79b422cc9d78bb781723537bd19",
+      "dataset": {
+        "title": "FSD50K v1.0",
+        "creator": "Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font and Xavier Serra",
+        "source": "https://doi.org/10.5281/zenodo.4060432",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Selected clips, grouped and translated labels, extracted spectral parameters."
+      }
+    }
+  }
+}

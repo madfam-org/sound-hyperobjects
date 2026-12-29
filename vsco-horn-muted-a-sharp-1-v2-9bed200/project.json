@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-horn-muted-a-sharp-1-v2-9bed200",
+  "version": "0.1.0",
+  "name": {
+    "en": "French horn muted · A#1 v2",
+    "es": "Trompa con sordina · A#1 v2"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Brass/F Horn/mute/MOHorn_mute_A#1_v2_1.wav). 12 peaks from frames 31357 to 207757 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

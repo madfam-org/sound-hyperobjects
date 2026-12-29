@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-double-bass-pizzicato-a1-v1-4ccbcc4",
+  "version": "0.1.0",
+  "name": {
+    "en": "Double bass pizzicato · A1 v1",
+    "es": "Contrabajo pizzicato · A1 v1"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr2.wav). 6 peaks from frames 0 to 121342 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

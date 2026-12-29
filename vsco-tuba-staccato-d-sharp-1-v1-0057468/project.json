@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-tuba-staccato-d-sharp-1-v1-0057468",
+  "version": "0.1.0",
+  "name": {
+    "en": "Tuba staccato · D#1 v1",
+    "es": "Tuba staccato · D#1 v1"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Brass/Tuba/stac/Tuba3_stac_D#1_v1_rr3_Sum.wav). 12 peaks from frames 0 to 25619 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "fsd-meow-173117",
+  "version": "0.1.0",
+  "name": {
+    "en": "Meow · 173117",
+    "es": "Maullido · 173117"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from FSD50K (FSD50K.eval_audio/173117.wav). 12 peaks from frames 0 to 167580 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

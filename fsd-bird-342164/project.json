@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "fsd-bird-342164",
+  "version": "0.1.0",
+  "name": {
+    "en": "Bird · 342164",
+    "es": "Ave · 342164"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from FSD50K (FSD50K.dev_audio/342164.wav). 12 peaks from frames 0 to 151552 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

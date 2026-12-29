@@ -1,16 +1,32 @@
 # Sound hyperobjects
 
-Browse 32 original sound studies across instruments, nature, voices and animals.
-Each cartridge holds an executable graph and a listening comparison in English
-and Spanish. Try the three vowels at 154 Hz in the [Vibes lab](https://vibes-lab.madfam.io/).
-Keeping the pitch steady makes the different groups of harmonics easier to hear.
+Explore **1,159 native graphs** for instruments, nature, human voices and animals.
+Open the [Vibes lab](https://vibes-lab.madfam.io/) to hear a short synthesis,
+inspect the node graph and change its reference frequency. Every cartridge has
+an English and Spanish name, an explanation of its origin and a listening comparison.
 
-All studies are simulations. The names describe sounds the graphs evoke.
-No recordings, speech, performances or field measurements were used.
-The [MIT licence](LICENSE) covers the original sound graphs and documentation.
-The geometry retains its own notice and licence.
+| Family | Hand-authored | From CC0 recordings | Browse |
+| --- | ---: | ---: | --- |
+| Instruments | 8 | 500 | [Strings, brass, woodwinds, piano and percussion](https://vibes-lab.madfam.io/?family=instruments) |
+| Nature | 8 | 250 | [Water, weather and other natural sounds](https://vibes-lab.madfam.io/?family=nature) |
+| Animals | 8 | 250 | [Birds, insects, amphibians and mammals](https://vibes-lab.madfam.io/?family=animals) |
+| Human voices | 8 | 127 | [Vowels, breathing and other nonverbal sounds](https://vibes-lab.madfam.io/?family=voices) |
+
+The [recording directory](docs/CATALOGUE.md) lists all 1,127 source-based
+models. Compare a [piccolo](vsco-piccolo-sustain-g6-9509e21/docs/README.md)
+with [thunder](fsd-thunder-151849/docs/README.md). Both have a dominant
+peak. Their weaker peaks sit at very different multiples of the reference.
+
+The [MIT licence](LICENSE) covers the original graph definitions and tools.
+[Source credits](NOTICE.md) preserve the separate CC0 terms and the CC BY 4.0
+dataset attribution. No audio is distributed. The [source lock](docs/sources.jsonl)
+and [analysis guide](docs/importer/README.md) let you verify and rebuild
+models from the pinned sources. Geometry retains its own notice and licence.
 
 ## Browse the collection
+
+These are the original 32 hand-authored studies. Try the three vowels at
+154 Hz to compare their harmonics at a steady pitch.
 
 ### Instruments
 
@@ -66,9 +82,9 @@ The geometry retains its own notice and licence.
 
 ## Inspect a study without a twin
 
-The `excite` node takes a frequency directly. These 29 graphs have the role
-`probe` and stay out of instrument banks, including the five instrument studies
-that have no physical target. With the sound-enabled specification installed,
+The `excite` node takes a frequency directly. All 1,127 recording-based studies
+and 29 hand-authored studies have the role `probe`. They stay out of instrument
+banks. With the sound-enabled specification installed,
 run this from the repository root.
 
 ```python

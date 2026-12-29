@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "fsd-fire-160485",
+  "version": "0.1.0",
+  "name": {
+    "en": "Fire · 160485",
+    "es": "Fuego · 160485"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from FSD50K (FSD50K.dev_audio/160485.wav). 12 peaks from frames 0 to 176061 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

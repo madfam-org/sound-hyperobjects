@@ -45,6 +45,7 @@ def check():
     families = Counter()
     spectra = set()
     index = (root / "README.md").read_text()
+    directory = (root / "docs/CATALOGUE.md").read_text()
     for slug, study in sounds.items():
         assert study["licence"] == "MIT", slug
         meta = study["graph"]["meta"]
@@ -52,7 +53,10 @@ def check():
         assert meta["notice"] == (root / "LICENSE").read_text().strip()
         notes = (root / slug / "docs/README.md").read_text(encoding="utf-8")
         assert all(name in notes for name in study["name"].values()), slug
-        assert f"]({slug}/docs/README.md)" in index, slug
+        if "provenance" in meta:
+            assert f"](../{slug}/docs/README.md)" in directory, slug
+        else:
+            assert f"]({slug}/docs/README.md)" in index, slug
         if study["excitation"]["role"] == "probe":
             assert study["excitation"]["kind"] == "excite", slug
             families[check_preview(study, notes)] += 1

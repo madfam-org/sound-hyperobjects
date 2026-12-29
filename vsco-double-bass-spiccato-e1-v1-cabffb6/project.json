@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-double-bass-spiccato-e1-v1-cabffb6",
+  "version": "0.1.0",
+  "name": {
+    "en": "Double bass spiccato · E1 v1",
+    "es": "Contrabajo spiccato · E1 v1"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Strings/Solo Contrabass/Spic/BKCtbss_Spic_E1_v1_rr2.wav). 12 peaks from frames 0 to 56856 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

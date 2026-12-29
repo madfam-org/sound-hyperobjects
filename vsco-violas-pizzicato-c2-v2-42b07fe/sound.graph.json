@@ -1,0 +1,165 @@
+{
+  "version": "1.2.0",
+  "kernel": "sound",
+  "units": "mm",
+  "nodes": [
+    {
+      "id": "input",
+      "type": "drive"
+    },
+    {
+      "id": "contact",
+      "type": "excite",
+      "inputs": {
+        "drive": "input"
+      }
+    },
+    {
+      "id": "partials",
+      "type": "partials",
+      "params": {
+        "modes": [
+          {
+            "ratio": 1,
+            "gain": 0.021704,
+            "t60_s": 3.584
+          },
+          {
+            "ratio": 1.9915709,
+            "gain": 1.0,
+            "t60_s": 3.2067
+          },
+          {
+            "ratio": 3.0616047,
+            "gain": 0.153554,
+            "t60_s": 1.3833
+          },
+          {
+            "ratio": 4.0053854,
+            "gain": 0.220316,
+            "t60_s": 0.9432
+          },
+          {
+            "ratio": 4.4649412,
+            "gain": 0.019703,
+            "t60_s": 0.8174
+          },
+          {
+            "ratio": 5.0512838,
+            "gain": 0.112984,
+            "t60_s": 1.006
+          },
+          {
+            "ratio": 6.1129037,
+            "gain": 0.049961,
+            "t60_s": 0.6916
+          },
+          {
+            "ratio": 7.0663798,
+            "gain": 0.020723,
+            "t60_s": 0.7545
+          },
+          {
+            "ratio": 8.08738,
+            "gain": 0.016817,
+            "t60_s": 0.6288
+          },
+          {
+            "ratio": 9.0182617,
+            "gain": 0.01542,
+            "t60_s": 0.9432
+          }
+        ]
+      }
+    },
+    {
+      "id": "damping",
+      "type": "decay",
+      "inputs": {
+        "modes": "partials"
+      },
+      "params": {
+        "factor": 1
+      }
+    },
+    {
+      "id": "body",
+      "type": "resonate",
+      "inputs": {
+        "excitation": "contact",
+        "modes": "damping"
+      }
+    },
+    {
+      "id": "output",
+      "type": "envelope",
+      "inputs": {
+        "spectrum": "body"
+      },
+      "params": {
+        "attack_ms": 50
+      }
+    }
+  ],
+  "outputs": {
+    "voice": "output"
+  },
+  "meta": {
+    "licence": "MIT",
+    "notice": "MIT License\n\nCopyright (c) 2026 Innovaciones MADFAM S.A.S. de C.V.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "study": {
+      "family": "instruments",
+      "tags": [
+        "strings",
+        "violas",
+        "pizzicato",
+        "c2",
+        "plucked",
+        "orchestra",
+        "vsco"
+      ],
+      "hz": 131.094,
+      "duration_s": 0.963,
+      "end_ratio": 1,
+      "noise": 0.0216,
+      "pulse_hz": 0,
+      "depth": 0
+    },
+    "provenance": {
+      "library": "VSCO 2 CE",
+      "id": "42b07fe5c91fa44ce0c1a9708d9a2c31ed72d273",
+      "creator": "Versilian Studios / Sam Gossner, Ivy Audio / Simon Dalzell",
+      "licence": "CC0-1.0",
+      "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Viola%20Section/pizz/ViolaEns_pizz_C2_v2_rr1.wav",
+      "revision": "52ceb8232052f43e60090dbdccc6eff7d0252ac2",
+      "member": "Strings/Viola Section/pizz/ViolaEns_pizz_C2_v2_rr1.wav",
+      "sha256": "429885f184be27c2cd73859c38ff215330b2774a2b069ad592e3cf36a4344245",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "analysis": {
+        "method": "modal-sketch-v1",
+        "rate_hz": 44100,
+        "channels": 2,
+        "source_frames": 105293,
+        "start_frame": 0,
+        "end_frame": 105293,
+        "fft_size": 4096,
+        "hop_frames": 441,
+        "peak_bins": [
+          12,
+          24,
+          37,
+          49,
+          54,
+          62,
+          74,
+          86,
+          98,
+          110
+        ]
+      },
+      "licence_evidence": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/LICENSE",
+      "credits": "Sample editing by Elan Hickler / Soundemote",
+      "homepage": "https://versilian-studios.com/vsco-community/"
+    }
+  }
+}

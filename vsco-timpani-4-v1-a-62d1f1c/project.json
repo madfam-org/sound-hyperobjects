@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-timpani-4-v1-a-62d1f1c",
+  "version": "0.1.0",
+  "name": {
+    "en": "Timpani 4 · v1 · A",
+    "es": "Timbal 4 · v1 · A"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Percussion/Timpani/Timpani4_Hit_v1_rr1_Sum.wav). 12 peaks from frames 0 to 176400 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

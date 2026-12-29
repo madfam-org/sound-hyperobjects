@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-violins-pizzicato-g4-v1-99ac3b6",
+  "version": "0.1.0",
+  "name": {
+    "en": "Violins pizzicato · G4 v1",
+    "es": "Violines pizzicato · G4 v1"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr2.wav). 12 peaks from frames 0 to 20643 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

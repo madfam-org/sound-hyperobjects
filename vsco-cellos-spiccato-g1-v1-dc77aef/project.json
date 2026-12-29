@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-cellos-spiccato-g1-v1-dc77aef",
+  "version": "0.1.0",
+  "name": {
+    "en": "Cellos spiccato · G1 v1",
+    "es": "Violonchelos spiccato · G1 v1"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Strings/Cello Section/spic/spic_G1_v1_RR2.wav). 12 peaks from frames 0 to 82565 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

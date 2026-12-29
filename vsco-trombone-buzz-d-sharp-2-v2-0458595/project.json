@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "vsco-trombone-buzz-d-sharp-2-v2-0458595",
+  "version": "0.1.0",
+  "name": {
+    "en": "Trombone buzz · D#2 v2",
+    "es": "Trombón zumbido · D#2 v2"
+  },
+  "licence": "MIT",
+  "basis": "Spectral model from VSCO 2 CE (Brass/OldTrombone/Buzz/Trombone_Buzz_D#2_v2_1.wav). 12 peaks from frames 0 to 115405 at 44100 Hz. The lowest retained peak sets the reference. The preview approximates tone and decay. Pitch, motion and physical dimensions cannot be inferred from this model alone.",
+  "graph_file": "sound.graph.json"
+}

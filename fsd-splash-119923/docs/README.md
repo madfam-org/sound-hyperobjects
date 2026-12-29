@@ -1,0 +1,28 @@
+# Splash · 119923 / Salpicadura · 119923
+
+[Open in Vibes](https://vibes-lab.madfam.io/#fsd-splash-119923) · [Graph](../sound.graph.json) · [Manifest](../project.json)
+
+The model starts at 2500.242 Hz. The strongest of its 12 modes is near 3670.92 Hz
+and takes an estimated 8 s to fall 60 dB. Try [Rain on glass](../../rain-on-glass/docs/README.md)
+at the same frequency. Listen for the balance between noise and tone. The
+preview mixes in 88.0% filtered noise here and 34.0% in the comparison.
+
+El modelo comienza en 2500.242 Hz. El modo de mayor amplitud está cerca de 3670.92 Hz
+y tarda aproximadamente 8 s en caer 60 dB. Prueba [Lluvia sobre vidrio](../../rain-on-glass/docs/README.md)
+a la misma frecuencia. Compara el ruido filtrado de este modelo (88.0%)
+con el del otro (34.0%).
+
+## Source / Origen
+
+[FSD50K · 119923](https://freesound.org/people/ftpalad/sounds/119923/) by ftpalad · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+FSD50K v1.0 · Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font and Xavier Serra.
+Selected and relabelled for spectral analysis. [Dataset](https://doi.org/10.5281/zenodo.4060432) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Analysis uses frames [38808, 215208) at 44100 Hz.
+The [method](../../docs/importer/README.md) produces a simulation from a short excerpt.
+La simulación resume un fragmento del audio original. No contiene la grabación.
+
+WAV SHA-256 `9fa22cf7b28d5d1e4a97cbf84f5ab1222f2653cf5658414036d639766ec1814f`
+
+[MIT graph](../../LICENSE) · [Attribution and source terms](../../NOTICE.md)
