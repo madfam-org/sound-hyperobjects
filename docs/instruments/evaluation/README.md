@@ -10,39 +10,42 @@ pairs, summaries and player versions are available at both links.
 
 The table below uses the current player. One setting changes between
 members of each pair, the strength of the fitted response. Geometry,
-control, graph, seed and stereo renderer stay fixed. No recording
-enters the player. The [air study](../bench/observations/README.md) and
+control, graph, seed and stereo renderer stay fixed. The player synthesises the signal from the graph alone. The [air study](../bench/observations/README.md) and
 [development comparisons](../bench/transfer/README.md) stay separate.
 
-## What changed in the player
+## Changes since the first test
 
-The [mallet release](https://github.com/madfam-org/sound-hyperobjects/tree/ce2be81b60acb97ae90bb04c00e8508532a0cf8a/docs/instruments/evaluation)
-revised the decay on four bar instruments. The **24 calibrated comparisons**
-from that change still have identical scores. See the separate
-[test on other recordings](../bench/strikes/README.md) for the differences
-between metal bars, xylophone and bamboo marimba.
+The [paired-effort fit](../bench/transfer/effort/README.md) changes
+bassoon, electric guitar, harmonica and saxophone. We kept the two
+observed main effort levels and separated direct pickup from clean amp.
+Against the [previous release](https://github.com/madfam-org/sound-hyperobjects/tree/9caa4603f9c54b9b26a21ffc6d746a04cd26e9cd/docs/instruments/evaluation)
+the 80 fitted comparisons for these four instruments had lower spectral
+error in 55 cases, higher in nine and equal in 16. Median spectral error
+fell from 8.70 to 7.99 dB, median level error fell from 4.83 to 4.60 dB
+and median overlap rose from 0.852 to 0.865. All uncalibrated scores
+stayed the same. Electric guitar signal labels now distinguish the two
+paths. The [per-effort results](../bench/transfer/effort/replay.json)
+include four regressions on firmer clean guitar notes, three on bassoon
+and two on saxophone.
 
-The [latest change](../bench/transfer/README.md) reduces the fitted noise
-on nine pitched models after initial contact. Compared with the mallet
-release, **142 calibrated comparisons** changed. All other 1,003 rows,
-including every render without calibration, stayed identical. Median
-spectral error fell from 9.36 to 8.17 dB, with lower error on 138 of the
-142. The four increases were on flute, horn, trombone and tuba. Median
-level error rose from 4.202 to 4.203 dB. Median overlap rose from 0.887
-to 0.888.
+Two earlier changes still apply. A [noise study](../bench/transfer/residual/README.md)
+compared nine fitted responses after the attack. A separate
+[mallet study](../bench/mallets/README.md) compared the decay of four
+bar instruments. For different recordings and independent strikes see
+the [additional test](../bench/strikes/README.md). Results from those
+studies overlap with some of these rows. Do not add the sample counts.
 
-These two groups are **regression checks**. Their recordings remain
-excluded from fitting. Earlier results were visible during development,
-and the second group also informed which changes to release. For a fresh
-estimate of generalisation, collect separate recordings. The tables below
-compare calibration off and on within the current player.
+This release treats the entire reserved replay as a **regression check**.
+The recordings remained outside the calibration fit. Earlier scores were
+public during development. The effort selection was fixed before this
+replay. A fresh test requires other takes or a measured physical specimen.
 
-En nueve modelos ajustamos el ruido tras el ataque. Frente a la versión
-anterior, el error espectral bajó en 138 de 142 comparaciones y aumentó en
-cuatro. El error mediano de nivel subió 0,001 dB. Las tomas se reservaron
-antes de la calibración. Ya conocíamos sus resultados previos, por lo que
-esta repetición sirve para detectar retrocesos. La tabla compara el mismo
-motor con y sin calibración.
+Conservamos dos intensidades en cuatro instrumentos. En la guitarra
+eléctrica separamos la señal directa y la señal procesada en limpio.
+El error espectral bajó en 55 de 80 comparaciones, aumentó en nueve y
+quedó igual en 16. Los nueve retrocesos se detallan por instrumento e
+intensidad. Ya conocíamos los resultados anteriores de las grabaciones
+reservadas. Esta repetición permite detectar cambios en el modelo.
 
 ## Effect of calibration
 
@@ -55,14 +58,14 @@ microphone can give a different result.
 
 | Population | Matched pairs | Spectral error, dB ↓ | Level envelope error, dB ↓ | Spectral overlap ↑ |
 |---|---:|---:|---:|---:|
-| Top 50, all evaluated cases | 478 | 13.45 → 9.35 | 8.15 → 4.63 | 0.708 → 0.841 |
-| Full collection, including 12 additional designs | 547 | 13.36 → 9.32 | 8.24 → 4.65 | 0.712 → 0.845 |
-| Same instrument type, full collection | 441 | 12.89 → 9.31 | 8.00 → 4.38 | 0.737 → 0.866 |
+| Top 50, all evaluated cases | 478 | 13.45 → 9.16 | 8.15 → 4.60 | 0.708 → 0.844 |
+| Full collection, including 12 additional designs | 547 | 13.36 → 9.10 | 8.24 → 4.63 | 0.712 → 0.847 |
+| Same instrument type, full collection | 441 | 12.89 → 8.95 | 8.00 → 4.32 | 0.737 → 0.868 |
 
 Each cell compares medians before and after calibration. The underlying
 rows each count once. A model with more recordings contributes more rows.
-For the top 50, 453 of 478 comparisons improved on spectral error, 401 on
-the envelope and 392 on overlap. The overlap is a cosine similarity of
+For the top 50, 453 of 478 comparisons improved on spectral error, 405 on
+the envelope and 405 on overlap. The overlap is a cosine similarity of
 level-normalised band vectors. It has no interpretation as a percentage
 of realism. The published results cover the full offline renderer at
 48 kHz. Real-time clients may use fewer partials.
@@ -90,7 +93,7 @@ pitch. Events without a requested note stay outside these statistics.
 
 **Timbre.** Xylophone still has higher median band error after calibration
 than with mechanics alone, despite better overlap and envelope agreement.
-The marimba now improves on that metric. Tabla has the lowest median
+The marimba improves on that metric. Tabla has the lowest median
 calibrated overlap (0.46). Small groups and repeated takes of one pitch
 have especially limited scope.
 
@@ -106,7 +109,7 @@ response. Follow its name for the source relationship and geometry.
 | 2 | [Piano](../../../piano/docs/README.md) | direct | 39 | 0 | 14.86 → 9.67 | 5.16 → 3.35 | 0.73 → 0.91 | 0/39 |
 | 3 | [Violin](../../../violin/docs/README.md) | direct | 15 | 0 | 12.27 → 8.64 | 11.96 → 7.02 | 0.78 → 0.88 | 0/15 |
 | 4 | [Transverse flute](../../../flute/docs/README.md) | direct | 13 | 0 | 11.28 → 8.91 | 10.70 → 3.66 | 0.91 → 0.91 | 0/13 |
-| 5 | [Tenor saxophone](../../../saxophone/docs/README.md) | direct | 8 | 2 | 8.56 → 7.62 | 7.48 → 4.08 | 0.87 → 0.87 | 0/8 |
+| 5 | [Tenor saxophone](../../../saxophone/docs/README.md) | direct | 8 | 2 | 8.56 → 7.42 | 7.48 → 3.73 | 0.87 → 0.87 | 0/8 |
 | 6 | [Pipe organ](../../../pipe-organ/docs/README.md) | direct | 7 | 1 | 21.52 → 10.99 | 10.13 → 2.35 | 0.84 → 0.92 | 0/7 |
 | 7 | [Accordion](../../../accordion/docs/README.md) | direct | 2 | 1 | 15.34 → 12.61 | 8.59 → 2.96 | 0.51 → 0.61 | 0/2 |
 | 8 | [Drum kit](../../../drum-kit/docs/README.md) | components | 90 | 0 | 15.24 → 8.95 | 10.90 → 5.53 | 0.51 → 0.77 | — |
@@ -114,10 +117,10 @@ response. Follow its name for the source relationship and geometry.
 | 10 | [Trumpet](../../../trumpet/docs/README.md) | direct | 21 | 0 | 11.76 → 9.81 | 6.63 → 3.88 | 0.62 → 0.84 | 0/21 |
 | 11 | [Pedal harp](../../../harp/docs/README.md) | direct | 20 | 0 | 12.74 → 10.12 | 5.33 → 4.79 | 0.87 → 0.91 | 0/20 |
 | 12 | [Theremin](../../../theremin/docs/README.md) | — | 0 | 0 | — | — | — | — |
-| 13 | [Electric guitar](../../../electric-guitar/docs/README.md) | direct | 48 | 0 | 11.01 → 9.61 | 7.23 → 4.65 | 0.86 → 0.86 | 0/48 |
+| 13 | [Electric guitar](../../../electric-guitar/docs/README.md) | direct | 48 | 0 | 11.01 → 7.83 | 7.23 → 4.64 | 0.86 → 0.87 | 0/48 |
 | 14 | [Harpsichord](../../../harpsichord/docs/README.md) | direct | 12 | 0 | 11.54 → 9.00 | 3.71 → 3.12 | 0.79 → 0.85 | 0/12 |
 | 15 | [Oboe](../../../oboe/docs/README.md) | direct | 12 | 0 | 14.62 → 13.51 | 8.84 → 4.79 | 0.60 → 0.81 | 0/12 |
-| 16 | [Bassoon](../../../bassoon/docs/README.md) | direct | 16 | 0 | 13.78 → 8.13 | 12.18 → 4.29 | 0.57 → 0.86 | 0/16 |
+| 16 | [Bassoon](../../../bassoon/docs/README.md) | direct | 16 | 0 | 13.78 → 7.79 | 12.18 → 3.85 | 0.57 → 0.87 | 0/16 |
 | 17 | [Bagpipe](../../../bagpipe/docs/README.md) | direct | 4 | 1 | 21.86 → 11.81 | 3.09 → 2.62 | 0.32 → 0.86 | 0/4 |
 | 18 | [Mandolin](../../../mandolin/docs/README.md) | — | 0 | 0 | — | — | — | — |
 | 19 | [French horn](../../../horn/docs/README.md) | direct | 5 | 0 | 17.79 → 7.92 | 9.04 → 5.08 | 0.60 → 0.91 | 0/5 |
@@ -127,7 +130,7 @@ response. Follow its name for the source relationship and geometry.
 | 23 | [Six-course lute](../../../lute/docs/README.md) | — | 0 | 0 | — | — | — | — |
 | 24 | [Oud](../../../oud/docs/README.md) | — | 0 | 0 | — | — | — | — |
 | 25 | [Tuba](../../../tuba/docs/README.md) | direct | 9 | 0 | 16.80 → 9.18 | 9.09 → 6.20 | 0.75 → 0.89 | 0/9 |
-| 26 | [Harmonica](../../../harmonica/docs/README.md) | direct | 8 | 2 | 11.70 → 9.94 | 16.03 → 6.76 | 0.75 → 0.77 | 0/8 |
+| 26 | [Harmonica](../../../harmonica/docs/README.md) | direct | 8 | 2 | 11.70 → 9.74 | 16.03 → 6.06 | 0.75 → 0.81 | 0/8 |
 | 27 | [Sitar](../../../sitar/docs/README.md) | direct | 4 | 1 | 12.85 → 6.89 | 2.41 → 1.62 | 0.65 → 0.91 | 0/4 |
 | 28 | [Xylophone](../../../xylophone/docs/README.md) | direct | 6 | 6 | 9.08 → 9.34 | 13.91 → 4.40 | 0.92 → 0.93 | 0/6 |
 | 29 | [Recorder](../../../recorder/docs/README.md) | direct | 7 | 3 | 14.51 → 8.95 | 2.95 → 2.16 | 0.92 → 0.97 | 0/7 |

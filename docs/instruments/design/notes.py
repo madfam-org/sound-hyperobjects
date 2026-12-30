@@ -6,6 +6,7 @@ from collections import Counter
 from html import escape
 
 from .catalogue import SOLVERS, peer
+from .voicing import PAIRED_EFFORT
 
 HINTS = {
     "strings": (
@@ -197,6 +198,51 @@ def notes(name, net, port, ref, records):
             f"La licencia MIT cubre el grafo. El ensamble conserva su licencia ({', '.join(origin['licences'])})."
         ),
     ]
+    if slug in PAIRED_EFFORT and ids:
+        main = next(g for g in response["gestures"] if g["name"] == "main")
+        low, high = main["touch"]
+        body.extend(
+            [
+                "",
+                "## Playing strength · Intensidad",
+                "",
+                (
+                    f"Set `velocity` to `{low}` and then `{high}` at the same position. "
+                    "The graph interpolates between the two observed effort levels. "
+                    "Each estimate pools nearby pitches and efforts. The settings are relative."
+                ),
+                "",
+                (
+                    f"Prueba `velocity` en `{low}` y después en `{high}` en la misma posición. "
+                    "El grafo interpola entre dos intensidades relativas. Para estimar cada "
+                    "respuesta se combinan alturas e intensidades cercanas."
+                ),
+            ]
+        )
+        if slug == "electric-guitar":
+            body.extend(
+                [
+                    "",
+                    (
+                        'Use `technique: "main"` for the direct pickup and `technique: "clean"` '
+                        "for the clean amplifier response. The graph estimates the effect on "
+                        "the sound from paired recordings. It does not simulate a specific circuit."
+                    ),
+                    "",
+                    (
+                        'Usa `technique: "main"` para la señal directa de la pastilla y '
+                        '`technique: "clean"` para la respuesta del amplificador en limpio. '
+                        "El grafo estima el efecto a partir de grabaciones emparejadas. "
+                        "No simula un circuito específico."
+                    ),
+                ]
+            )
+        body.extend(
+            [
+                "",
+                "[Omitted pitches and limitations · Pruebas y límites](../../docs/instruments/bench/transfer/effort/README.md)",
+            ]
+        )
     if ids:
         body.extend(["", credit_table(ids, records)])
     return "\n".join(body) + "\n"

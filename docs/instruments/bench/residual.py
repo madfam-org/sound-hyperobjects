@@ -16,6 +16,7 @@ from .plan import HERE, digest, encode, external, table, versions
 PILOT = {"bassoon", "saxophone"}
 CONTROLS = {"clarinet", "oboe", "bagpipe"}
 PREVIOUS = "bd794dd834255165bbd8c8c4c98d79ffcb824f1aeff318c65f25b75dc6b25124"
+HISTORICAL_PLAYER = "ce2be81b60acb97ae90bb04c00e8508532a0cf8a"
 HOME = t.HOME / "residual"
 require = t.require
 
@@ -50,7 +51,9 @@ def trial(features):
             for training, test, labels in t.assignments(slug, net, selected):
                 if not any(r["port"] is not None for r in labels):
                     continue
-                response = t.reduce(slug, training, samples, net["response"])
+                response = t.reduce(
+                    slug, training, samples, net["response"], previous=True
+                )
                 model = {**program, "instrument": {**net, "response": response}}
                 results = t.measured(send, model, test, features, (1,))
                 for r in labels:
@@ -168,13 +171,10 @@ def selected(rows, probe):
 
 
 def verify(probe, prior):
-    data = (t.HOME / "folds.csv").read_bytes()
-    reserved = (HERE / "evaluation" / "pairs.csv").read_bytes()
-    require(
-        digest(data)
-        == json.loads((t.HOME / "snapshot.json").read_bytes())["results_sha256"],
-        "Changed transfer ledger",
-    )
+    # Recheck the exact experiment as released, before the later change
+    # to the effort grid. Both archived tables are pinned by SHA-256.
+    data = t.previous_folds()
+    reserved = t.previous_pairs()
     development, eligible = selected(read(data), probe)
     items = [r for r in matched(reserved) if r["model"] in eligible]
     repeated = join(items, prior, development=False)
@@ -183,7 +183,7 @@ def verify(probe, prior):
         "Release does not meet reserved checks",
     )
     return {
-        "previous": t.PLAYER,
+        "previous": HISTORICAL_PLAYER,
         "previous_pairs_sha256": PREVIOUS,
         "reserved_pairs_sha256": digest(reserved),
         "folds_sha256": digest(data),
@@ -209,8 +209,11 @@ def check(folder=HOME):
 
 
 def publish(probe, previous, where):
-    require(digest(previous) == PREVIOUS, f"Use evaluation/pairs.csv from {t.PLAYER}")
-    _, eligible = selected(read((t.HOME / "folds.csv").read_bytes()), probe)
+    require(
+        digest(previous) == PREVIOUS,
+        f"Use evaluation/pairs.csv from {HISTORICAL_PLAYER}",
+    )
+    _, eligible = selected(read(t.previous_folds()), probe)
     prior = table([short(r) for r in matched(previous) if r["model"] in eligible])
     snapshot = verify(probe, prior)
     where.mkdir(parents=True)

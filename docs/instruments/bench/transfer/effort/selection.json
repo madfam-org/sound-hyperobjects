@@ -1,0 +1,1355 @@
+{
+  "folds_sha256": "24d8a391c30799b961269ac570b15095046332f983d4cf60941ef221eeef4fe3",
+  "previous": "9caa4603f9c54b9b26a21ffc6d746a04cd26e9cd",
+  "results": {
+    "bassoon": {
+      "paired_midi": [
+        34,
+        37,
+        41,
+        43,
+        45,
+        46,
+        55,
+        63,
+        64,
+        67,
+        68,
+        72
+      ],
+      "release": {
+        "bands_db": {
+          "base": 14.140358,
+          "calibration": {
+            "groups_improved": 14,
+            "improved": 33,
+            "median_change": -5.488657,
+            "ties": 0,
+            "worse": 0
+          },
+          "current": 7.550144,
+          "previous": 7.948097,
+          "update": {
+            "groups_improved": 9,
+            "improved": 12,
+            "median_change": 0.0,
+            "ties": 18,
+            "worse": 3
+          }
+        },
+        "efforts": [
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 9,
+              "improved": 12,
+              "median_change": -0.451989,
+              "ties": 0,
+              "worse": 3
+            },
+            "effort": 0.28,
+            "level_db": {
+              "groups_improved": 10,
+              "improved": 12,
+              "median_change": -0.596447,
+              "ties": 0,
+              "worse": 3
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 10,
+              "improved": 12,
+              "median_change": 0.004255,
+              "ties": 0,
+              "worse": 3
+            },
+            "pairs": 15,
+            "path": "main"
+          },
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 18,
+              "worse": 0
+            },
+            "effort": 0.54,
+            "level_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 18,
+              "worse": 0
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 18,
+              "worse": 0
+            },
+            "pairs": 18,
+            "path": "main"
+          }
+        ],
+        "groups": 14,
+        "level_db": {
+          "base": 10.175022,
+          "calibration": {
+            "groups_improved": 13,
+            "improved": 30,
+            "median_change": -5.01842,
+            "ties": 0,
+            "worse": 3
+          },
+          "current": 4.05825,
+          "previous": 4.515645,
+          "update": {
+            "groups_improved": 9,
+            "improved": 12,
+            "median_change": 0.0,
+            "ties": 18,
+            "worse": 3
+          }
+        },
+        "overlap": {
+          "base": 0.55147,
+          "calibration": {
+            "groups_improved": 14,
+            "improved": 31,
+            "median_change": 0.336151,
+            "ties": 0,
+            "worse": 2
+          },
+          "current": 0.882947,
+          "previous": 0.879669,
+          "update": {
+            "groups_improved": 8,
+            "improved": 12,
+            "median_change": 0.0,
+            "ties": 18,
+            "worse": 3
+          }
+        },
+        "pairs": 33,
+        "supported": true
+      },
+      "retained": true,
+      "two_efforts": {
+        "bands_db": {
+          "base": 14.140358,
+          "calibration": {
+            "groups_improved": 14,
+            "improved": 33,
+            "median_change": -5.488657,
+            "ties": 0,
+            "worse": 0
+          },
+          "current": 7.550144,
+          "previous": 7.948097,
+          "update": {
+            "groups_improved": 9,
+            "improved": 12,
+            "median_change": 0.0,
+            "ties": 18,
+            "worse": 3
+          }
+        },
+        "efforts": [
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 9,
+              "improved": 12,
+              "median_change": -0.451989,
+              "ties": 0,
+              "worse": 3
+            },
+            "effort": 0.28,
+            "level_db": {
+              "groups_improved": 10,
+              "improved": 12,
+              "median_change": -0.596447,
+              "ties": 0,
+              "worse": 3
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 10,
+              "improved": 12,
+              "median_change": 0.004255,
+              "ties": 0,
+              "worse": 3
+            },
+            "pairs": 15,
+            "path": "main"
+          },
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 18,
+              "worse": 0
+            },
+            "effort": 0.54,
+            "level_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 18,
+              "worse": 0
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 18,
+              "worse": 0
+            },
+            "pairs": 18,
+            "path": "main"
+          }
+        ],
+        "groups": 14,
+        "level_db": {
+          "base": 10.175022,
+          "calibration": {
+            "groups_improved": 13,
+            "improved": 30,
+            "median_change": -5.01842,
+            "ties": 0,
+            "worse": 3
+          },
+          "current": 4.05825,
+          "previous": 4.515645,
+          "update": {
+            "groups_improved": 9,
+            "improved": 12,
+            "median_change": 0.0,
+            "ties": 18,
+            "worse": 3
+          }
+        },
+        "overlap": {
+          "base": 0.55147,
+          "calibration": {
+            "groups_improved": 14,
+            "improved": 31,
+            "median_change": 0.336151,
+            "ties": 0,
+            "worse": 2
+          },
+          "current": 0.882947,
+          "previous": 0.879669,
+          "update": {
+            "groups_improved": 8,
+            "improved": 12,
+            "median_change": 0.0,
+            "ties": 18,
+            "worse": 3
+          }
+        },
+        "pairs": 33,
+        "supported": true
+      }
+    },
+    "electric-guitar": {
+      "paired_midi": [
+        36,
+        40,
+        45,
+        48,
+        50,
+        52,
+        59,
+        61,
+        64,
+        72,
+        74
+      ],
+      "release": {
+        "bands_db": {
+          "base": 10.754003,
+          "calibration": {
+            "groups_improved": 14,
+            "improved": 176,
+            "median_change": -2.70101,
+            "ties": 0,
+            "worse": 4
+          },
+          "current": 7.965747,
+          "previous": 9.583759,
+          "update": {
+            "groups_improved": 14,
+            "improved": 155,
+            "median_change": -0.816377,
+            "ties": 0,
+            "worse": 25
+          }
+        },
+        "efforts": [
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 10,
+              "improved": 35,
+              "median_change": -3.102582,
+              "ties": 0,
+              "worse": 0
+            },
+            "effort": 0.3,
+            "level_db": {
+              "groups_improved": 5,
+              "improved": 25,
+              "median_change": -1.293554,
+              "ties": 0,
+              "worse": 10
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 8,
+              "improved": 30,
+              "median_change": 0.103927,
+              "ties": 0,
+              "worse": 5
+            },
+            "pairs": 35,
+            "path": "clean"
+          },
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 8,
+              "improved": 30,
+              "median_change": -0.050111,
+              "ties": 0,
+              "worse": 25
+            },
+            "effort": 0.6,
+            "level_db": {
+              "groups_improved": 6,
+              "improved": 20,
+              "median_change": 0.053242,
+              "ties": 0,
+              "worse": 35
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 8,
+              "improved": 32,
+              "median_change": 0.006626,
+              "ties": 0,
+              "worse": 23
+            },
+            "pairs": 55,
+            "path": "clean"
+          },
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 10,
+              "improved": 35,
+              "median_change": -2.361079,
+              "ties": 0,
+              "worse": 0
+            },
+            "effort": 0.3,
+            "level_db": {
+              "groups_improved": 7,
+              "improved": 23,
+              "median_change": -1.05832,
+              "ties": 0,
+              "worse": 12
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 10,
+              "improved": 35,
+              "median_change": 0.074572,
+              "ties": 0,
+              "worse": 0
+            },
+            "pairs": 35,
+            "path": "main"
+          },
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 14,
+              "improved": 55,
+              "median_change": -0.644807,
+              "ties": 0,
+              "worse": 0
+            },
+            "effort": 0.6,
+            "level_db": {
+              "groups_improved": 8,
+              "improved": 30,
+              "median_change": -0.007701,
+              "ties": 0,
+              "worse": 25
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 12,
+              "improved": 37,
+              "median_change": 0.010348,
+              "ties": 0,
+              "worse": 18
+            },
+            "pairs": 55,
+            "path": "main"
+          }
+        ],
+        "groups": 14,
+        "level_db": {
+          "base": 5.746767,
+          "calibration": {
+            "groups_improved": 14,
+            "improved": 158,
+            "median_change": -2.31409,
+            "ties": 0,
+            "worse": 22
+          },
+          "current": 3.566584,
+          "previous": 4.024501,
+          "update": {
+            "groups_improved": 9,
+            "improved": 98,
+            "median_change": -0.041308,
+            "ties": 0,
+            "worse": 82
+          }
+        },
+        "overlap": {
+          "base": 0.821201,
+          "calibration": {
+            "groups_improved": 13,
+            "improved": 142,
+            "median_change": 0.063333,
+            "ties": 0,
+            "worse": 38
+          },
+          "current": 0.887543,
+          "previous": 0.860111,
+          "update": {
+            "groups_improved": 13,
+            "improved": 134,
+            "median_change": 0.028886,
+            "ties": 0,
+            "worse": 46
+          }
+        },
+        "pairs": 180,
+        "supported": true
+      },
+      "retained": true,
+      "two_efforts": {
+        "bands_db": {
+          "base": 10.754003,
+          "calibration": {
+            "groups_improved": 13,
+            "improved": 170,
+            "median_change": -2.192362,
+            "ties": 0,
+            "worse": 10
+          },
+          "current": 8.516415,
+          "previous": 9.583759,
+          "update": {
+            "groups_improved": 8,
+            "improved": 70,
+            "median_change": 0.0,
+            "ties": 110,
+            "worse": 0
+          }
+        },
+        "efforts": [
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 10,
+              "improved": 70,
+              "median_change": -2.490041,
+              "ties": 0,
+              "worse": 0
+            },
+            "effort": 0.3,
+            "level_db": {
+              "groups_improved": 7,
+              "improved": 48,
+              "median_change": -1.450948,
+              "ties": 0,
+              "worse": 22
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 10,
+              "improved": 70,
+              "median_change": 0.088458,
+              "ties": 0,
+              "worse": 0
+            },
+            "pairs": 70,
+            "path": "main"
+          },
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 110,
+              "worse": 0
+            },
+            "effort": 0.6,
+            "level_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 110,
+              "worse": 0
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 110,
+              "worse": 0
+            },
+            "pairs": 110,
+            "path": "main"
+          }
+        ],
+        "groups": 14,
+        "level_db": {
+          "base": 5.746767,
+          "calibration": {
+            "groups_improved": 14,
+            "improved": 158,
+            "median_change": -2.367858,
+            "ties": 0,
+            "worse": 22
+          },
+          "current": 3.53916,
+          "previous": 4.024501,
+          "update": {
+            "groups_improved": 0,
+            "improved": 48,
+            "median_change": 0.0,
+            "ties": 110,
+            "worse": 22
+          }
+        },
+        "overlap": {
+          "base": 0.821201,
+          "calibration": {
+            "groups_improved": 13,
+            "improved": 142,
+            "median_change": 0.061673,
+            "ties": 0,
+            "worse": 38
+          },
+          "current": 0.881336,
+          "previous": 0.860111,
+          "update": {
+            "groups_improved": 8,
+            "improved": 70,
+            "median_change": 0.0,
+            "ties": 110,
+            "worse": 0
+          }
+        },
+        "pairs": 180,
+        "supported": true
+      }
+    },
+    "harmonica": {
+      "paired_midi": [
+        60,
+        64,
+        67,
+        76,
+        79,
+        84,
+        91,
+        96
+      ],
+      "release": {
+        "bands_db": {
+          "base": 11.611583,
+          "calibration": {
+            "groups_improved": 7,
+            "improved": 23,
+            "median_change": -1.700958,
+            "ties": 0,
+            "worse": 8
+          },
+          "current": 10.400157,
+          "previous": 10.633601,
+          "update": {
+            "groups_improved": 0,
+            "improved": 8,
+            "median_change": 0.0,
+            "ties": 23,
+            "worse": 0
+          }
+        },
+        "efforts": [
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 8,
+              "improved": 8,
+              "median_change": -0.320127,
+              "ties": 0,
+              "worse": 0
+            },
+            "effort": 0.27,
+            "level_db": {
+              "groups_improved": 8,
+              "improved": 8,
+              "median_change": -2.623895,
+              "ties": 0,
+              "worse": 0
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 8,
+              "improved": 8,
+              "median_change": 0.057264,
+              "ties": 0,
+              "worse": 0
+            },
+            "pairs": 8,
+            "path": "main"
+          },
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 23,
+              "worse": 0
+            },
+            "effort": 0.58,
+            "level_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 23,
+              "worse": 0
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 23,
+              "worse": 0
+            },
+            "pairs": 23,
+            "path": "main"
+          }
+        ],
+        "groups": 8,
+        "level_db": {
+          "base": 12.616158,
+          "calibration": {
+            "groups_improved": 8,
+            "improved": 29,
+            "median_change": -6.918533,
+            "ties": 0,
+            "worse": 2
+          },
+          "current": 5.619634,
+          "previous": 6.268908,
+          "update": {
+            "groups_improved": 0,
+            "improved": 8,
+            "median_change": 0.0,
+            "ties": 23,
+            "worse": 0
+          }
+        },
+        "overlap": {
+          "base": 0.797268,
+          "calibration": {
+            "groups_improved": 4,
+            "improved": 19,
+            "median_change": 0.02371,
+            "ties": 0,
+            "worse": 12
+          },
+          "current": 0.822614,
+          "previous": 0.804392,
+          "update": {
+            "groups_improved": 0,
+            "improved": 8,
+            "median_change": 0.0,
+            "ties": 23,
+            "worse": 0
+          }
+        },
+        "pairs": 31,
+        "supported": true
+      },
+      "retained": true,
+      "two_efforts": {
+        "bands_db": {
+          "base": 11.611583,
+          "calibration": {
+            "groups_improved": 7,
+            "improved": 23,
+            "median_change": -1.700958,
+            "ties": 0,
+            "worse": 8
+          },
+          "current": 10.400157,
+          "previous": 10.633601,
+          "update": {
+            "groups_improved": 0,
+            "improved": 8,
+            "median_change": 0.0,
+            "ties": 23,
+            "worse": 0
+          }
+        },
+        "efforts": [
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 8,
+              "improved": 8,
+              "median_change": -0.320127,
+              "ties": 0,
+              "worse": 0
+            },
+            "effort": 0.27,
+            "level_db": {
+              "groups_improved": 8,
+              "improved": 8,
+              "median_change": -2.623895,
+              "ties": 0,
+              "worse": 0
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 8,
+              "improved": 8,
+              "median_change": 0.057264,
+              "ties": 0,
+              "worse": 0
+            },
+            "pairs": 8,
+            "path": "main"
+          },
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 23,
+              "worse": 0
+            },
+            "effort": 0.58,
+            "level_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 23,
+              "worse": 0
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 23,
+              "worse": 0
+            },
+            "pairs": 23,
+            "path": "main"
+          }
+        ],
+        "groups": 8,
+        "level_db": {
+          "base": 12.616158,
+          "calibration": {
+            "groups_improved": 8,
+            "improved": 29,
+            "median_change": -6.918533,
+            "ties": 0,
+            "worse": 2
+          },
+          "current": 5.619634,
+          "previous": 6.268908,
+          "update": {
+            "groups_improved": 0,
+            "improved": 8,
+            "median_change": 0.0,
+            "ties": 23,
+            "worse": 0
+          }
+        },
+        "overlap": {
+          "base": 0.797268,
+          "calibration": {
+            "groups_improved": 4,
+            "improved": 19,
+            "median_change": 0.02371,
+            "ties": 0,
+            "worse": 12
+          },
+          "current": 0.822614,
+          "previous": 0.804392,
+          "update": {
+            "groups_improved": 0,
+            "improved": 8,
+            "median_change": 0.0,
+            "ties": 23,
+            "worse": 0
+          }
+        },
+        "pairs": 31,
+        "supported": true
+      }
+    },
+    "saxophone": {
+      "paired_midi": [
+        44,
+        46,
+        50,
+        52,
+        54,
+        58,
+        60,
+        62,
+        64,
+        68,
+        70,
+        72,
+        74,
+        78,
+        80,
+        82,
+        86,
+        88
+      ],
+      "release": {
+        "bands_db": {
+          "base": 9.526603,
+          "calibration": {
+            "groups_improved": 11,
+            "improved": 20,
+            "median_change": -1.599754,
+            "ties": 0,
+            "worse": 6
+          },
+          "current": 7.089285,
+          "previous": 7.471363,
+          "update": {
+            "groups_improved": 13,
+            "improved": 22,
+            "median_change": -0.24782,
+            "ties": 0,
+            "worse": 4
+          }
+        },
+        "efforts": [
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 13,
+              "improved": 13,
+              "median_change": -0.340036,
+              "ties": 0,
+              "worse": 0
+            },
+            "effort": 0.54,
+            "level_db": {
+              "groups_improved": 12,
+              "improved": 12,
+              "median_change": -0.754607,
+              "ties": 0,
+              "worse": 1
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 11,
+              "improved": 11,
+              "median_change": 0.010775,
+              "ties": 0,
+              "worse": 2
+            },
+            "pairs": 13,
+            "path": "main"
+          },
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 9,
+              "improved": 9,
+              "median_change": -0.038328,
+              "ties": 0,
+              "worse": 4
+            },
+            "effort": 0.76,
+            "level_db": {
+              "groups_improved": 10,
+              "improved": 10,
+              "median_change": -0.640978,
+              "ties": 0,
+              "worse": 3
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 8,
+              "improved": 8,
+              "median_change": 0.00095,
+              "ties": 0,
+              "worse": 5
+            },
+            "pairs": 13,
+            "path": "main"
+          }
+        ],
+        "groups": 13,
+        "level_db": {
+          "base": 6.78979,
+          "calibration": {
+            "groups_improved": 13,
+            "improved": 24,
+            "median_change": -4.667124,
+            "ties": 0,
+            "worse": 2
+          },
+          "current": 2.597297,
+          "previous": 3.356783,
+          "update": {
+            "groups_improved": 12,
+            "improved": 22,
+            "median_change": -0.744591,
+            "ties": 0,
+            "worse": 4
+          }
+        },
+        "overlap": {
+          "base": 0.665778,
+          "calibration": {
+            "groups_improved": 11,
+            "improved": 20,
+            "median_change": 0.22823,
+            "ties": 0,
+            "worse": 6
+          },
+          "current": 0.882529,
+          "previous": 0.881246,
+          "update": {
+            "groups_improved": 13,
+            "improved": 19,
+            "median_change": 0.005893,
+            "ties": 0,
+            "worse": 7
+          }
+        },
+        "pairs": 26,
+        "supported": true
+      },
+      "retained": true,
+      "two_efforts": {
+        "bands_db": {
+          "base": 9.526603,
+          "calibration": {
+            "groups_improved": 11,
+            "improved": 20,
+            "median_change": -1.599754,
+            "ties": 0,
+            "worse": 6
+          },
+          "current": 7.089285,
+          "previous": 7.471363,
+          "update": {
+            "groups_improved": 13,
+            "improved": 22,
+            "median_change": -0.24782,
+            "ties": 0,
+            "worse": 4
+          }
+        },
+        "efforts": [
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 13,
+              "improved": 13,
+              "median_change": -0.340036,
+              "ties": 0,
+              "worse": 0
+            },
+            "effort": 0.54,
+            "level_db": {
+              "groups_improved": 12,
+              "improved": 12,
+              "median_change": -0.754607,
+              "ties": 0,
+              "worse": 1
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 11,
+              "improved": 11,
+              "median_change": 0.010775,
+              "ties": 0,
+              "worse": 2
+            },
+            "pairs": 13,
+            "path": "main"
+          },
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 9,
+              "improved": 9,
+              "median_change": -0.038328,
+              "ties": 0,
+              "worse": 4
+            },
+            "effort": 0.76,
+            "level_db": {
+              "groups_improved": 10,
+              "improved": 10,
+              "median_change": -0.640978,
+              "ties": 0,
+              "worse": 3
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 8,
+              "improved": 8,
+              "median_change": 0.00095,
+              "ties": 0,
+              "worse": 5
+            },
+            "pairs": 13,
+            "path": "main"
+          }
+        ],
+        "groups": 13,
+        "level_db": {
+          "base": 6.78979,
+          "calibration": {
+            "groups_improved": 13,
+            "improved": 24,
+            "median_change": -4.667124,
+            "ties": 0,
+            "worse": 2
+          },
+          "current": 2.597297,
+          "previous": 3.356783,
+          "update": {
+            "groups_improved": 12,
+            "improved": 22,
+            "median_change": -0.744591,
+            "ties": 0,
+            "worse": 4
+          }
+        },
+        "overlap": {
+          "base": 0.665778,
+          "calibration": {
+            "groups_improved": 11,
+            "improved": 20,
+            "median_change": 0.22823,
+            "ties": 0,
+            "worse": 6
+          },
+          "current": 0.882529,
+          "previous": 0.881246,
+          "update": {
+            "groups_improved": 13,
+            "improved": 19,
+            "median_change": 0.005893,
+            "ties": 0,
+            "worse": 7
+          }
+        },
+        "pairs": 26,
+        "supported": true
+      }
+    },
+    "viola": {
+      "paired_midi": [
+        48,
+        50,
+        55,
+        59,
+        62,
+        69,
+        72,
+        76,
+        83,
+        86
+      ],
+      "release": {
+        "bands_db": {
+          "base": 11.575334,
+          "calibration": {
+            "groups_improved": 10,
+            "improved": 19,
+            "median_change": -2.683425,
+            "ties": 0,
+            "worse": 1
+          },
+          "current": 8.313462,
+          "previous": 8.313462,
+          "update": {
+            "groups_improved": 0,
+            "improved": 0,
+            "median_change": 0.0,
+            "ties": 20,
+            "worse": 0
+          }
+        },
+        "efforts": [
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 10,
+              "worse": 0
+            },
+            "effort": 0.28,
+            "level_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 10,
+              "worse": 0
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 10,
+              "worse": 0
+            },
+            "pairs": 10,
+            "path": "main"
+          },
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 10,
+              "worse": 0
+            },
+            "effort": 0.54,
+            "level_db": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 10,
+              "worse": 0
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 0,
+              "improved": 0,
+              "median_change": 0.0,
+              "ties": 10,
+              "worse": 0
+            },
+            "pairs": 10,
+            "path": "main"
+          }
+        ],
+        "groups": 10,
+        "level_db": {
+          "base": 12.780261,
+          "calibration": {
+            "groups_improved": 10,
+            "improved": 20,
+            "median_change": -7.406436,
+            "ties": 0,
+            "worse": 0
+          },
+          "current": 4.804754,
+          "previous": 4.804754,
+          "update": {
+            "groups_improved": 0,
+            "improved": 0,
+            "median_change": 0.0,
+            "ties": 20,
+            "worse": 0
+          }
+        },
+        "overlap": {
+          "base": 0.756282,
+          "calibration": {
+            "groups_improved": 9,
+            "improved": 18,
+            "median_change": 0.097958,
+            "ties": 0,
+            "worse": 2
+          },
+          "current": 0.860203,
+          "previous": 0.860203,
+          "update": {
+            "groups_improved": 0,
+            "improved": 0,
+            "median_change": 0.0,
+            "ties": 20,
+            "worse": 0
+          }
+        },
+        "pairs": 20,
+        "supported": false
+      },
+      "retained": false,
+      "two_efforts": {
+        "bands_db": {
+          "base": 11.575334,
+          "calibration": {
+            "groups_improved": 10,
+            "improved": 19,
+            "median_change": -2.826887,
+            "ties": 0,
+            "worse": 1
+          },
+          "current": 8.286482,
+          "previous": 8.313462,
+          "update": {
+            "groups_improved": 8,
+            "improved": 13,
+            "median_change": -0.111517,
+            "ties": 0,
+            "worse": 7
+          }
+        },
+        "efforts": [
+          {
+            "accepted": true,
+            "bands_db": {
+              "groups_improved": 10,
+              "improved": 10,
+              "median_change": -0.224291,
+              "ties": 0,
+              "worse": 0
+            },
+            "effort": 0.28,
+            "level_db": {
+              "groups_improved": 8,
+              "improved": 8,
+              "median_change": -0.12734,
+              "ties": 0,
+              "worse": 2
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 4,
+              "improved": 4,
+              "median_change": -0.000565,
+              "ties": 0,
+              "worse": 6
+            },
+            "pairs": 10,
+            "path": "main"
+          },
+          {
+            "accepted": false,
+            "bands_db": {
+              "groups_improved": 3,
+              "improved": 3,
+              "median_change": 0.060973,
+              "ties": 0,
+              "worse": 7
+            },
+            "effort": 0.54,
+            "level_db": {
+              "groups_improved": 3,
+              "improved": 3,
+              "median_change": 0.18263,
+              "ties": 0,
+              "worse": 7
+            },
+            "new_pitch_misses": 0,
+            "overlap": {
+              "groups_improved": 7,
+              "improved": 7,
+              "median_change": 0.001192,
+              "ties": 0,
+              "worse": 3
+            },
+            "pairs": 10,
+            "path": "main"
+          }
+        ],
+        "groups": 10,
+        "level_db": {
+          "base": 12.780261,
+          "calibration": {
+            "groups_improved": 10,
+            "improved": 20,
+            "median_change": -7.356433,
+            "ties": 0,
+            "worse": 0
+          },
+          "current": 4.941949,
+          "previous": 4.804754,
+          "update": {
+            "groups_improved": 6,
+            "improved": 11,
+            "median_change": -0.047859,
+            "ties": 0,
+            "worse": 9
+          }
+        },
+        "overlap": {
+          "base": 0.756282,
+          "calibration": {
+            "groups_improved": 9,
+            "improved": 18,
+            "median_change": 0.094649,
+            "ties": 0,
+            "worse": 2
+          },
+          "current": 0.864894,
+          "previous": 0.860203,
+          "update": {
+            "groups_improved": 6,
+            "improved": 11,
+            "median_change": 0.000644,
+            "ties": 0,
+            "worse": 9
+          }
+        },
+        "pairs": 20,
+        "supported": false
+      }
+    }
+  },
+  "screen": [
+    "bassoon",
+    "electric-guitar",
+    "harmonica",
+    "saxophone",
+    "viola"
+  ],
+  "script_sha256": "bc2077c36fec5657a664b5822f9aad44874d84717113d7183acfe5956a1a9f5c",
+  "trial_sha256": "7849dfaaee7c3623084e46c62bc80d9b28430fe596dd2a41811cd12c61da0120"
+}

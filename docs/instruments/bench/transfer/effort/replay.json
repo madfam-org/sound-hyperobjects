@@ -1,0 +1,1101 @@
+{
+  "all_changed_models": {
+    "bands_db": {
+      "base": 11.53906,
+      "calibration": {
+        "groups_improved": 13,
+        "improved": 78,
+        "median_change": -2.920939,
+        "ties": 0,
+        "worse": 2
+      },
+      "current": 7.987718,
+      "previous": 8.700516,
+      "update": {
+        "groups_improved": 8,
+        "improved": 55,
+        "median_change": -0.377605,
+        "ties": 16,
+        "worse": 9
+      }
+    },
+    "level_db": {
+      "base": 8.580515,
+      "calibration": {
+        "groups_improved": 14,
+        "improved": 73,
+        "median_change": -3.236097,
+        "ties": 0,
+        "worse": 7
+      },
+      "current": 4.601165,
+      "previous": 4.834988,
+      "update": {
+        "groups_improved": 7,
+        "improved": 41,
+        "median_change": -0.035605,
+        "ties": 16,
+        "worse": 23
+      }
+    },
+    "new_pitch_misses": 0,
+    "overlap": {
+      "base": 0.768981,
+      "calibration": {
+        "groups_improved": 11,
+        "improved": 62,
+        "median_change": 0.038214,
+        "ties": 0,
+        "worse": 18
+      },
+      "current": 0.865094,
+      "previous": 0.851512,
+      "update": {
+        "groups_improved": 7,
+        "improved": 45,
+        "median_change": 0.008505,
+        "ties": 16,
+        "worse": 19
+      }
+    },
+    "pairs": 80,
+    "positions": 14
+  },
+  "current_sha256": "4a354f81024516d76775346416b626f5b59d34df105eafadc51e93b1fe21c5d7",
+  "development_sha256": "737af39be211b66f26767740907d57fc7fabb24c7ee13b25e5d99798ed7e0633",
+  "efforts": [
+    {
+      "bands_db": {
+        "base": 14.006583,
+        "calibration": {
+          "groups_improved": 3,
+          "improved": 6,
+          "median_change": -5.653156,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 8.353427,
+        "previous": 8.723216,
+        "update": {
+          "groups_improved": 1,
+          "improved": 3,
+          "median_change": -0.150605,
+          "ties": 0,
+          "worse": 3
+        }
+      },
+      "effort": 0.28,
+      "level_db": {
+        "base": 10.798727,
+        "calibration": {
+          "groups_improved": 3,
+          "improved": 6,
+          "median_change": -8.215086,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 2.260817,
+        "previous": 3.533327,
+        "update": {
+          "groups_improved": 3,
+          "improved": 5,
+          "median_change": -1.598873,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "model": "bassoon",
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.649224,
+        "calibration": {
+          "groups_improved": 3,
+          "improved": 5,
+          "median_change": 0.240914,
+          "ties": 0,
+          "worse": 1
+        },
+        "current": 0.879314,
+        "previous": 0.865999,
+        "update": {
+          "groups_improved": 3,
+          "improved": 5,
+          "median_change": 0.013508,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "pairs": 6,
+      "path": "main",
+      "positions": 3
+    },
+    {
+      "bands_db": {
+        "base": 13.47826,
+        "calibration": {
+          "groups_improved": 3,
+          "improved": 7,
+          "median_change": -5.755716,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 7.722544,
+        "previous": 7.722544,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 7,
+          "worse": 0
+        }
+      },
+      "effort": 0.54,
+      "level_db": {
+        "base": 10.525075,
+        "calibration": {
+          "groups_improved": 3,
+          "improved": 7,
+          "median_change": -8.722867,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 3.498413,
+        "previous": 3.498413,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 7,
+          "worse": 0
+        }
+      },
+      "model": "bassoon",
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.555914,
+        "calibration": {
+          "groups_improved": 3,
+          "improved": 7,
+          "median_change": 0.294087,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 0.850001,
+        "previous": 0.850001,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 7,
+          "worse": 0
+        }
+      },
+      "pairs": 7,
+      "path": "main",
+      "positions": 3
+    },
+    {
+      "bands_db": {
+        "base": 15.376304,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": -6.866319,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 8.509985,
+        "previous": 8.509985,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 2,
+          "worse": 0
+        }
+      },
+      "effort": 0.28,
+      "level_db": {
+        "base": 16.695629,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": -2.306526,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 14.389103,
+        "previous": 14.389103,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 2,
+          "worse": 0
+        }
+      },
+      "model": "bassoon",
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.578972,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": 0.267883,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 0.846855,
+        "previous": 0.846855,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 2,
+          "worse": 0
+        }
+      },
+      "pairs": 2,
+      "path": "short",
+      "positions": 2
+    },
+    {
+      "bands_db": {
+        "base": 17.839609,
+        "calibration": {
+          "groups_improved": 1,
+          "improved": 1,
+          "median_change": -11.360468,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 6.479141,
+        "previous": 6.479141,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 1,
+          "worse": 0
+        }
+      },
+      "effort": 0.54,
+      "level_db": {
+        "base": 17.336255,
+        "calibration": {
+          "groups_improved": 1,
+          "improved": 1,
+          "median_change": -0.733213,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 16.603042,
+        "previous": 16.603042,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 1,
+          "worse": 0
+        }
+      },
+      "model": "bassoon",
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.37409,
+        "calibration": {
+          "groups_improved": 1,
+          "improved": 1,
+          "median_change": 0.524357,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 0.898447,
+        "previous": 0.898447,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 1,
+          "worse": 0
+        }
+      },
+      "pairs": 1,
+      "path": "short",
+      "positions": 1
+    },
+    {
+      "bands_db": {
+        "base": 12.681793,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 8,
+          "median_change": -3.445164,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 9.074644,
+        "previous": 12.004997,
+        "update": {
+          "groups_improved": 2,
+          "improved": 8,
+          "median_change": -2.741458,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "effort": 0.3,
+      "level_db": {
+        "base": 2.902289,
+        "calibration": {
+          "groups_improved": 1,
+          "improved": 5,
+          "median_change": -1.979062,
+          "ties": 0,
+          "worse": 3
+        },
+        "current": 5.064958,
+        "previous": 4.78179,
+        "update": {
+          "groups_improved": 2,
+          "improved": 5,
+          "median_change": -0.727685,
+          "ties": 0,
+          "worse": 3
+        }
+      },
+      "model": "electric-guitar",
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.806347,
+        "calibration": {
+          "groups_improved": 1,
+          "improved": 6,
+          "median_change": 0.05099,
+          "ties": 0,
+          "worse": 2
+        },
+        "current": 0.838915,
+        "previous": 0.717164,
+        "update": {
+          "groups_improved": 2,
+          "improved": 7,
+          "median_change": 0.126756,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "pairs": 8,
+      "path": "clean",
+      "positions": 2
+    },
+    {
+      "bands_db": {
+        "base": 10.329315,
+        "calibration": {
+          "groups_improved": 4,
+          "improved": 16,
+          "median_change": -2.015781,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 8.260859,
+        "previous": 8.447906,
+        "update": {
+          "groups_improved": 3,
+          "improved": 12,
+          "median_change": -0.109063,
+          "ties": 0,
+          "worse": 4
+        }
+      },
+      "effort": 0.6,
+      "level_db": {
+        "base": 8.861334,
+        "calibration": {
+          "groups_improved": 4,
+          "improved": 16,
+          "median_change": -2.406173,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 4.231761,
+        "previous": 4.23693,
+        "update": {
+          "groups_improved": 1,
+          "improved": 6,
+          "median_change": 0.072513,
+          "ties": 0,
+          "worse": 10
+        }
+      },
+      "model": "electric-guitar",
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.790932,
+        "calibration": {
+          "groups_improved": 4,
+          "improved": 14,
+          "median_change": 0.047366,
+          "ties": 0,
+          "worse": 2
+        },
+        "current": 0.845677,
+        "previous": 0.85468,
+        "update": {
+          "groups_improved": 2,
+          "improved": 8,
+          "median_change": 0.000791,
+          "ties": 0,
+          "worse": 8
+        }
+      },
+      "pairs": 16,
+      "path": "clean",
+      "positions": 4
+    },
+    {
+      "bands_db": {
+        "base": 11.442173,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 8,
+          "median_change": -3.982271,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 7.369119,
+        "previous": 10.591292,
+        "update": {
+          "groups_improved": 2,
+          "improved": 8,
+          "median_change": -2.940345,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "effort": 0.3,
+      "level_db": {
+        "base": 5.084288,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 8,
+          "median_change": -3.284069,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 3.214177,
+        "previous": 3.930108,
+        "update": {
+          "groups_improved": 2,
+          "improved": 6,
+          "median_change": -1.136562,
+          "ties": 0,
+          "worse": 2
+        }
+      },
+      "model": "electric-guitar",
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.884788,
+        "calibration": {
+          "groups_improved": 1,
+          "improved": 6,
+          "median_change": 0.01814,
+          "ties": 0,
+          "worse": 2
+        },
+        "current": 0.887263,
+        "previous": 0.802077,
+        "update": {
+          "groups_improved": 2,
+          "improved": 7,
+          "median_change": 0.079837,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "pairs": 8,
+      "path": "main",
+      "positions": 2
+    },
+    {
+      "bands_db": {
+        "base": 9.430695,
+        "calibration": {
+          "groups_improved": 4,
+          "improved": 16,
+          "median_change": -2.413148,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 7.319712,
+        "previous": 7.907027,
+        "update": {
+          "groups_improved": 4,
+          "improved": 16,
+          "median_change": -0.641129,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "effort": 0.6,
+      "level_db": {
+        "base": 10.080865,
+        "calibration": {
+          "groups_improved": 4,
+          "improved": 14,
+          "median_change": -2.280509,
+          "ties": 0,
+          "worse": 2
+        },
+        "current": 5.616399,
+        "previous": 5.488022,
+        "update": {
+          "groups_improved": 3,
+          "improved": 10,
+          "median_change": -0.045817,
+          "ties": 0,
+          "worse": 6
+        }
+      },
+      "model": "electric-guitar",
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.891024,
+        "calibration": {
+          "groups_improved": 3,
+          "improved": 11,
+          "median_change": 0.019824,
+          "ties": 0,
+          "worse": 5
+        },
+        "current": 0.906343,
+        "previous": 0.881948,
+        "update": {
+          "groups_improved": 3,
+          "improved": 11,
+          "median_change": 0.015499,
+          "ties": 0,
+          "worse": 5
+        }
+      },
+      "pairs": 16,
+      "path": "main",
+      "positions": 4
+    },
+    {
+      "bands_db": {
+        "base": 10.708813,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": -1.979708,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 8.729105,
+        "previous": 9.357752,
+        "update": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": -0.628647,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "effort": 0.27,
+      "level_db": {
+        "base": 16.041471,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": -10.853234,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 5.188236,
+        "previous": 8.326213,
+        "update": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": -3.137977,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "model": "harmonica",
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.857042,
+        "calibration": {
+          "groups_improved": 1,
+          "improved": 1,
+          "median_change": -0.005083,
+          "ties": 0,
+          "worse": 1
+        },
+        "current": 0.851959,
+        "previous": 0.743029,
+        "update": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": 0.10893,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "pairs": 2,
+      "path": "main",
+      "positions": 2
+    },
+    {
+      "bands_db": {
+        "base": 12.827062,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 6,
+          "median_change": -3.08235,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 10.659579,
+        "previous": 10.659579,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 6,
+          "worse": 0
+        }
+      },
+      "effort": 0.58,
+      "level_db": {
+        "base": 15.259353,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 6,
+          "median_change": -7.781523,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 6.7563,
+        "previous": 6.7563,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 6,
+          "worse": 0
+        }
+      },
+      "model": "harmonica",
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.728376,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 5,
+          "median_change": 0.055478,
+          "ties": 0,
+          "worse": 1
+        },
+        "current": 0.788869,
+        "previous": 0.788869,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 6,
+          "worse": 0
+        }
+      },
+      "pairs": 6,
+      "path": "main",
+      "positions": 2
+    },
+    {
+      "bands_db": {
+        "base": 8.508959,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": -0.152825,
+          "ties": 0,
+          "worse": 2
+        },
+        "current": 8.257333,
+        "previous": 8.762052,
+        "update": {
+          "groups_improved": 4,
+          "improved": 4,
+          "median_change": -0.378293,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "effort": 0.54,
+      "level_db": {
+        "base": 8.241708,
+        "calibration": {
+          "groups_improved": 4,
+          "improved": 4,
+          "median_change": -5.730547,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 3.732592,
+        "previous": 4.083156,
+        "update": {
+          "groups_improved": 4,
+          "improved": 4,
+          "median_change": -0.491687,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "model": "saxophone",
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.874659,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": -0.001462,
+          "ties": 0,
+          "worse": 2
+        },
+        "current": 0.85463,
+        "previous": 0.831628,
+        "update": {
+          "groups_improved": 3,
+          "improved": 3,
+          "median_change": 0.020484,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "pairs": 4,
+      "path": "main",
+      "positions": 4
+    },
+    {
+      "bands_db": {
+        "base": 8.736083,
+        "calibration": {
+          "groups_improved": 4,
+          "improved": 4,
+          "median_change": -1.403477,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 6.891659,
+        "previous": 7.011461,
+        "update": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": -0.203573,
+          "ties": 0,
+          "worse": 2
+        }
+      },
+      "effort": 0.76,
+      "level_db": {
+        "base": 4.021831,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": -0.267954,
+          "ties": 0,
+          "worse": 2
+        },
+        "current": 3.448107,
+        "previous": 4.404246,
+        "update": {
+          "groups_improved": 3,
+          "improved": 3,
+          "median_change": -0.898033,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "model": "saxophone",
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.778974,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": 0.118808,
+          "ties": 0,
+          "worse": 2
+        },
+        "current": 0.901064,
+        "previous": 0.905115,
+        "update": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": -0.000125,
+          "ties": 0,
+          "worse": 2
+        }
+      },
+      "pairs": 4,
+      "path": "main",
+      "positions": 4
+    }
+  ],
+  "method_sha256": "daf7853bc8150bbc6ec8cfe980083e1118aa4a4c78dab17a302684b12e31002f",
+  "models": {
+    "bassoon": {
+      "bands_db": {
+        "base": 13.780805,
+        "calibration": {
+          "groups_improved": 4,
+          "improved": 16,
+          "median_change": -5.793874,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 7.792608,
+        "previous": 8.13073,
+        "update": {
+          "groups_improved": 0,
+          "improved": 3,
+          "median_change": 0.0,
+          "ties": 10,
+          "worse": 3
+        }
+      },
+      "level_db": {
+        "base": 12.179337,
+        "calibration": {
+          "groups_improved": 4,
+          "improved": 16,
+          "median_change": -6.780839,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 3.849291,
+        "previous": 4.287269,
+        "update": {
+          "groups_improved": 1,
+          "improved": 5,
+          "median_change": 0.0,
+          "ties": 10,
+          "worse": 1
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.566196,
+        "calibration": {
+          "groups_improved": 4,
+          "improved": 15,
+          "median_change": 0.299729,
+          "ties": 0,
+          "worse": 1
+        },
+        "current": 0.867155,
+        "previous": 0.858278,
+        "update": {
+          "groups_improved": 0,
+          "improved": 5,
+          "median_change": 0.0,
+          "ties": 10,
+          "worse": 1
+        }
+      },
+      "pairs": 16,
+      "positions": 4
+    },
+    "electric-guitar": {
+      "bands_db": {
+        "base": 11.014539,
+        "calibration": {
+          "groups_improved": 4,
+          "improved": 48,
+          "median_change": -2.552052,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 7.831672,
+        "previous": 9.607036,
+        "update": {
+          "groups_improved": 4,
+          "improved": 44,
+          "median_change": -0.681323,
+          "ties": 0,
+          "worse": 4
+        }
+      },
+      "level_db": {
+        "base": 7.230072,
+        "calibration": {
+          "groups_improved": 4,
+          "improved": 43,
+          "median_change": -2.423176,
+          "ties": 0,
+          "worse": 5
+        },
+        "current": 4.636328,
+        "previous": 4.648259,
+        "update": {
+          "groups_improved": 2,
+          "improved": 27,
+          "median_change": -0.045817,
+          "ties": 0,
+          "worse": 21
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.860731,
+        "calibration": {
+          "groups_improved": 3,
+          "improved": 37,
+          "median_change": 0.028636,
+          "ties": 0,
+          "worse": 11
+        },
+        "current": 0.873951,
+        "previous": 0.864745,
+        "update": {
+          "groups_improved": 3,
+          "improved": 33,
+          "median_change": 0.015131,
+          "ties": 0,
+          "worse": 15
+        }
+      },
+      "pairs": 48,
+      "positions": 4
+    },
+    "harmonica": {
+      "bands_db": {
+        "base": 11.697439,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 8,
+          "median_change": -2.97693,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 9.738357,
+        "previous": 9.943494,
+        "update": {
+          "groups_improved": 0,
+          "improved": 2,
+          "median_change": 0.0,
+          "ties": 6,
+          "worse": 0
+        }
+      },
+      "level_db": {
+        "base": 16.026177,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 8,
+          "median_change": -8.916324,
+          "ties": 0,
+          "worse": 0
+        },
+        "current": 6.058291,
+        "previous": 6.7563,
+        "update": {
+          "groups_improved": 0,
+          "improved": 2,
+          "median_change": 0.0,
+          "ties": 6,
+          "worse": 0
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.751532,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 6,
+          "median_change": 0.038619,
+          "ties": 0,
+          "worse": 2
+        },
+        "current": 0.809286,
+        "previous": 0.771701,
+        "update": {
+          "groups_improved": 0,
+          "improved": 2,
+          "median_change": 0.0,
+          "ties": 6,
+          "worse": 0
+        }
+      },
+      "pairs": 8,
+      "positions": 2
+    },
+    "saxophone": {
+      "bands_db": {
+        "base": 8.558055,
+        "calibration": {
+          "groups_improved": 3,
+          "improved": 6,
+          "median_change": -1.017063,
+          "ties": 0,
+          "worse": 2
+        },
+        "current": 7.416614,
+        "previous": 7.623007,
+        "update": {
+          "groups_improved": 4,
+          "improved": 6,
+          "median_change": -0.378293,
+          "ties": 0,
+          "worse": 2
+        }
+      },
+      "level_db": {
+        "base": 7.475451,
+        "calibration": {
+          "groups_improved": 4,
+          "improved": 6,
+          "median_change": -4.156677,
+          "ties": 0,
+          "worse": 2
+        },
+        "current": 3.732592,
+        "previous": 4.083156,
+        "update": {
+          "groups_improved": 4,
+          "improved": 7,
+          "median_change": -0.708734,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "base": 0.866019,
+        "calibration": {
+          "groups_improved": 2,
+          "improved": 4,
+          "median_change": 0.010874,
+          "ties": 0,
+          "worse": 4
+        },
+        "current": 0.865538,
+        "previous": 0.865559,
+        "update": {
+          "groups_improved": 4,
+          "improved": 5,
+          "median_change": 0.011476,
+          "ties": 0,
+          "worse": 3
+        }
+      },
+      "pairs": 8,
+      "positions": 4
+    }
+  },
+  "previous_sha256": "550e3dd273009c38e15c08a1374e5af0826625cebbfd0e0cee6d7fbb6fe3043e",
+  "prior": "9caa4603f9c54b9b26a21ffc6d746a04cd26e9cd"
+}

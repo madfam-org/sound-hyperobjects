@@ -128,6 +128,16 @@ Articulation labels, related instruments and component recordings remain
 explicit. A handbell uses handbell observations. A loose jingle, tubular chime
 or unclassified bell is a different source. The banjo has a ganjo relative.
 
+[Paired efforts](bench/transfer/effort/README.md) retain both observed
+playing strengths when enough pitches were sampled at both levels and a
+development replay favours the two-point fit. The neighbourhood still
+spans 2.65 semitones and 0.20 in relative effort, expanding when support
+is sparse. At playback we interpolate the estimates between effort levels.
+Outside that interval the fit uses the nearest level. The physical
+excitation still varies with the requested strength. The electric guitar
+has separate surfaces for the pickup and the clean amp. Both use the same
+strings and pickup geometry. Every omitted pitch removes both paths.
+
 [Response calibration](player/response.mjs) controls the strength and decay
 of the simulated components. It cannot change the geometry or supply a
 recorded phase. The [residual](player/noise.mjs) uses independent seeded
@@ -147,7 +157,7 @@ Above 2√2 times the playing frequency it remains one. This empirical
 correction only affects the added noise contribution. The solved wave
 levels, geometry, intrinsic texture and motion use their original rules.
 
-For [nine pitched models](bench/transfer/README.md), the fit adds less
+For [nine pitched models](bench/transfer/residual/README.md), the fit adds less
 noise once the contact settles. Let `c` be the interpolated ratio of
 estimated harmonic RMS to total RMS, bounded to [0, 1]. Local peak offsets
 reduce the weights of uncertain partials. Let `t` be elapsed seconds and

@@ -46,6 +46,26 @@ A fixed support bounds the effective contact. A flute uses its sounding length
 and fingering. Technique labels are instrument-specific, e.g. `pizzicato` for
 bowed strings, `nail` for a brighter pluck or `short` for a short gate.
 
+To hear the [electric guitar](../../electric-guitar/docs/README.md) on the
+same part of the same string, play A3 twice. Use the two paths on their own
+or repeat both at `--velocity 0.60`. The pickup is the default. The clean
+setting selects a separate fitted response. Both use the same mechanical
+model and need no recorded audio.
+
+```sh
+ho-sound program electric-guitar/sound.graph.json --out "$out/electric.json"
+for path in main clean
+do
+  node "$player" "$out/electric.json" 48 --velocity 0.30 --technique "$path" \
+    --rate 96000 --seconds 2 --out "$out/A3-$path.wav"
+done
+```
+
+En la [prueba de intensidades](bench/transfer/effort/README.md) elige
+`main` para la señal directa de la pastilla o `clean` para la respuesta
+del amplificador en limpio. Compara la misma nota al 30 % y al 60 %.
+La geometría y el punto de contacto son iguales en ambas versiones.
+
 For a wind or free reed, add `--airRiseMs 400` to bring up the air supply
 over 400 ms. The option accepts 0–2,000 ms. The default of zero keeps the
 original attack. Use `airRiseMs` in the JavaScript settings. The motion and
@@ -103,9 +123,13 @@ The [reserved-set replay](evaluation/README.md) includes the matched observation
 per-instrument results, misses and cases where calibration made an error larger.
 The fifty selected designs have 2,716 playing positions. For 35 designs with
 reserved observations, median spectral error across 478 matched comparisons
-fell from 13.45 to 9.35 dB with calibration. The six xylophone and
-142 revised guitar and wind comparisons revisit earlier results. Treat
-them as regression checks. The other 15 designs have no reserved comparison.
+fell from 13.45 to 9.16 dB with calibration. The
+[effort study](bench/transfer/effort/README.md) left each development
+pitch out in turn. Against the previous release, the four revised models
+improved on 55 of 80 reserved comparisons and worsened on nine. All
+reserved figures revisit published results. The other 15 designs have
+no reserved comparison.
+
 See the [grouped development tests](bench/transfer/README.md) for all
 44 fits. Separate studies test [mallet decay](bench/mallets/README.md) and
 [air rise time](bench/observations/README.md).
@@ -117,9 +141,10 @@ Los cincuenta diseños seleccionados permiten 2.716 posiciones de ejecución.
 El [informe de evaluación](evaluation/README.md) incluye las 478 comparaciones
 de 35 diseños con muestras reservadas, los casos sin correspondencia y las
 diferencias que aumentaron tras la calibración. El error espectral mediano
-pasó de 13,45 a 9,35 dB. Conocíamos los resultados anteriores de las seis
-pruebas del xilófono y las 142 de guitarras e instrumentos de viento que
-volvimos a evaluar. En los otros quince diseños faltan tomas reservadas.
+pasó de 13,45 a 9,16 dB. En los cuatro modelos revisados bajó en
+55 casos de 80 y subió en nueve. Volvimos a evaluar tomas con resultados
+ya publicados. En los otros quince diseños faltan tomas reservadas.
+
 La [prueba por grupos](bench/transfer/README.md) abarca los 44 ajustes.
 Los estudios de [percusión](bench/mallets/README.md)
 y [entrada de aire](bench/observations/README.md) se presentan por separado.

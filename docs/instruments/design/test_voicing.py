@@ -1,14 +1,17 @@
 """Independent partition, response and spatial provenance checks."""
 
 import unittest
+from types import SimpleNamespace
 from unittest.mock import patch
 
 import numpy as np
+
 from references import catalog
 
 from .audit import verify_response
 from .catalogue import SOLVERS
 from .voicing import (
+    TIMES,
     Library,
     code,
     eligible,
@@ -17,6 +20,7 @@ from .voicing import (
     locations,
     mapping,
     robust,
+    surface,
 )
 
 
@@ -84,3 +88,39 @@ class VoicingTests(unittest.TestCase):
         self.assertEqual(v[1], -96)
         self.assertTrue(np.isnan(v[2]))
         self.assertEqual(locations(np.ones(20) * 60, 3, 24), [60])
+
+    def test_two_nearby_efforts_survive_the_native_surface(self):
+        def take(touch):
+            return SimpleNamespace(
+                pitch=60,
+                touch=touch,
+                reliability=1,
+                trajectory=np.linspace(0, -10 * touch, len(TIMES)),
+                power=np.ones(3) * -12 * touch,
+                partials=np.ones(3) * -18 * touch,
+                harmonic_mix=np.ones(3) * touch,
+            )
+
+        samples = [take(t) for t in (0.3, 0.6) for _ in range(8)]
+        pooled = surface("main", samples)
+        self.assertEqual(len(pooled["touch"]), 1)
+        response = surface("main", samples, paired=True)
+        self.assertEqual(response["touch"], [0.3, 0.6])
+        self.assertEqual(len(response["anchors"]), 2)
+        light, firm = response["anchors"]
+        self.assertNotEqual(light["level"], firm["level"])
+        self.assertNotEqual(light["bands"], firm["bands"])
+        for bad in (samples[:8], samples[:12], [*samples, take(0.95)]):
+            with self.assertRaisesRegex(ValueError, "two supported"):
+                surface("main", bad, paired=True)
+
+    def test_clean_signal_depends_on_the_credited_source(self):
+        row = {
+            "instrument": "electric-guitar",
+            "member": "clean/E3.wav",
+            "library": "FreePats/electric-guitar-FSBS-direct",
+        }
+        self.assertEqual(gesture("electric-guitar", row), "main")
+        row["library"] = "FreePats/electric-guitar-FSBS-clean"
+        self.assertEqual(gesture("electric-guitar", row), "clean")
+        self.assertEqual(gesture("classical-guitar", row), "main")

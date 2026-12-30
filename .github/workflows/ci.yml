@@ -48,8 +48,10 @@ jobs:
           python -m bench.strikes
           python -m bench.transfer
           python -m bench.residual
+          python -m bench.effort
           python -m design.audit --complete --playback sample
           python -m design.evaluate --check evaluation
+          python -m bench.effort_replay
           python -m design.index --check
           node --test player/player.test.mjs
       - name: Compile all cartridges and check every voice

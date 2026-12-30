@@ -1,6 +1,9 @@
 # What changes after the attack?
 
-[Model selection and summaries](selection.json) · [All 1,536 trial renders](trial.csv) · [Earlier reserved scores](prior.csv) · [Released scores](../../../evaluation/pairs.csv) · [Reproduce](../README.md#reproduce)
+[Model selection and summaries](selection.json) · [All 1,536 trial renders](trial.csv) · [Earlier reserved scores](prior.csv) · [Released scores](../prior/pairs.csv.gz) · [Reproduce](../README.md#reproduce)
+
+This report describes the [earlier player release](https://github.com/madfam-org/sound-hyperobjects/tree/9caa4603f9c54b9b26a21ffc6d746a04cd26e9cd/docs/instruments/bench/transfer).
+Its tables are archived before the [effort study](../effort/README.md).
 
 When a sound is strongly periodic, the fitted bands can still contain
 energy around its harmonics. Supplying that entire difference as random
@@ -20,7 +23,7 @@ decay rule. Unpitched events stayed outside this trial.
 
 We compared each trial with the [previous player](https://github.com/madfam-org/sound-hyperobjects/tree/ce2be81b60acb97ae90bb04c00e8508532a0cf8a/docs/instruments/player)
 using the same omitted pitch, reduced calibration, position and gesture.
-[Omission rows](../folds.csv) provide the baseline for each pair. Join on
+[Omission rows](../prior/folds.csv.gz) provide the baseline for each pair. Join on
 `model` and `id`. For models we retained, the experimental scores in
 `trial.csv` differ from the shipped scores in `folds.csv`. Every row
 refers to the [same locked sources](../../../references/README.md).

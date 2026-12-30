@@ -3,20 +3,20 @@
     "bands_db": {
       "base": 13.55133,
       "calibration": {
-        "groups_improved": 967,
-        "improved": 2042,
-        "median_change": -4.15532,
+        "groups_improved": 969,
+        "improved": 2054,
+        "median_change": -4.253011,
         "ties": 0,
-        "worse": 151
+        "worse": 139
       },
-      "current": 9.244676,
-      "previous": 9.594658,
+      "current": 9.118102,
+      "previous": 9.244676,
       "update": {
-        "groups_improved": 120,
-        "improved": 583,
+        "groups_improved": 30,
+        "improved": 197,
         "median_change": 0.0,
-        "ties": 1593,
-        "worse": 17
+        "ties": 1964,
+        "worse": 32
       }
     },
     "distinct": 2365,
@@ -25,19 +25,19 @@
       "base": 8.939363,
       "calibration": {
         "groups_improved": 857,
-        "improved": 1876,
+        "improved": 1888,
         "median_change": -3.686603,
         "ties": 0,
-        "worse": 317
+        "worse": 305
       },
-      "current": 4.754314,
+      "current": 4.69519,
       "previous": 4.754314,
       "update": {
-        "groups_improved": 66,
-        "improved": 300,
+        "groups_improved": 25,
+        "improved": 140,
         "median_change": 0.0,
-        "ties": 1593,
-        "worse": 300
+        "ties": 1964,
+        "worse": 89
       }
     },
     "matched": 2193,
@@ -46,26 +46,26 @@
     "overlap": {
       "base": 0.705851,
       "calibration": {
-        "groups_improved": 921,
-        "improved": 1827,
-        "median_change": 0.104112,
+        "groups_improved": 923,
+        "improved": 1857,
+        "median_change": 0.110601,
         "ties": 0,
-        "worse": 366
+        "worse": 336
       },
-      "current": 0.841042,
-      "previous": 0.840915,
+      "current": 0.844309,
+      "previous": 0.841042,
       "update": {
-        "groups_improved": 97,
-        "improved": 454,
+        "groups_improved": 29,
+        "improved": 173,
         "median_change": 0.0,
-        "ties": 1593,
-        "worse": 146
+        "ties": 1964,
+        "worse": 56
       }
     },
     "pitch_review": {
       "base": 31,
       "current": 25,
-      "previous": 27
+      "previous": 25
     },
     "pitched": 1645,
     "positions": 499,
@@ -145,20 +145,20 @@
       "bands_db": {
         "base": 12.886568,
         "calibration": {
-          "groups_improved": 445,
-          "improved": 1515,
-          "median_change": -3.39649,
+          "groups_improved": 447,
+          "improved": 1527,
+          "median_change": -3.614304,
           "ties": 0,
-          "worse": 130
+          "worse": 118
         },
-        "current": 9.110222,
-        "previous": 9.541586,
+        "current": 8.906296,
+        "previous": 9.110222,
         "update": {
-          "groups_improved": 120,
-          "improved": 583,
+          "groups_improved": 30,
+          "improved": 197,
           "median_change": 0.0,
-          "ties": 1045,
-          "worse": 17
+          "ties": 1416,
+          "worse": 32
         }
       },
       "distinct": 1844,
@@ -167,19 +167,19 @@
         "base": 8.590767,
         "calibration": {
           "groups_improved": 418,
-          "improved": 1432,
-          "median_change": -3.38985,
+          "improved": 1444,
+          "median_change": -3.413319,
           "ties": 0,
-          "worse": 213
+          "worse": 201
         },
-        "current": 4.387832,
-        "previous": 4.396593,
+        "current": 4.255981,
+        "previous": 4.387832,
         "update": {
-          "groups_improved": 66,
-          "improved": 300,
+          "groups_improved": 25,
+          "improved": 140,
           "median_change": 0.0,
-          "ties": 1045,
-          "worse": 300
+          "ties": 1416,
+          "worse": 89
         }
       },
       "matched": 1645,
@@ -188,26 +188,26 @@
       "overlap": {
         "base": 0.755806,
         "calibration": {
-          "groups_improved": 407,
-          "improved": 1308,
-          "median_change": 0.075426,
+          "groups_improved": 409,
+          "improved": 1338,
+          "median_change": 0.083528,
           "ties": 0,
-          "worse": 337
+          "worse": 307
         },
-        "current": 0.862474,
-        "previous": 0.862072,
+        "current": 0.866726,
+        "previous": 0.862474,
         "update": {
-          "groups_improved": 97,
-          "improved": 454,
+          "groups_improved": 29,
+          "improved": 173,
           "median_change": 0.0,
-          "ties": 1045,
-          "worse": 146
+          "ties": 1416,
+          "worse": 56
         }
       },
       "pitch_review": {
         "base": 31,
         "current": 25,
-        "previous": 27
+        "previous": 25
       },
       "pitched": 1645,
       "positions": 478,
@@ -223,9 +223,9 @@
     "bench/period.py": "8d9550f315b00da57f7d881f55cd40052b9ad1bcebcb43a7faaf5e1f67239503",
     "bench/plan.py": "c74f9a56dec9ce9212a4ac8664a54e928481e80ad01a01f4b073e5fb5fe55a76",
     "bench/session.py": "d549316cb84657a98f459f703c85e0430512b8a204444dc30ce4e5432ab38c1d",
-    "bench/transfer.py": "97c343b055fa6d334e2b6ead5bede61c24c1fe9f99a116676af2ada6c6f77bc1",
+    "bench/transfer.py": "927c9bac40e360bb9644b8eeaf4b061a4015398012b54cf593d36a1cfabc44ae",
     "design/compare.py": "31c743f1d45c85fd03e94e6841a050e0aa35b51ab88748665fac2092d543f13b",
-    "design/voicing.py": "02314f8d5064a8c3b3c9d4cb01799f5368e47b8ba69fd71627ecfa200de25564",
+    "design/voicing.py": "148ab8964856a352ffebbe761455d1dbbbbe042e8c43b022dbfbca52921ad811",
     "player/audio.mjs": "35ec396fa8032e3b5a3bb1e7c26b1af28b9e2beca91965b4510c646b68892191",
     "player/batch.mjs": "4299b985120275a0018006e2f53f87be60124527dcb9eed481ca5a46c36fa6f6",
     "player/math.mjs": "ec1d5d3c048d1960eded28114417835f41fd6b62beb89f9c3cc8edb718827813",
@@ -543,18 +543,18 @@
         "calibration": {
           "groups_improved": 16,
           "improved": 44,
-          "median_change": -5.734242,
+          "median_change": -5.813283,
           "ties": 0,
           "worse": 0
         },
-        "current": 8.018896,
-        "previous": 8.902347,
+        "current": 7.599774,
+        "previous": 8.018896,
         "update": {
-          "groups_improved": 16,
-          "improved": 44,
-          "median_change": -1.092932,
-          "ties": 0,
-          "worse": 0
+          "groups_improved": 3,
+          "improved": 12,
+          "median_change": 0.0,
+          "ties": 29,
+          "worse": 3
         }
       },
       "distinct": 44,
@@ -564,18 +564,18 @@
         "calibration": {
           "groups_improved": 16,
           "improved": 41,
-          "median_change": -4.03705,
+          "median_change": -4.221862,
           "ties": 0,
           "worse": 3
         },
-        "current": 5.889658,
-        "previous": 5.9036,
+        "current": 5.646275,
+        "previous": 5.889658,
         "update": {
-          "groups_improved": 12,
-          "improved": 32,
-          "median_change": -0.023627,
-          "ties": 0,
-          "worse": 12
+          "groups_improved": 4,
+          "improved": 12,
+          "median_change": 0.0,
+          "ties": 29,
+          "worse": 3
         }
       },
       "matched": 44,
@@ -590,14 +590,14 @@
           "ties": 0,
           "worse": 2
         },
-        "current": 0.879076,
-        "previous": 0.879418,
+        "current": 0.878945,
+        "previous": 0.879076,
         "update": {
-          "groups_improved": 10,
-          "improved": 26,
-          "median_change": 0.00042,
-          "ties": 0,
-          "worse": 18
+          "groups_improved": 3,
+          "improved": 12,
+          "median_change": 0.0,
+          "ties": 29,
+          "worse": 3
         }
       },
       "pitch_review": {
@@ -835,13 +835,13 @@
           "worse": 6
         },
         "current": 8.299122,
-        "previous": 8.723679,
+        "previous": 8.299122,
         "update": {
-          "groups_improved": 27,
-          "improved": 27,
-          "median_change": -0.590318,
-          "ties": 0,
-          "worse": 3
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 30,
+          "worse": 0
         }
       },
       "distinct": 38,
@@ -856,13 +856,13 @@
           "worse": 7
         },
         "current": 5.568819,
-        "previous": 5.553743,
+        "previous": 5.568819,
         "update": {
-          "groups_improved": 12,
-          "improved": 12,
-          "median_change": 0.018937,
-          "ties": 0,
-          "worse": 18
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 30,
+          "worse": 0
         }
       },
       "matched": 30,
@@ -878,13 +878,13 @@
           "worse": 7
         },
         "current": 0.932341,
-        "previous": 0.931626,
+        "previous": 0.932341,
         "update": {
-          "groups_improved": 23,
-          "improved": 23,
-          "median_change": 0.000463,
-          "ties": 0,
-          "worse": 7
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 30,
+          "worse": 0
         }
       },
       "pitch_review": {
@@ -1178,20 +1178,20 @@
       "bands_db": {
         "base": 10.754003,
         "calibration": {
-          "groups_improved": 13,
-          "improved": 166,
-          "median_change": -1.636553,
+          "groups_improved": 14,
+          "improved": 176,
+          "median_change": -2.70101,
           "ties": 0,
-          "worse": 14
+          "worse": 4
         },
-        "current": 9.583759,
-        "previous": 11.100279,
+        "current": 7.965747,
+        "previous": 9.583759,
         "update": {
           "groups_improved": 14,
-          "improved": 178,
-          "median_change": -1.259167,
+          "improved": 155,
+          "median_change": -0.816377,
           "ties": 0,
-          "worse": 2
+          "worse": 25
         }
       },
       "distinct": 196,
@@ -1200,19 +1200,19 @@
         "base": 5.746767,
         "calibration": {
           "groups_improved": 14,
-          "improved": 146,
-          "median_change": -2.074939,
+          "improved": 158,
+          "median_change": -2.31409,
           "ties": 0,
-          "worse": 34
+          "worse": 22
         },
-        "current": 4.024501,
-        "previous": 4.027213,
+        "current": 3.566584,
+        "previous": 4.024501,
         "update": {
-          "groups_improved": 3,
-          "improved": 68,
-          "median_change": 0.009924,
+          "groups_improved": 9,
+          "improved": 98,
+          "median_change": -0.041308,
           "ties": 0,
-          "worse": 112
+          "worse": 82
         }
       },
       "matched": 180,
@@ -1221,20 +1221,20 @@
       "overlap": {
         "base": 0.821201,
         "calibration": {
-          "groups_improved": 11,
-          "improved": 114,
-          "median_change": 0.028515,
+          "groups_improved": 13,
+          "improved": 142,
+          "median_change": 0.063333,
           "ties": 0,
-          "worse": 66
+          "worse": 38
         },
-        "current": 0.860111,
-        "previous": 0.859793,
+        "current": 0.887543,
+        "previous": 0.860111,
         "update": {
           "groups_improved": 13,
-          "improved": 146,
-          "median_change": 0.001244,
+          "improved": 134,
+          "median_change": 0.028886,
           "ties": 0,
-          "worse": 34
+          "worse": 46
         }
       },
       "pitch_review": {
@@ -1258,13 +1258,13 @@
           "worse": 1
         },
         "current": 8.949157,
-        "previous": 9.972384,
+        "previous": 8.949157,
         "update": {
-          "groups_improved": 8,
-          "improved": 46,
-          "median_change": -0.930645,
-          "ties": 0,
-          "worse": 1
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 47,
+          "worse": 0
         }
       },
       "distinct": 47,
@@ -1279,13 +1279,13 @@
           "worse": 0
         },
         "current": 4.616101,
-        "previous": 4.576989,
+        "previous": 4.616101,
         "update": {
-          "groups_improved": 3,
-          "improved": 20,
-          "median_change": 0.001673,
-          "ties": 0,
-          "worse": 27
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 47,
+          "worse": 0
         }
       },
       "matched": 47,
@@ -1301,19 +1301,19 @@
           "worse": 20
         },
         "current": 0.882085,
-        "previous": 0.88369,
+        "previous": 0.882085,
         "update": {
-          "groups_improved": 8,
-          "improved": 37,
-          "median_change": 0.001156,
-          "ties": 0,
-          "worse": 10
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 47,
+          "worse": 0
         }
       },
       "pitch_review": {
         "base": 5,
         "current": 0,
-        "previous": 2
+        "previous": 0
       },
       "pitched": 47,
       "positions": 8,
@@ -1471,13 +1471,13 @@
           "ties": 0,
           "worse": 8
         },
-        "current": 10.633601,
+        "current": 10.400157,
         "previous": 10.633601,
         "update": {
           "groups_improved": 0,
-          "improved": 0,
+          "improved": 8,
           "median_change": 0.0,
-          "ties": 31,
+          "ties": 23,
           "worse": 0
         }
       },
@@ -1488,17 +1488,17 @@
         "calibration": {
           "groups_improved": 8,
           "improved": 29,
-          "median_change": -6.067818,
+          "median_change": -6.918533,
           "ties": 0,
           "worse": 2
         },
-        "current": 6.268908,
+        "current": 5.619634,
         "previous": 6.268908,
         "update": {
           "groups_improved": 0,
-          "improved": 0,
+          "improved": 8,
           "median_change": 0.0,
-          "ties": 31,
+          "ties": 23,
           "worse": 0
         }
       },
@@ -1509,18 +1509,18 @@
         "base": 0.797268,
         "calibration": {
           "groups_improved": 4,
-          "improved": 17,
-          "median_change": 0.012045,
+          "improved": 19,
+          "median_change": 0.02371,
           "ties": 0,
-          "worse": 14
+          "worse": 12
         },
-        "current": 0.804392,
+        "current": 0.822614,
         "previous": 0.804392,
         "update": {
           "groups_improved": 0,
-          "improved": 0,
+          "improved": 8,
           "median_change": 0.0,
-          "ties": 31,
+          "ties": 23,
           "worse": 0
         }
       },
@@ -1691,13 +1691,13 @@
           "worse": 3
         },
         "current": 8.340021,
-        "previous": 9.86607,
+        "previous": 8.340021,
         "update": {
-          "groups_improved": 9,
-          "improved": 38,
-          "median_change": -0.991945,
-          "ties": 0,
-          "worse": 1
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 39,
+          "worse": 0
         }
       },
       "distinct": 41,
@@ -1712,13 +1712,13 @@
           "worse": 5
         },
         "current": 5.749229,
-        "previous": 5.753672,
+        "previous": 5.749229,
         "update": {
-          "groups_improved": 8,
-          "improved": 26,
-          "median_change": -0.005435,
-          "ties": 0,
-          "worse": 13
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 39,
+          "worse": 0
         }
       },
       "matched": 39,
@@ -1734,13 +1734,13 @@
           "worse": 7
         },
         "current": 0.907208,
-        "previous": 0.90663,
+        "previous": 0.907208,
         "update": {
-          "groups_improved": 7,
-          "improved": 27,
-          "median_change": 0.000628,
-          "ties": 0,
-          "worse": 12
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 39,
+          "worse": 0
         }
       },
       "pitch_review": {
@@ -2343,12 +2343,12 @@
           "worse": 2
         },
         "current": 8.111606,
-        "previous": 9.341501,
+        "previous": 8.111606,
         "update": {
-          "groups_improved": 11,
-          "improved": 25,
-          "median_change": -0.925477,
-          "ties": 0,
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 25,
           "worse": 0
         }
       },
@@ -2364,13 +2364,13 @@
           "worse": 6
         },
         "current": 3.208218,
-        "previous": 3.200909,
+        "previous": 3.208218,
         "update": {
-          "groups_improved": 8,
-          "improved": 18,
-          "median_change": -0.009091,
-          "ties": 0,
-          "worse": 7
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 25,
+          "worse": 0
         }
       },
       "matched": 25,
@@ -2386,13 +2386,13 @@
           "worse": 5
         },
         "current": 0.960299,
-        "previous": 0.957588,
+        "previous": 0.960299,
         "update": {
-          "groups_improved": 7,
-          "improved": 16,
-          "median_change": 0.000247,
-          "ties": 0,
-          "worse": 9
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 25,
+          "worse": 0
         }
       },
       "pitch_review": {
@@ -2409,20 +2409,20 @@
       "bands_db": {
         "base": 9.526603,
         "calibration": {
-          "groups_improved": 10,
-          "improved": 18,
-          "median_change": -1.396053,
+          "groups_improved": 11,
+          "improved": 20,
+          "median_change": -1.599754,
           "ties": 0,
-          "worse": 8
+          "worse": 6
         },
-        "current": 7.471363,
-        "previous": 8.185142,
+        "current": 7.089285,
+        "previous": 7.471363,
         "update": {
           "groups_improved": 13,
-          "improved": 26,
-          "median_change": -0.892526,
+          "improved": 22,
+          "median_change": -0.24782,
           "ties": 0,
-          "worse": 0
+          "worse": 4
         }
       },
       "distinct": 36,
@@ -2432,18 +2432,18 @@
         "calibration": {
           "groups_improved": 13,
           "improved": 24,
-          "median_change": -5.024318,
+          "median_change": -4.667124,
           "ties": 0,
           "worse": 2
         },
-        "current": 3.356783,
-        "previous": 3.44699,
+        "current": 2.597297,
+        "previous": 3.356783,
         "update": {
-          "groups_improved": 9,
-          "improved": 12,
-          "median_change": 0.007265,
+          "groups_improved": 12,
+          "improved": 22,
+          "median_change": -0.744591,
           "ties": 0,
-          "worse": 14
+          "worse": 4
         }
       },
       "matched": 26,
@@ -2454,18 +2454,18 @@
         "calibration": {
           "groups_improved": 11,
           "improved": 20,
-          "median_change": 0.213674,
+          "median_change": 0.22823,
           "ties": 0,
           "worse": 6
         },
-        "current": 0.881246,
-        "previous": 0.880474,
+        "current": 0.882529,
+        "previous": 0.881246,
         "update": {
-          "groups_improved": 12,
-          "improved": 23,
-          "median_change": 0.000924,
+          "groups_improved": 13,
+          "improved": 19,
+          "median_change": 0.005893,
           "ties": 0,
-          "worse": 3
+          "worse": 7
         }
       },
       "pitch_review": {
@@ -2766,13 +2766,13 @@
           "worse": 0
         },
         "current": 7.48897,
-        "previous": 8.498636,
+        "previous": 7.48897,
         "update": {
-          "groups_improved": 16,
-          "improved": 175,
-          "median_change": -0.943039,
-          "ties": 0,
-          "worse": 9
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 184,
+          "worse": 0
         }
       },
       "distinct": 190,
@@ -2787,13 +2787,13 @@
           "worse": 13
         },
         "current": 4.192066,
-        "previous": 4.209569,
+        "previous": 4.192066,
         "update": {
-          "groups_improved": 10,
-          "improved": 101,
-          "median_change": -0.003746,
-          "ties": 0,
-          "worse": 83
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 184,
+          "worse": 0
         }
       },
       "matched": 184,
@@ -2809,13 +2809,13 @@
           "worse": 23
         },
         "current": 0.888814,
-        "previous": 0.888906,
+        "previous": 0.888814,
         "update": {
-          "groups_improved": 12,
-          "improved": 133,
-          "median_change": 0.000495,
-          "ties": 0,
-          "worse": 51
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 184,
+          "worse": 0
         }
       },
       "pitch_review": {
@@ -2912,13 +2912,13 @@
           "worse": 0
         },
         "current": 9.95119,
-        "previous": 10.063021,
+        "previous": 9.95119,
         "update": {
-          "groups_improved": 6,
-          "improved": 24,
-          "median_change": -0.741214,
-          "ties": 0,
-          "worse": 1
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 25,
+          "worse": 0
         }
       },
       "distinct": 28,
@@ -2933,13 +2933,13 @@
           "worse": 4
         },
         "current": 5.172864,
-        "previous": 5.175415,
+        "previous": 5.172864,
         "update": {
-          "groups_improved": 1,
-          "improved": 11,
-          "median_change": 0.00381,
-          "ties": 0,
-          "worse": 14
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 25,
+          "worse": 0
         }
       },
       "matched": 25,
@@ -2955,13 +2955,13 @@
           "worse": 11
         },
         "current": 0.865215,
-        "previous": 0.864895,
+        "previous": 0.865215,
         "update": {
-          "groups_improved": 5,
-          "improved": 23,
-          "median_change": 0.000968,
-          "ties": 0,
-          "worse": 2
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.0,
+          "ties": 25,
+          "worse": 0
         }
       },
       "pitch_review": {
@@ -3413,8 +3413,8 @@
       "unseen_gesture": 0
     }
   },
-  "previous": "ce2be81b60acb97ae90bb04c00e8508532a0cf8a",
-  "previous_player_sha256": "7f90e84aca8aabf3447e71490078b7c7e8be9293062829dabc4baacefe6df6f1",
+  "previous": "9caa4603f9c54b9b26a21ffc6d746a04cd26e9cd",
+  "previous_player_sha256": "78d7c73a8252740b1e756761193a2ace9f02cf4f882a1d08badbe636ffa047c3",
   "programs": {
     "accordion": {
       "assembly_commit": "b9de1066bbb9efb47a64efd757245656fbe75f76",
@@ -3454,10 +3454,10 @@
     },
     "bassoon": {
       "assembly_commit": "3ef59a7426a005a3020952ef8b05e68642d111e4",
-      "graph_sha256": "ac37baab1a2dfa4be6dce1cdb92dcf4500f60a8e136f561d71f0ad971227fc14",
+      "graph_sha256": "97ce48b38dfe274526c356297dea65557e1500cee6bc1fdc16099370f1137ac2",
       "model_sha256": "2c0466b97179d61227a884a39131873220eb7754577be947f220173232a64f19",
       "positions": 42,
-      "program_sha256": "5a2b11c4eaf6b3926a24b00421ecf96be8d29bf7778eed1a2f59f3a9eae68bea",
+      "program_sha256": "c72630827b8ec9c670472e0421ed543ac7ebb20c00f04e5566c387264f664e79",
       "status": "unmeasured",
       "twin_sha256": "935713c72c8cc86c83a06c15600b218b087452a7089505bf87460a17b6e0559e"
     },
@@ -3535,10 +3535,10 @@
     },
     "electric-guitar": {
       "assembly_commit": "fd5be58388d827a325a2c50e69042e18ff1328ec",
-      "graph_sha256": "e9ac9a01f969f68d19e546ee5519840045662d5060da8b7e608d0775667294c6",
+      "graph_sha256": "2094c278e8ded3b03fb07be1436fa95c5d395379ebe4624895d0a556996fceb9",
       "model_sha256": "c0c12f057b5538e09178fbce0eadd7961cd68fd6bef71a6e237c1afe88ad2f32",
       "positions": 138,
-      "program_sha256": "9ee997b748f9f954083bbcc7974daa3bdc0426b3f4ec73d8d04c5b9817174955",
+      "program_sha256": "6d6a1902fb019012d2c82765c696b424daf466eb675823bb3f982fcaff6d87e7",
       "status": "unmeasured",
       "twin_sha256": "75e8097878e6f7195c83832b0f61ad5858876235cbfe6a53c3f3a21a96d51b98"
     },
@@ -3571,10 +3571,10 @@
     },
     "harmonica": {
       "assembly_commit": "b9de1066bbb9efb47a64efd757245656fbe75f76",
-      "graph_sha256": "07745bbd38501d17de5b16016a3092c5b7ca033827ec772801893ec978396b2b",
+      "graph_sha256": "0be503a45e2ecaee93c920f48ee1ad4f07b960b2d2eb5e70a23f05b68f41b660",
       "model_sha256": "6ca70a1c0c6f33f65082f6f2f3c7f1adab92d421cf2901a99fbe9ae9ced4211d",
       "positions": 20,
-      "program_sha256": "d6f7abdcf8db95258fc46456c34e7bf3e9677791d33cb5e34458ad8782f935fb",
+      "program_sha256": "a8efcae80b551bf380fdfa9ae8b586d6583705139a0cb03bcda7dfd78b3d425f",
       "status": "unmeasured",
       "twin_sha256": "5afedfaae2adf9c22573962db0a4fdeeedd11ef9bdbc54aef95c0ec872f39343"
     },
@@ -3688,10 +3688,10 @@
     },
     "saxophone": {
       "assembly_commit": "3ef59a7426a005a3020952ef8b05e68642d111e4",
-      "graph_sha256": "3c51fbd2aae96452159d550be7ac31b39d6e1ec7052abce39b98db60aef78e46",
+      "graph_sha256": "de95e8ae5f8a0a10a4d108bdbb3d6914bfa0d9aca126077f5107d3a3b1364c7d",
       "model_sha256": "a7975f5e08ce3f6e84470cfe152bcb6a74a11ef29f11d50139ba55c4960cecfd",
       "positions": 33,
-      "program_sha256": "3f588f38619dd0e750cf1a517010035ee1ffee727732aff9dd429eabdc0cd63e",
+      "program_sha256": "38dabae9065d7ab99f4824ed9ea0ee581bae06176fee69c337b8b5f8562d453a",
       "status": "unmeasured",
       "twin_sha256": "5c6e4bf1d958843d50dd8374ee31749044ce3e2c175b21798f69d01703c353ab"
     },
@@ -3813,5 +3813,5 @@
       "twin_sha256": "1fee3178ef16e6b749a1a54ae27a1e1b57a434eb61c3cad6d6c9e4190bd30cf0"
     }
   },
-  "results_sha256": "30b38602523ba9b7c7b757f98e107c35b2ab64d301bdced34a30cee2db34503e"
+  "results_sha256": "24d8a391c30799b961269ac570b15095046332f983d4cf60941ef221eeef4fe3"
 }
