@@ -120,6 +120,8 @@ No report changes a graph, fits a response or verifies a specimen.
 
 The [additional study](observations/README.md) illustrates common failures.
 The [mallet study](mallets/README.md) separates development by pitch.
+The [independent comparison](strikes/README.md) uses 146 additional strikes
+to test the two published players without changing either.
 Keep the measurements, listening notes and evidence about the object
 separate. Review a new specimen against its own geometry before making
 claims about physical accuracy.

@@ -45,6 +45,7 @@ jobs:
           python -m unittest discover -t . -s bench
           python -m bench.study
           python -m bench.mallets
+          python -m bench.strikes
           python -m design.audit --complete --playback sample
           python -m design.evaluate --check evaluation
           python -m design.index --check

@@ -23,7 +23,7 @@ supplies the [CC0 dedication](docs/licences/CC0-1.0.txt).
 Each selected Freesound clip is marked [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 in the [FSD50K v1.0 metadata](https://zenodo.org/records/4060432).
 This selection excludes clips with other terms. The creator and the link to
-the clip appear in the study notes and in the graph.
+the clip appear in the graph or in the corresponding study ledger.
 
 [FSD50K](https://doi.org/10.5281/zenodo.4060432), Eduardo Fonseca, Xavier
 Favory, Jordi Pons, Frederic Font and Xavier Serra. The curation is licensed
@@ -58,5 +58,15 @@ The [ledger](docs/instruments/bench/observations/sources.jsonl) records
 each source, format, original page and file digest. Only references and
 derived measurements are included. These sounds are excluded from fitting
 and from the reserved set above.
+
+The [independent mallet comparison](docs/instruments/bench/strikes/README.md)
+uses 146 further CC0 single strikes by atonia, Komponist, cabled_mess,
+juancamiloorjuela, stamperadam and stomachache. The
+[source list](docs/instruments/bench/strikes/sources.jsonl) selects and
+regroups records from FSD50K v1.0 with the curation credit and terms above.
+The [measurement table](docs/instruments/bench/strikes/measurements.csv)
+adds our note assignments, checksums and comparisons. Join on Freesound ID
+(`sound`) for the individual page, creator, title and archive coordinates.
+No recordings are included.
 
 Boundary — [public repository policy](docs/PUBLIC_REPO_BOUNDARY.md).

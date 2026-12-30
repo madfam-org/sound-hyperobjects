@@ -1,2 +1,5 @@
 # Preserve published legal texts byte for byte, including their whitespace.
 docs/licences/*.txt -text -whitespace
+
+# The locked plan includes a final blank line. Its full byte sequence is hashed.
+docs/instruments/bench/strikes/plan.txt -text whitespace=-blank-at-eof
