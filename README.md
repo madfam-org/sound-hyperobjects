@@ -1,6 +1,6 @@
 # Sound hyperobjects
 
-Explore **1,160 native graphs** for instruments, nature, human voices and animals.
+Explore **1,221 native graphs** for instruments, nature, human voices and animals.
 Open the [Vibes lab](https://vibes-lab.madfam.io/) to hear a short synthesis,
 inspect the node graph and change its reference frequency. Every cartridge has
 an English and Spanish name, an explanation of its origin and a listening comparison.
@@ -50,15 +50,78 @@ Use Vibes to play them or inspect their modal response.
 <!-- physical:start -->
 ## Play a physical instrument
 
-The first instrument provides **120 gestures**. It belongs to the [selection of 50](docs/instruments/selection/README.md).
+These **62 instruments** provide **3,575 gestures**. 50 belong to the [selection of 50](docs/instruments/selection/README.md).
 A dash marks a companion model. The last column gives the source of the
 optional calibration and its number of observations. All builds are unmeasured.
 The [player guide](docs/instruments/README.md) explains how to play each contact,
 see its motion and compare the spectrum with and without calibration.
+Read the [held-out comparisons](docs/instruments/evaluation/README.md)
+for the coverage, errors and limitations of each instrument.
 
 | Rank | Instrument · Instrumento | Gestures | Calibration |
 | ---: | --- | ---: | --- |
 | 1 | [Classical guitar · Guitarra clásica](classical-guitar/docs/README.md) | 120 | Same instrument type (38) |
+| 2 | [Piano · Piano](piano/docs/README.md) | 88 | Same instrument type (158) |
+| 3 | [Violin · Violín](violin/docs/README.md) | 148 | Same instrument type (93) |
+| 4 | [Transverse flute · Flauta travesera](flute/docs/README.md) | 37 | Same instrument type (47) |
+| 5 | [Tenor saxophone · Saxofón tenor](saxophone/docs/README.md) | 33 | Same instrument type (36) |
+| 6 | [Pipe organ · Órgano de tubos](pipe-organ/docs/README.md) | 49 | Same instrument type (30) |
+| 7 | [Accordion · Acordeón](accordion/docs/README.md) | 37 | Same instrument type (14) |
+| 8 | [Drum kit · Batería](drum-kit/docs/README.md) | 11 | Component recordings (366) |
+| 9 | [Clarinet · Clarinete](clarinet/docs/README.md) | 42 | Same instrument type (36) |
+| 10 | [Trumpet · Trompeta](trumpet/docs/README.md) | 31 | Same instrument type (67) |
+| 11 | [Pedal harp · Arpa de pedales](harp/docs/README.md) | 137 | Same instrument type (83) |
+| 12 | [Theremin · Theremín](theremin/docs/README.md) | 61 | Model only |
+| 13 | [Electric guitar · Guitarra eléctrica](electric-guitar/docs/README.md) | 138 | Same instrument type (196) |
+| 14 | [Harpsichord · Clave](harpsichord/docs/README.md) | 61 | Same instrument type (46) |
+| 15 | [Oboe · Oboe](oboe/docs/README.md) | 34 | Same instrument type (38) |
+| 16 | [Bassoon · Fagot](bassoon/docs/README.md) | 42 | Same instrument type (44) |
+| 17 | [Bagpipe · Gaita](bagpipe/docs/README.md) | 9 | Same instrument type (17) |
+| 18 | [Mandolin · Mandolina](mandolin/docs/README.md) | 80 | Model only |
+| 19 | [French horn · Corno francés](horn/docs/README.md) | 43 | Same instrument type (41) |
+| 20 | [Trombone · Trombón](trombone/docs/README.md) | 33 | Same instrument type (190) |
+| 21 | [Tabla · Tabla](tabla/docs/README.md) | 7 | Same instrument type (22) |
+| 22 | [Synthesizer · Sintetizador](synthesizer/docs/README.md) | 37 | Model only |
+| 23 | [Six-course lute · Laúd de seis órdenes](lute/docs/README.md) | 54 | Model only |
+| 24 | [Oud · Laúd árabe](oud/docs/README.md) | 150 | Model only |
+| 25 | [Tuba · Tuba](tuba/docs/README.md) | 33 | Same instrument type (28) |
+| 26 | [Harmonica · Armónica](harmonica/docs/README.md) | 20 | Same instrument type (35) |
+| 27 | [Sitar · Sitar](sitar/docs/README.md) | 100 | Same instrument type (21) |
+| 28 | [Xylophone · Xilófono](xylophone/docs/README.md) | 44 | Same instrument type (35) |
+| 29 | [Recorder · Flauta dulce](recorder/docs/README.md) | 27 | Same instrument type (40) |
+| 30 | [Seven-string lyre · Lira de siete cuerdas](lyre/docs/README.md) | 7 | Same instrument type (101) |
+| 31 | [Jaw harp · Birimbao](jaw-harp/docs/README.md) | 15 | Same instrument type (38) |
+| 32 | [Five-string banjo · Banjo de cinco cuerdas](banjo/docs/README.md) | 110 | Related instrument (45) |
+| 33 | [Dombra · Dombra](dombra/docs/README.md) | 40 | Model only |
+| 34 | [Hurdy-gurdy · Zanfona](hurdy-gurdy/docs/README.md) | 29 | Model only |
+| 35 | [Handbell · Campana de mano](bell/docs/README.md) | 2 | Same instrument type (2) |
+| 36 | [Ocarina · Ocarina](ocarina/docs/README.md) | 21 | Same instrument type (21) |
+| 37 | [Prima balalaika · Balalaica prima](balalaika/docs/README.md) | 72 | Model only |
+| 38 | [Sarasvati veena · Vina Sarasvati](veena/docs/README.md) | 103 | Model only |
+| 39 | [Tambourine · Pandereta](tambourine/docs/README.md) | 2 | Same instrument type (17) |
+| 40 | [Concert zither · Cítara de concierto](zither/docs/README.md) | 177 | Same instrument type (72) |
+| 41 | [Qanun · Qanun](qanun/docs/README.md) | 117 | Same instrument type (14) |
+| 42 | [Reed organ · Armonio](reed-organ/docs/README.md) | 49 | Model only |
+| 43 | [Didgeridoo · Didyeridú](didgeridoo/docs/README.md) | 3 | Same instrument type (2) |
+| 44 | [Gong · Gong](gong/docs/README.md) | 2 | Same instrument type (6) |
+| 45 | [Short-neck bağlama · Bağlama de mástil corto](baglama/docs/README.md) | 60 | Model only |
+| 46 | [Timpani · Timbales sinfónicos](timpani/docs/README.md) | 10 | Same instrument type (57) |
+| 47 | [Hand cymbal · Platillo de choque](cymbal/docs/README.md) | 2 | Same instrument type (38) |
+| 48 | [Morin khuur · Morin khuur](morin-khuur/docs/README.md) | 50 | Model only |
+| 49 | [Concert cimbalom · Címbalo de concierto](cimbalom/docs/README.md) | 58 | Model only |
+| 50 | [Shamisen · Shamisen](shamisen/docs/README.md) | 81 | Model only |
+| — | [Electric bass · Bajo eléctrico](bass-guitar/docs/README.md) | 92 | Same instrument type (19) |
+| — | [Celesta · Celesta](celesta/docs/README.md) | 56 | Model only |
+| — | [Cello · Violonchelo](cello/docs/README.md) | 128 | Same instrument type (43) |
+| — | [Charango · Charango](charango/docs/README.md) | 90 | Model only |
+| — | [Double bass · Contrabajo](double-bass/docs/README.md) | 100 | Same instrument type (64) |
+| — | [Euphonium · Bombardino](euphonium/docs/README.md) | 37 | Model only |
+| — | [Glockenspiel · Glockenspiel](glockenspiel/docs/README.md) | 32 | Same instrument type (15) |
+| — | [Marimba · Marimba](marimba/docs/README.md) | 61 | Same instrument type (24) |
+| — | [Pan flute · Flauta de Pan](pan-flute/docs/README.md) | 22 | Model only |
+| — | [Ukulele · Ukelele](ukulele/docs/README.md) | 76 | Same instrument type (10) |
+| — | [Vibraphone · Vibráfono](vibraphone/docs/README.md) | 37 | Same instrument type (41) |
+| — | [Viola · Viola](viola/docs/README.md) | 128 | Same instrument type (42) |
 <!-- physical:end -->
 
 ## Browse the collection

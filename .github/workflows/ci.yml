@@ -42,7 +42,8 @@ jobs:
           python -m pip install scipy==1.17.0
           python -m unittest discover -t . -s references
           python -m unittest discover -t . -s design
-          python -m design.audit
+          python -m design.audit --complete --playback sample
+          python -m design.evaluate --check evaluation
           python -m design.index --check
           node --test player/player.test.mjs
       - name: Compile all cartridges and check every voice

@@ -1,6 +1,6 @@
 # Physical instruments · Instrumentos físicos
 
-[Playable graphs](../../README.md#play-a-physical-instrument) · [Selection](selection/README.md) · [Measurements](references/README.md) · [Methods](METHODS.md)
+[Playable graphs](../../README.md#play-a-physical-instrument) · [Selection](selection/README.md) · [Measurements](references/README.md) · [Methods](METHODS.md) · [Held-out results](evaluation/README.md)
 
 A gesture names a part of the solid instrument and the sources it excites. A
 hammer can set three piano strings in motion. Two frets can excite the same
@@ -88,6 +88,23 @@ const earlier = at((sample - 1) / voice.c.rate)
   21.8 kHz, with a guard band at lower sample rates. A higher output rate
   changes the time grid and leaves the model's acoustic bandwidth unchanged.
 
+## What the comparisons tell us
+
+The [held-out report](evaluation/README.md) includes the matched observations,
+per-instrument results, misses and cases where calibration made an error larger.
+The fifty selected designs have 2,716 playing positions. For 35 designs with
+reserved observations, median spectral error across 478 matched comparisons
+fell from 13.45 to 9.64 dB. The other 15 have no reserved comparison in this
+release. These are digital signal comparisons. No build has been checked
+against measurements of an individual instrument.
+
+Los cincuenta diseños seleccionados permiten 2.716 posiciones de ejecución.
+El [informe de evaluación](evaluation/README.md) incluye las 478 comparaciones
+de 35 diseños con muestras reservadas, los casos sin correspondencia y las
+diferencias que aumentaron tras la calibración. Los otros quince diseños
+aún no cuentan con una comparación independiente. Falta contrastar los
+modelos con mediciones de instrumentos físicos concretos.
+
 ## Inspect the source
 
 The final `perform` node binds both the conventional probe and the full
@@ -157,7 +174,8 @@ ho-sound program "$out/classical-guitar/sound.graph.json" \
 python -m references.catalog
 python -m unittest discover -t . -s references
 python -m unittest discover -t . -s design
-python -m design.audit
+python -m design.audit --complete --playback sample
+python -m design.evaluate --check evaluation
 python -m design.index --check
 node --test player/player.test.mjs
 ```
@@ -166,3 +184,11 @@ Read [how the approximations work](METHODS.md) before comparing different
 builds. Small changes in a mesh, linear algebra library or eigenvector basis
 can alter the last digits or the ordering of nearly degenerate modes. Verify
 the new hashes and inspect the response before accepting a regenerated graph.
+
+For a release, use `python -m design.audit --complete --playback all` to
+exercise every position at five settings. The short renders cover soft and
+hard contacts, detuning, live and offline detail and rates from 24 to 96 kHz.
+Each trial checks both channels, a stream boundary, finite motion on each
+axis and a backwards seek. The quicker `sample` check covers the first,
+middle and last positions at 48 kHz. These tests catch missing or invalid
+signals. Use the separate evaluation report to assess acoustic agreement.
