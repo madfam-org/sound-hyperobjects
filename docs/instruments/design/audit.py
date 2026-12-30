@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import subprocess
 from collections import Counter
 from pathlib import Path
 
@@ -17,7 +18,7 @@ from hyperobjects_sound.performance import check_geometry
 from references.catalog import read, require
 
 from .author import document, manifest, probe
-from .catalogue import ROOT, SOLVERS
+from .catalogue import HERE, ROOT, SOLVERS
 from .geometry import _open
 from .notes import notes
 from .voicing import Library, eligible, gesture, mapping
@@ -52,7 +53,7 @@ def programs(root=ROOT):
         yield path, study, data
 
 
-def audit(root=ROOT, *, packs=None, cache=None, complete=False):
+def audit(root=ROOT, *, packs=None, cache=None, complete=False, playback=None):
     records, _ = read()
     library = Library(cache) if cache else None
     found = set()
@@ -90,6 +91,19 @@ def audit(root=ROOT, *, packs=None, cache=None, complete=False):
             (folder / "docs/README.md").read_text(encoding="utf-8") == text,
             f"{slug}: source or listening notes changed",
         )
+        if playback:
+            result = subprocess.run(
+                ["node", HERE / "design/playback.mjs", playback],
+                input=json.dumps(data, allow_nan=False),
+                stdout=subprocess.PIPE,
+                text=True,
+                check=True,
+            )
+            trials = int(result.stdout)
+            count = len(net["ports"])
+            expected = 5 * count if playback == "all" else min(count, 3)
+            require(trials == expected, f"{slug}: incomplete playback coverage")
+            n["renders"] += trials
         seen.update(net["response"].get("ids", []))
         n["gestures"] += len(net["ports"])
         n["elements"] += len(net["systems"])
@@ -107,4 +121,7 @@ if __name__ == "__main__":
     parser.add_argument("--packs", type=Path)
     parser.add_argument("--cache", type=Path)
     parser.add_argument("--complete", action="store_true")
+    parser.add_argument(
+        "--playback", choices=["sample", "all"], help="Exercise the Node player"
+    )
     print(json.dumps(audit(**vars(parser.parse_args())), sort_keys=True))

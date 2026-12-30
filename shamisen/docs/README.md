@@ -1,0 +1,22 @@
+# Shamisen · Shamisen
+
+Select **C4 · 3 · open** (port 54, counting from zero). Follow the vibrating span to its supports. Move the contact towards the bridge and listen to the change in the high partials. The frequency probe starts at 261.6256 Hz. Compare it with [Finger pluck](../../finger-pluck/docs/README.md).
+
+Elige **do4 · 3 · al aire** (posición 54, desde cero). Sigue el tramo vibrante hasta sus apoyos. Acerca el punto de contacto al puente y escucha cómo cambian los parciales agudos. La sonda de frecuencia empieza en 261.6256 Hz. Compara con [Pulsación con el dedo](../../finger-pluck/docs/README.md).
+
+This is an unmeasured design. The acoustic parameters are model estimates. There is no recording calibration. The model predicts relative motion and sound. No recording is needed for playback.
+
+Este diseño no se ha medido. Los parámetros acústicos son estimaciones del modelo. No hay calibración con grabaciones. El modelo predice movimiento y sonido relativos. La reproducción no requiere grabaciones.
+
+| Quantity · Magnitud | Value · Valor |
+|---|---|
+| Gestures · Gestos | 81 |
+| Configurations · Configuraciones | 81 |
+| Laws · Leyes | `wire` × 81 |
+| Stored element modes · Modos de los elementos | Solved per span · Cálculo por tramo |
+| Shared modes · Modos compartidos | 144 |
+| Calibration records · Fuentes de calibración | 0 |
+
+[Assembly · Ensamble](https://github.com/madfam-org/solid-hyperobjects/tree/acf4db8852fdbbd6a30c8651a46597b7fa783ade/assemblies/shamisen) · [Graph · Grafo](../sound.graph.json) · [Manifest · Ficha](../project.json) · [Playback · Reproducción](../../docs/instruments/README.md)
+
+[MIT](../../LICENSE) covers the graph. The assembly retains its licence. La licencia MIT cubre el grafo. El ensamble conserva su licencia (CERN-OHL-W-2.0).

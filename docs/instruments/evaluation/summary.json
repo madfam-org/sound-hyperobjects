@@ -1,0 +1,6175 @@
+{
+  "all": {
+    "bands_db": {
+      "base": {
+        "count": 547,
+        "median": 13.3647,
+        "p10": 9.7172,
+        "p90": 19.6996
+      },
+      "fit": {
+        "count": 547,
+        "median": 9.5838,
+        "p10": 6.9931,
+        "p90": 13.3616
+      },
+      "improved": 501,
+      "improvement": {
+        "count": 547,
+        "median": 4.1332,
+        "p10": 0.1652,
+        "p90": 8.3435
+      },
+      "unchanged": 0
+    },
+    "centroid_octaves": {
+      "count": 547,
+      "median": 0.3026,
+      "p10": 0.0336,
+      "p90": 0.9791
+    },
+    "crest_ms": {
+      "count": 547,
+      "median": 17.0,
+      "p10": 0.0,
+      "p90": 340.0
+    },
+    "level_db": {
+      "base": {
+        "count": 547,
+        "median": 8.2437,
+        "p10": 3.2635,
+        "p90": 16.7423
+      },
+      "fit": {
+        "count": 547,
+        "median": 4.6742,
+        "p10": 2.1234,
+        "p90": 12.0095
+      },
+      "improved": 455,
+      "improvement": {
+        "count": 547,
+        "median": 3.1125,
+        "p10": -0.8435,
+        "p90": 8.428
+      },
+      "unchanged": 0
+    },
+    "local_cents": {
+      "count": 409,
+      "median": 1.0165,
+      "over_50": 0,
+      "p10": 0.0347,
+      "p90": 4.021
+    },
+    "out_of_range": 51,
+    "overlap": {
+      "base": {
+        "count": 547,
+        "median": 0.712,
+        "p10": 0.4388,
+        "p90": 0.9168
+      },
+      "fit": {
+        "count": 547,
+        "median": 0.845,
+        "p10": 0.6607,
+        "p90": 0.9403
+      },
+      "improved": 443,
+      "improvement": {
+        "count": 547,
+        "median": 0.1118,
+        "p10": -0.0349,
+        "p90": 0.3308
+      },
+      "unchanged": 0
+    },
+    "pairs": 547,
+    "pitch_cents": {
+      "count": 409,
+      "median": 1.0088,
+      "over_50": 10,
+      "p10": 0.0877,
+      "p90": 3.0103
+    },
+    "pitched": 409,
+    "reference_cents": {
+      "count": 409,
+      "median": 2.7629,
+      "over_50": 2,
+      "p10": 0.348,
+      "p90": 19.7146
+    },
+    "unique": 540
+  },
+  "distinct_rendered": 540,
+  "models": {
+    "accordion": {
+      "bands_db": {
+        "base": {
+          "count": 2,
+          "median": 15.344,
+          "p10": 15.1054,
+          "p90": 15.5826
+        },
+        "fit": {
+          "count": 2,
+          "median": 12.6095,
+          "p10": 12.5553,
+          "p90": 12.6638
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 2,
+          "median": 2.7345,
+          "p10": 2.5501,
+          "p90": 2.9189
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 2,
+        "median": 0.9475,
+        "p10": 0.9294,
+        "p90": 0.9656
+      },
+      "crest_ms": {
+        "count": 2,
+        "median": 225.0,
+        "p10": 205.0,
+        "p90": 245.0
+      },
+      "level_db": {
+        "base": {
+          "count": 2,
+          "median": 8.5873,
+          "p10": 7.3534,
+          "p90": 9.8212
+        },
+        "fit": {
+          "count": 2,
+          "median": 2.9636,
+          "p10": 2.9504,
+          "p90": 2.9769
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 2,
+          "median": 5.6236,
+          "p10": 4.403,
+          "p90": 6.8443
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 2,
+        "median": 2.627,
+        "over_50": 0,
+        "p10": 2.4684,
+        "p90": 2.7855
+      },
+      "out_of_range": 1,
+      "overlap": {
+        "base": {
+          "count": 2,
+          "median": 0.5112,
+          "p10": 0.5018,
+          "p90": 0.5206
+        },
+        "fit": {
+          "count": 2,
+          "median": 0.6129,
+          "p10": 0.604,
+          "p90": 0.6218
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 2,
+          "median": 0.1017,
+          "p10": 0.1012,
+          "p90": 0.1023
+        },
+        "unchanged": 0
+      },
+      "pairs": 2,
+      "pitch_cents": {
+        "count": 2,
+        "median": 2.7552,
+        "over_50": 0,
+        "p10": 2.5706,
+        "p90": 2.9399
+      },
+      "pitched": 2,
+      "reference_cents": {
+        "count": 2,
+        "median": 12.9321,
+        "over_50": 0,
+        "p10": 10.128,
+        "p90": 15.7362
+      },
+      "unique": 2
+    },
+    "baglama": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "bagpipe": {
+      "bands_db": {
+        "base": {
+          "count": 4,
+          "median": 21.8557,
+          "p10": 20.6813,
+          "p90": 22.9338
+        },
+        "fit": {
+          "count": 4,
+          "median": 11.814,
+          "p10": 11.7313,
+          "p90": 11.8704
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 4,
+          "median": 10.0892,
+          "p10": 8.8109,
+          "p90": 11.1645
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 4,
+        "median": 0.2619,
+        "p10": 0.1813,
+        "p90": 0.3017
+      },
+      "crest_ms": {
+        "count": 4,
+        "median": 200.0,
+        "p10": 193.0,
+        "p90": 431.0
+      },
+      "level_db": {
+        "base": {
+          "count": 4,
+          "median": 3.0892,
+          "p10": 1.8228,
+          "p90": 3.5056
+        },
+        "fit": {
+          "count": 4,
+          "median": 2.6198,
+          "p10": 2.2588,
+          "p90": 4.1758
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 4,
+          "median": -0.232,
+          "p10": -1.324,
+          "p90": 0.7788
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 4,
+        "median": 0.386,
+        "over_50": 0,
+        "p10": 0.0767,
+        "p90": 0.6953
+      },
+      "out_of_range": 1,
+      "overlap": {
+        "base": {
+          "count": 4,
+          "median": 0.3155,
+          "p10": 0.2353,
+          "p90": 0.396
+        },
+        "fit": {
+          "count": 4,
+          "median": 0.8636,
+          "p10": 0.8591,
+          "p90": 0.8978
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 4,
+          "median": 0.5654,
+          "p10": 0.4863,
+          "p90": 0.6255
+        },
+        "unchanged": 0
+      },
+      "pairs": 4,
+      "pitch_cents": {
+        "count": 4,
+        "median": 0.1798,
+        "over_50": 0,
+        "p10": 0.1386,
+        "p90": 0.221
+      },
+      "pitched": 4,
+      "reference_cents": {
+        "count": 4,
+        "median": 41.142,
+        "over_50": 1,
+        "p10": 29.8689,
+        "p90": 49.974
+      },
+      "unique": 4
+    },
+    "balalaika": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "banjo": {
+      "bands_db": {
+        "base": {
+          "count": 16,
+          "median": 18.9462,
+          "p10": 15.4432,
+          "p90": 21.4321
+        },
+        "fit": {
+          "count": 16,
+          "median": 13.9649,
+          "p10": 11.1777,
+          "p90": 16.3956
+        },
+        "improved": 16,
+        "improvement": {
+          "count": 16,
+          "median": 4.9304,
+          "p10": 3.884,
+          "p90": 5.5972
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 16,
+        "median": 0.3227,
+        "p10": 0.1097,
+        "p90": 0.6782
+      },
+      "crest_ms": {
+        "count": 16,
+        "median": 6.0,
+        "p10": 4.0,
+        "p90": 14.0
+      },
+      "level_db": {
+        "base": {
+          "count": 16,
+          "median": 7.9,
+          "p10": 5.6888,
+          "p90": 12.9957
+        },
+        "fit": {
+          "count": 16,
+          "median": 6.3889,
+          "p10": 3.3561,
+          "p90": 11.3379
+        },
+        "improved": 15,
+        "improvement": {
+          "count": 16,
+          "median": 1.4737,
+          "p10": 0.1277,
+          "p90": 2.7857
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 16,
+        "median": 12.1179,
+        "over_50": 0,
+        "p10": 1.777,
+        "p90": 12.1179
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 16,
+          "median": 0.6033,
+          "p10": 0.5138,
+          "p90": 0.7927
+        },
+        "fit": {
+          "count": 16,
+          "median": 0.6662,
+          "p10": 0.6056,
+          "p90": 0.8268
+        },
+        "improved": 16,
+        "improvement": {
+          "count": 16,
+          "median": 0.0628,
+          "p10": 0.0341,
+          "p90": 0.1044
+        },
+        "unchanged": 0
+      },
+      "pairs": 16,
+      "pitch_cents": {
+        "count": 16,
+        "median": 2.5153,
+        "over_50": 0,
+        "p10": 2.0387,
+        "p90": 3.7698
+      },
+      "pitched": 16,
+      "reference_cents": {
+        "count": 16,
+        "median": 37.4029,
+        "over_50": 1,
+        "p10": 27.5673,
+        "p90": 48.9715
+      },
+      "unique": 16
+    },
+    "bass-guitar": {
+      "bands_db": {
+        "base": {
+          "count": 6,
+          "median": 9.8238,
+          "p10": 6.8741,
+          "p90": 13.9538
+        },
+        "fit": {
+          "count": 6,
+          "median": 6.8113,
+          "p10": 5.8495,
+          "p90": 10.1599
+        },
+        "improved": 6,
+        "improvement": {
+          "count": 6,
+          "median": 2.0767,
+          "p10": 0.9172,
+          "p90": 4.8371
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 6,
+        "median": 0.3004,
+        "p10": 0.1886,
+        "p90": 0.4969
+      },
+      "crest_ms": {
+        "count": 6,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 14.5
+      },
+      "level_db": {
+        "base": {
+          "count": 6,
+          "median": 2.9854,
+          "p10": 2.2565,
+          "p90": 4.9235
+        },
+        "fit": {
+          "count": 6,
+          "median": 3.3349,
+          "p10": 2.4898,
+          "p90": 5.0556
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 6,
+          "median": -0.3495,
+          "p10": -0.5266,
+          "p90": 0.1612
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 6,
+        "median": 1.1582,
+        "over_50": 0,
+        "p10": 0.4577,
+        "p90": 3.5118
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 6,
+          "median": 0.9037,
+          "p10": 0.8473,
+          "p90": 0.932
+        },
+        "fit": {
+          "count": 6,
+          "median": 0.9316,
+          "p10": 0.8928,
+          "p90": 0.9536
+        },
+        "improved": 5,
+        "improvement": {
+          "count": 6,
+          "median": 0.0341,
+          "p10": -0.0026,
+          "p90": 0.0635
+        },
+        "unchanged": 0
+      },
+      "pairs": 6,
+      "pitch_cents": {
+        "count": 6,
+        "median": 1.3395,
+        "over_50": 0,
+        "p10": 0.284,
+        "p90": 2.6324
+      },
+      "pitched": 6,
+      "reference_cents": {
+        "count": 6,
+        "median": 7.5025,
+        "over_50": 0,
+        "p10": 2.1332,
+        "p90": 13.3316
+      },
+      "unique": 6
+    },
+    "bassoon": {
+      "bands_db": {
+        "base": {
+          "count": 16,
+          "median": 13.7808,
+          "p10": 13.0551,
+          "p90": 15.8685
+        },
+        "fit": {
+          "count": 16,
+          "median": 9.4663,
+          "p10": 7.8898,
+          "p90": 11.3517
+        },
+        "improved": 16,
+        "improvement": {
+          "count": 16,
+          "median": 4.2444,
+          "p10": 2.5016,
+          "p90": 7.0598
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 16,
+        "median": 0.267,
+        "p10": 0.075,
+        "p90": 0.3838
+      },
+      "crest_ms": {
+        "count": 16,
+        "median": 225.0,
+        "p10": 0.0,
+        "p90": 590.0
+      },
+      "level_db": {
+        "base": {
+          "count": 16,
+          "median": 12.1793,
+          "p10": 7.7521,
+          "p90": 16.5055
+        },
+        "fit": {
+          "count": 16,
+          "median": 4.4187,
+          "p10": 1.973,
+          "p90": 13.8555
+        },
+        "improved": 16,
+        "improvement": {
+          "count": 16,
+          "median": 7.1432,
+          "p10": 2.115,
+          "p90": 9.5339
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 16,
+        "median": 1.097,
+        "over_50": 0,
+        "p10": 0.1634,
+        "p90": 2.0835
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 16,
+          "median": 0.5662,
+          "p10": 0.4901,
+          "p90": 0.7424
+        },
+        "fit": {
+          "count": 16,
+          "median": 0.8582,
+          "p10": 0.7776,
+          "p90": 0.9177
+        },
+        "improved": 15,
+        "improvement": {
+          "count": 16,
+          "median": 0.289,
+          "p10": 0.1207,
+          "p90": 0.3982
+        },
+        "unchanged": 0
+      },
+      "pairs": 16,
+      "pitch_cents": {
+        "count": 16,
+        "median": 1.356,
+        "over_50": 0,
+        "p10": 0.1862,
+        "p90": 1.7302
+      },
+      "pitched": 16,
+      "reference_cents": {
+        "count": 16,
+        "median": 1.6283,
+        "over_50": 0,
+        "p10": 0.3274,
+        "p90": 3.2485
+      },
+      "unique": 16
+    },
+    "bell": {
+      "bands_db": {
+        "base": {
+          "count": 1,
+          "median": 14.392,
+          "p10": 14.392,
+          "p90": 14.392
+        },
+        "fit": {
+          "count": 1,
+          "median": 11.3989,
+          "p10": 11.3989,
+          "p90": 11.3989
+        },
+        "improved": 1,
+        "improvement": {
+          "count": 1,
+          "median": 2.9932,
+          "p10": 2.9932,
+          "p90": 2.9932
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 1,
+        "median": 0.2676,
+        "p10": 0.2676,
+        "p90": 0.2676
+      },
+      "crest_ms": {
+        "count": 1,
+        "median": 6.0,
+        "p10": 6.0,
+        "p90": 6.0
+      },
+      "level_db": {
+        "base": {
+          "count": 1,
+          "median": 7.8416,
+          "p10": 7.8416,
+          "p90": 7.8416
+        },
+        "fit": {
+          "count": 1,
+          "median": 11.2588,
+          "p10": 11.2588,
+          "p90": 11.2588
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 1,
+          "median": -3.4172,
+          "p10": -3.4172,
+          "p90": -3.4172
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 1,
+          "median": 0.7145,
+          "p10": 0.7145,
+          "p90": 0.7145
+        },
+        "fit": {
+          "count": 1,
+          "median": 0.6647,
+          "p10": 0.6647,
+          "p90": 0.6647
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 1,
+          "median": -0.0499,
+          "p10": -0.0499,
+          "p90": -0.0499
+        },
+        "unchanged": 0
+      },
+      "pairs": 1,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 1
+    },
+    "celesta": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "cello": {
+      "bands_db": {
+        "base": {
+          "count": 12,
+          "median": 15.0612,
+          "p10": 12.5012,
+          "p90": 16.4189
+        },
+        "fit": {
+          "count": 12,
+          "median": 10.629,
+          "p10": 7.2671,
+          "p90": 11.9797
+        },
+        "improved": 12,
+        "improvement": {
+          "count": 12,
+          "median": 4.7816,
+          "p10": 3.0975,
+          "p90": 5.5436
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 12,
+        "median": 0.447,
+        "p10": 0.1029,
+        "p90": 0.8049
+      },
+      "crest_ms": {
+        "count": 12,
+        "median": 66.5,
+        "p10": 0.0,
+        "p90": 331.0
+      },
+      "level_db": {
+        "base": {
+          "count": 12,
+          "median": 10.4722,
+          "p10": 5.9749,
+          "p90": 18.4133
+        },
+        "fit": {
+          "count": 12,
+          "median": 4.9234,
+          "p10": 2.716,
+          "p90": 15.8412
+        },
+        "improved": 12,
+        "improvement": {
+          "count": 12,
+          "median": 4.5284,
+          "p10": 0.9151,
+          "p90": 6.3057
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 12,
+        "median": 1.7095,
+        "over_50": 0,
+        "p10": 0.9457,
+        "p90": 2.2887
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 12,
+          "median": 0.6598,
+          "p10": 0.5035,
+          "p90": 0.8258
+        },
+        "fit": {
+          "count": 12,
+          "median": 0.7874,
+          "p10": 0.7291,
+          "p90": 0.8636
+        },
+        "improved": 10,
+        "improvement": {
+          "count": 12,
+          "median": 0.0993,
+          "p10": -0.0072,
+          "p90": 0.2432
+        },
+        "unchanged": 0
+      },
+      "pairs": 12,
+      "pitch_cents": {
+        "count": 12,
+        "median": 1.0777,
+        "over_50": 1,
+        "p10": 0.498,
+        "p90": 1.9974
+      },
+      "pitched": 12,
+      "reference_cents": {
+        "count": 12,
+        "median": 3.4909,
+        "over_50": 0,
+        "p10": 0.6771,
+        "p90": 6.2541
+      },
+      "unique": 12
+    },
+    "charango": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "cimbalom": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "clarinet": {
+      "bands_db": {
+        "base": {
+          "count": 8,
+          "median": 11.7715,
+          "p10": 8.5113,
+          "p90": 13.7658
+        },
+        "fit": {
+          "count": 8,
+          "median": 11.6635,
+          "p10": 9.2914,
+          "p90": 14.4045
+        },
+        "improved": 5,
+        "improvement": {
+          "count": 8,
+          "median": 1.0901,
+          "p10": -4.6948,
+          "p90": 3.1521
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 8,
+        "median": 0.4868,
+        "p10": 0.2267,
+        "p90": 0.8221
+      },
+      "crest_ms": {
+        "count": 8,
+        "median": 140.0,
+        "p10": 0.0,
+        "p90": 415.0
+      },
+      "level_db": {
+        "base": {
+          "count": 8,
+          "median": 13.2001,
+          "p10": 8.2199,
+          "p90": 17.4444
+        },
+        "fit": {
+          "count": 8,
+          "median": 5.8149,
+          "p10": 2.5116,
+          "p90": 9.5026
+        },
+        "improved": 8,
+        "improvement": {
+          "count": 8,
+          "median": 8.0205,
+          "p10": 1.7869,
+          "p90": 12.5099
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 8,
+        "median": 0.9939,
+        "over_50": 0,
+        "p10": 0.4537,
+        "p90": 1.2838
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 8,
+          "median": 0.9187,
+          "p10": 0.743,
+          "p90": 0.9729
+        },
+        "fit": {
+          "count": 8,
+          "median": 0.8851,
+          "p10": 0.8274,
+          "p90": 0.9138
+        },
+        "improved": 3,
+        "improvement": {
+          "count": 8,
+          "median": -0.0226,
+          "p10": -0.1276,
+          "p90": 0.1291
+        },
+        "unchanged": 0
+      },
+      "pairs": 8,
+      "pitch_cents": {
+        "count": 8,
+        "median": 1.0423,
+        "over_50": 0,
+        "p10": 0.4375,
+        "p90": 1.1891
+      },
+      "pitched": 8,
+      "reference_cents": {
+        "count": 8,
+        "median": 3.8912,
+        "over_50": 0,
+        "p10": 0.5583,
+        "p90": 15.6689
+      },
+      "unique": 8
+    },
+    "classical-guitar": {
+      "bands_db": {
+        "base": {
+          "count": 8,
+          "median": 9.4609,
+          "p10": 8.5881,
+          "p90": 14.4503
+        },
+        "fit": {
+          "count": 8,
+          "median": 8.7371,
+          "p10": 7.5149,
+          "p90": 11.3301
+        },
+        "improved": 7,
+        "improvement": {
+          "count": 8,
+          "median": 1.0721,
+          "p10": -0.3826,
+          "p90": 5.1213
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 8,
+        "median": 0.1886,
+        "p10": 0.0142,
+        "p90": 0.5323
+      },
+      "crest_ms": {
+        "count": 8,
+        "median": 30.5,
+        "p10": 11.5,
+        "p90": 46.7
+      },
+      "level_db": {
+        "base": {
+          "count": 8,
+          "median": 4.4821,
+          "p10": 2.7836,
+          "p90": 12.2674
+        },
+        "fit": {
+          "count": 8,
+          "median": 3.333,
+          "p10": 2.5468,
+          "p90": 4.9987
+        },
+        "improved": 6,
+        "improvement": {
+          "count": 8,
+          "median": 1.5237,
+          "p10": -1.0914,
+          "p90": 6.7721
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 8,
+        "median": 0.7395,
+        "over_50": 0,
+        "p10": 0.3594,
+        "p90": 1.287
+      },
+      "out_of_range": 2,
+      "overlap": {
+        "base": {
+          "count": 8,
+          "median": 0.8752,
+          "p10": 0.6981,
+          "p90": 0.9388
+        },
+        "fit": {
+          "count": 8,
+          "median": 0.9324,
+          "p10": 0.8958,
+          "p90": 0.9694
+        },
+        "improved": 6,
+        "improvement": {
+          "count": 8,
+          "median": 0.0648,
+          "p10": -0.0147,
+          "p90": 0.225
+        },
+        "unchanged": 0
+      },
+      "pairs": 8,
+      "pitch_cents": {
+        "count": 8,
+        "median": 0.8609,
+        "over_50": 0,
+        "p10": 0.5921,
+        "p90": 1.1081
+      },
+      "pitched": 8,
+      "reference_cents": {
+        "count": 8,
+        "median": 3.4094,
+        "over_50": 0,
+        "p10": 0.7265,
+        "p90": 7.2867
+      },
+      "unique": 8
+    },
+    "cymbal": {
+      "bands_db": {
+        "base": {
+          "count": 10,
+          "median": 13.716,
+          "p10": 12.8256,
+          "p90": 16.9747
+        },
+        "fit": {
+          "count": 10,
+          "median": 8.3877,
+          "p10": 6.4447,
+          "p90": 10.7745
+        },
+        "improved": 10,
+        "improvement": {
+          "count": 10,
+          "median": 6.2554,
+          "p10": 3.5291,
+          "p90": 6.7395
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 10,
+        "median": 0.3522,
+        "p10": 0.121,
+        "p90": 1.049
+      },
+      "crest_ms": {
+        "count": 10,
+        "median": 19.0,
+        "p10": 13.0,
+        "p90": 61.5
+      },
+      "level_db": {
+        "base": {
+          "count": 10,
+          "median": 14.1753,
+          "p10": 6.9698,
+          "p90": 16.2563
+        },
+        "fit": {
+          "count": 10,
+          "median": 4.6669,
+          "p10": 3.1196,
+          "p90": 7.7551
+        },
+        "improved": 8,
+        "improvement": {
+          "count": 10,
+          "median": 10.8513,
+          "p10": -1.4337,
+          "p90": 11.6909
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 10,
+          "median": 0.7337,
+          "p10": 0.582,
+          "p90": 0.8074
+        },
+        "fit": {
+          "count": 10,
+          "median": 0.8541,
+          "p10": 0.7618,
+          "p90": 0.8825
+        },
+        "improved": 10,
+        "improvement": {
+          "count": 10,
+          "median": 0.1146,
+          "p10": 0.0557,
+          "p90": 0.1798
+        },
+        "unchanged": 0
+      },
+      "pairs": 10,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 10
+    },
+    "didgeridoo": {
+      "bands_db": {
+        "base": {
+          "count": 1,
+          "median": 17.1612,
+          "p10": 17.1612,
+          "p90": 17.1612
+        },
+        "fit": {
+          "count": 1,
+          "median": 7.8294,
+          "p10": 7.8294,
+          "p90": 7.8294
+        },
+        "improved": 1,
+        "improvement": {
+          "count": 1,
+          "median": 9.3318,
+          "p10": 9.3318,
+          "p90": 9.3318
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 1,
+        "median": 0.1598,
+        "p10": 0.1598,
+        "p90": 0.1598
+      },
+      "crest_ms": {
+        "count": 1,
+        "median": 21.0,
+        "p10": 21.0,
+        "p90": 21.0
+      },
+      "level_db": {
+        "base": {
+          "count": 1,
+          "median": 8.9311,
+          "p10": 8.9311,
+          "p90": 8.9311
+        },
+        "fit": {
+          "count": 1,
+          "median": 4.5229,
+          "p10": 4.5229,
+          "p90": 4.5229
+        },
+        "improved": 1,
+        "improvement": {
+          "count": 1,
+          "median": 4.4082,
+          "p10": 4.4082,
+          "p90": 4.4082
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 1,
+          "median": 0.4808,
+          "p10": 0.4808,
+          "p90": 0.4808
+        },
+        "fit": {
+          "count": 1,
+          "median": 0.7674,
+          "p10": 0.7674,
+          "p90": 0.7674
+        },
+        "improved": 1,
+        "improvement": {
+          "count": 1,
+          "median": 0.2866,
+          "p10": 0.2866,
+          "p90": 0.2866
+        },
+        "unchanged": 0
+      },
+      "pairs": 1,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 1
+    },
+    "dombra": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "double-bass": {
+      "bands_db": {
+        "base": {
+          "count": 18,
+          "median": 13.6837,
+          "p10": 11.8777,
+          "p90": 16.828
+        },
+        "fit": {
+          "count": 18,
+          "median": 7.561,
+          "p10": 6.1912,
+          "p90": 10.4086
+        },
+        "improved": 18,
+        "improvement": {
+          "count": 18,
+          "median": 5.8788,
+          "p10": 4.6716,
+          "p90": 6.9729
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 18,
+        "median": 0.2327,
+        "p10": 0.0836,
+        "p90": 0.4702
+      },
+      "crest_ms": {
+        "count": 18,
+        "median": 140.0,
+        "p10": 39.8,
+        "p90": 340.0
+      },
+      "level_db": {
+        "base": {
+          "count": 18,
+          "median": 7.0158,
+          "p10": 3.2134,
+          "p90": 20.8658
+        },
+        "fit": {
+          "count": 18,
+          "median": 5.5071,
+          "p10": 2.2244,
+          "p90": 20.5345
+        },
+        "improved": 12,
+        "improvement": {
+          "count": 18,
+          "median": 0.6452,
+          "p10": -2.5383,
+          "p90": 6.0103
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 18,
+        "median": 1.3727,
+        "over_50": 0,
+        "p10": 0.3155,
+        "p90": 5.7115
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 18,
+          "median": 0.7421,
+          "p10": 0.5727,
+          "p90": 0.8755
+        },
+        "fit": {
+          "count": 18,
+          "median": 0.8631,
+          "p10": 0.818,
+          "p90": 0.9163
+        },
+        "improved": 14,
+        "improvement": {
+          "count": 18,
+          "median": 0.1429,
+          "p10": -0.0328,
+          "p90": 0.2658
+        },
+        "unchanged": 0
+      },
+      "pairs": 18,
+      "pitch_cents": {
+        "count": 18,
+        "median": 0.9002,
+        "over_50": 3,
+        "p10": 0.4952,
+        "p90": 1409.1799
+      },
+      "pitched": 18,
+      "reference_cents": {
+        "count": 18,
+        "median": 1.4098,
+        "over_50": 0,
+        "p10": 0.4743,
+        "p90": 8.6674
+      },
+      "unique": 18
+    },
+    "drum-kit": {
+      "bands_db": {
+        "base": {
+          "count": 90,
+          "median": 15.2423,
+          "p10": 11.8272,
+          "p90": 18.6997
+        },
+        "fit": {
+          "count": 90,
+          "median": 8.9495,
+          "p10": 7.0771,
+          "p90": 12.6244
+        },
+        "improved": 85,
+        "improvement": {
+          "count": 90,
+          "median": 5.581,
+          "p10": 2.6477,
+          "p90": 8.3216
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 90,
+        "median": 0.7126,
+        "p10": 0.1416,
+        "p90": 1.4794
+      },
+      "crest_ms": {
+        "count": 90,
+        "median": 4.0,
+        "p10": 0.0,
+        "p90": 21.6
+      },
+      "level_db": {
+        "base": {
+          "count": 90,
+          "median": 10.8998,
+          "p10": 5.2378,
+          "p90": 23.2028
+        },
+        "fit": {
+          "count": 90,
+          "median": 5.5312,
+          "p10": 3.2729,
+          "p90": 15.4376
+        },
+        "improved": 76,
+        "improvement": {
+          "count": 90,
+          "median": 5.9027,
+          "p10": -0.4136,
+          "p90": 10.0193
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 90,
+          "median": 0.5115,
+          "p10": 0.3855,
+          "p90": 0.8065
+        },
+        "fit": {
+          "count": 90,
+          "median": 0.771,
+          "p10": 0.593,
+          "p90": 0.8813
+        },
+        "improved": 84,
+        "improvement": {
+          "count": 90,
+          "median": 0.1964,
+          "p10": 0.0458,
+          "p90": 0.3091
+        },
+        "unchanged": 0
+      },
+      "pairs": 90,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 90
+    },
+    "electric-guitar": {
+      "bands_db": {
+        "base": {
+          "count": 48,
+          "median": 11.0145,
+          "p10": 8.8463,
+          "p90": 13.6502
+        },
+        "fit": {
+          "count": 48,
+          "median": 10.5068,
+          "p10": 7.8081,
+          "p90": 13.1606
+        },
+        "improved": 36,
+        "improvement": {
+          "count": 48,
+          "median": 0.4871,
+          "p10": -0.4937,
+          "p90": 1.1489
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 48,
+        "median": 0.2082,
+        "p10": 0.0325,
+        "p90": 1.4837
+      },
+      "crest_ms": {
+        "count": 48,
+        "median": 23.0,
+        "p10": 0.0,
+        "p90": 81.9
+      },
+      "level_db": {
+        "base": {
+          "count": 48,
+          "median": 7.2301,
+          "p10": 2.6486,
+          "p90": 14.8756
+        },
+        "fit": {
+          "count": 48,
+          "median": 4.6901,
+          "p10": 2.4528,
+          "p90": 11.7895
+        },
+        "improved": 39,
+        "improvement": {
+          "count": 48,
+          "median": 2.1604,
+          "p10": -1.1047,
+          "p90": 6.325
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 48,
+        "median": 1.2018,
+        "over_50": 0,
+        "p10": 0.0201,
+        "p90": 2.1074
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 48,
+          "median": 0.8607,
+          "p10": 0.6617,
+          "p90": 0.9155
+        },
+        "fit": {
+          "count": 48,
+          "median": 0.8637,
+          "p10": 0.6697,
+          "p90": 0.9321
+        },
+        "improved": 25,
+        "improvement": {
+          "count": 48,
+          "median": 0.0098,
+          "p10": -0.1213,
+          "p90": 0.1347
+        },
+        "unchanged": 0
+      },
+      "pairs": 48,
+      "pitch_cents": {
+        "count": 48,
+        "median": 1.5371,
+        "over_50": 0,
+        "p10": 0.0108,
+        "p90": 1.9243
+      },
+      "pitched": 48,
+      "reference_cents": {
+        "count": 48,
+        "median": 1.6799,
+        "over_50": 0,
+        "p10": 0.4503,
+        "p90": 4.041
+      },
+      "unique": 48
+    },
+    "euphonium": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "flute": {
+      "bands_db": {
+        "base": {
+          "count": 13,
+          "median": 11.2822,
+          "p10": 9.2732,
+          "p90": 15.2136
+        },
+        "fit": {
+          "count": 13,
+          "median": 9.6117,
+          "p10": 8.2311,
+          "p90": 11.9783
+        },
+        "improved": 12,
+        "improvement": {
+          "count": 13,
+          "median": 1.363,
+          "p10": 0.1171,
+          "p90": 3.9027
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 13,
+        "median": 0.2186,
+        "p10": 0.1382,
+        "p90": 0.5763
+      },
+      "crest_ms": {
+        "count": 13,
+        "median": 250.0,
+        "p10": 9.0,
+        "p90": 380.0
+      },
+      "level_db": {
+        "base": {
+          "count": 13,
+          "median": 10.7042,
+          "p10": 8.2405,
+          "p90": 16.1501
+        },
+        "fit": {
+          "count": 13,
+          "median": 3.702,
+          "p10": 2.4743,
+          "p90": 11.9406
+        },
+        "improved": 13,
+        "improvement": {
+          "count": 13,
+          "median": 6.0327,
+          "p10": 3.5375,
+          "p90": 7.1082
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 13,
+        "median": 1.4468,
+        "over_50": 0,
+        "p10": 1.2813,
+        "p90": 2.6346
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 13,
+          "median": 0.9066,
+          "p10": 0.6744,
+          "p90": 0.9715
+        },
+        "fit": {
+          "count": 13,
+          "median": 0.9116,
+          "p10": 0.8237,
+          "p90": 0.9318
+        },
+        "improved": 5,
+        "improvement": {
+          "count": 13,
+          "median": -0.0078,
+          "p10": -0.0507,
+          "p90": 0.1317
+        },
+        "unchanged": 0
+      },
+      "pairs": 13,
+      "pitch_cents": {
+        "count": 13,
+        "median": 2.4096,
+        "over_50": 0,
+        "p10": 1.7178,
+        "p90": 2.7484
+      },
+      "pitched": 13,
+      "reference_cents": {
+        "count": 13,
+        "median": 1.1714,
+        "over_50": 0,
+        "p10": 0.354,
+        "p90": 3.1231
+      },
+      "unique": 13
+    },
+    "glockenspiel": {
+      "bands_db": {
+        "base": {
+          "count": 3,
+          "median": 12.1777,
+          "p10": 11.0622,
+          "p90": 15.5804
+        },
+        "fit": {
+          "count": 3,
+          "median": 11.3329,
+          "p10": 9.988,
+          "p90": 15.4997
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 3,
+          "median": 0.8449,
+          "p10": 0.0807,
+          "p90": 1.0742
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 3,
+        "median": 0.0194,
+        "p10": 0.0076,
+        "p90": 0.159
+      },
+      "crest_ms": {
+        "count": 3,
+        "median": 6.0,
+        "p10": 1.2,
+        "p90": 6.0
+      },
+      "level_db": {
+        "base": {
+          "count": 3,
+          "median": 5.6446,
+          "p10": 4.3013,
+          "p90": 8.1536
+        },
+        "fit": {
+          "count": 3,
+          "median": 4.6453,
+          "p10": 4.0442,
+          "p90": 5.5507
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 3,
+          "median": 0.0716,
+          "p10": -0.0917,
+          "p90": 3.3227
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 3,
+        "median": 0.0037,
+        "over_50": 0,
+        "p10": 0.0036,
+        "p90": 0.0038
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 3,
+          "median": 0.6584,
+          "p10": 0.5277,
+          "p90": 0.7444
+        },
+        "fit": {
+          "count": 3,
+          "median": 0.8696,
+          "p10": 0.7986,
+          "p90": 0.896
+        },
+        "improved": 3,
+        "improvement": {
+          "count": 3,
+          "median": 0.2442,
+          "p10": 0.1318,
+          "p90": 0.2775
+        },
+        "unchanged": 0
+      },
+      "pairs": 3,
+      "pitch_cents": {
+        "count": 3,
+        "median": 0.1763,
+        "over_50": 0,
+        "p10": 0.126,
+        "p90": 0.1947
+      },
+      "pitched": 3,
+      "reference_cents": {
+        "count": 3,
+        "median": 15.3131,
+        "over_50": 0,
+        "p10": 15.0807,
+        "p90": 15.9952
+      },
+      "unique": 3
+    },
+    "gong": {
+      "bands_db": {
+        "base": {
+          "count": 2,
+          "median": 25.8493,
+          "p10": 25.5155,
+          "p90": 26.1831
+        },
+        "fit": {
+          "count": 2,
+          "median": 12.3183,
+          "p10": 12.165,
+          "p90": 12.4716
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 2,
+          "median": 13.531,
+          "p10": 13.0439,
+          "p90": 14.0181
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 2,
+        "median": 0.3446,
+        "p10": 0.2239,
+        "p90": 0.4653
+      },
+      "crest_ms": {
+        "count": 2,
+        "median": 11.5,
+        "p10": 2.3,
+        "p90": 20.7
+      },
+      "level_db": {
+        "base": {
+          "count": 2,
+          "median": 11.962,
+          "p10": 11.74,
+          "p90": 12.1839
+        },
+        "fit": {
+          "count": 2,
+          "median": 2.6941,
+          "p10": 2.1343,
+          "p90": 3.2539
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 2,
+          "median": 9.2678,
+          "p10": 8.93,
+          "p90": 9.6057
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 2,
+          "median": 0.4093,
+          "p10": 0.3913,
+          "p90": 0.4273
+        },
+        "fit": {
+          "count": 2,
+          "median": 0.7072,
+          "p10": 0.698,
+          "p90": 0.7164
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 2,
+          "median": 0.2979,
+          "p10": 0.2707,
+          "p90": 0.3251
+        },
+        "unchanged": 0
+      },
+      "pairs": 2,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 2
+    },
+    "harmonica": {
+      "bands_db": {
+        "base": {
+          "count": 8,
+          "median": 11.6974,
+          "p10": 10.8246,
+          "p90": 17.8443
+        },
+        "fit": {
+          "count": 8,
+          "median": 9.9435,
+          "p10": 8.7629,
+          "p90": 14.5807
+        },
+        "improved": 8,
+        "improvement": {
+          "count": 8,
+          "median": 2.9769,
+          "p10": 0.8345,
+          "p90": 3.3256
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 8,
+        "median": 0.7498,
+        "p10": 0.3489,
+        "p90": 1.3524
+      },
+      "crest_ms": {
+        "count": 8,
+        "median": 127.5,
+        "p10": 0.0,
+        "p90": 474.0
+      },
+      "level_db": {
+        "base": {
+          "count": 8,
+          "median": 16.0262,
+          "p10": 10.1352,
+          "p90": 18.2748
+        },
+        "fit": {
+          "count": 8,
+          "median": 6.7563,
+          "p10": 4.7608,
+          "p90": 11.2928
+        },
+        "improved": 8,
+        "improvement": {
+          "count": 8,
+          "median": 7.7815,
+          "p10": 4.3548,
+          "p90": 9.5866
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 8,
+        "median": 2.5143,
+        "over_50": 0,
+        "p10": 2.1746,
+        "p90": 2.8434
+      },
+      "out_of_range": 2,
+      "overlap": {
+        "base": {
+          "count": 8,
+          "median": 0.7515,
+          "p10": 0.6959,
+          "p90": 0.8478
+        },
+        "fit": {
+          "count": 8,
+          "median": 0.7717,
+          "p10": 0.7339,
+          "p90": 0.8201
+        },
+        "improved": 5,
+        "improvement": {
+          "count": 8,
+          "median": 0.0189,
+          "p10": -0.0926,
+          "p90": 0.0905
+        },
+        "unchanged": 0
+      },
+      "pairs": 8,
+      "pitch_cents": {
+        "count": 8,
+        "median": 2.3178,
+        "over_50": 0,
+        "p10": 2.1371,
+        "p90": 2.4306
+      },
+      "pitched": 8,
+      "reference_cents": {
+        "count": 8,
+        "median": 0.8408,
+        "over_50": 0,
+        "p10": 0.1119,
+        "p90": 2.1256
+      },
+      "unique": 8
+    },
+    "harp": {
+      "bands_db": {
+        "base": {
+          "count": 20,
+          "median": 12.7354,
+          "p10": 10.9913,
+          "p90": 16.2646
+        },
+        "fit": {
+          "count": 20,
+          "median": 10.1242,
+          "p10": 8.3365,
+          "p90": 11.9678
+        },
+        "improved": 18,
+        "improvement": {
+          "count": 20,
+          "median": 3.3,
+          "p10": 0.2049,
+          "p90": 5.0874
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 20,
+        "median": 0.106,
+        "p10": 0.0357,
+        "p90": 0.3201
+      },
+      "crest_ms": {
+        "count": 20,
+        "median": 14.0,
+        "p10": 0.0,
+        "p90": 54.7
+      },
+      "level_db": {
+        "base": {
+          "count": 20,
+          "median": 5.3296,
+          "p10": 3.7053,
+          "p90": 11.1366
+        },
+        "fit": {
+          "count": 20,
+          "median": 4.7889,
+          "p10": 2.0489,
+          "p90": 8.4757
+        },
+        "improved": 15,
+        "improvement": {
+          "count": 20,
+          "median": 1.3376,
+          "p10": -1.3514,
+          "p90": 3.8253
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 20,
+        "median": 0.2702,
+        "over_50": 0,
+        "p10": 0.0268,
+        "p90": 3.8502
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 20,
+          "median": 0.8705,
+          "p10": 0.5402,
+          "p90": 0.9574
+        },
+        "fit": {
+          "count": 20,
+          "median": 0.9053,
+          "p10": 0.8311,
+          "p90": 0.9551
+        },
+        "improved": 16,
+        "improvement": {
+          "count": 20,
+          "median": 0.034,
+          "p10": -0.0072,
+          "p90": 0.2882
+        },
+        "unchanged": 0
+      },
+      "pairs": 20,
+      "pitch_cents": {
+        "count": 20,
+        "median": 0.2972,
+        "over_50": 0,
+        "p10": 0.0793,
+        "p90": 1.9119
+      },
+      "pitched": 20,
+      "reference_cents": {
+        "count": 20,
+        "median": 3.5138,
+        "over_50": 0,
+        "p10": 0.3388,
+        "p90": 9.5944
+      },
+      "unique": 20
+    },
+    "harpsichord": {
+      "bands_db": {
+        "base": {
+          "count": 12,
+          "median": 11.5386,
+          "p10": 10.4107,
+          "p90": 13.5056
+        },
+        "fit": {
+          "count": 12,
+          "median": 9.0002,
+          "p10": 7.3115,
+          "p90": 13.0004
+        },
+        "improved": 11,
+        "improvement": {
+          "count": 12,
+          "median": 2.1894,
+          "p10": 0.4595,
+          "p90": 4.9656
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 12,
+        "median": 0.4246,
+        "p10": 0.2114,
+        "p90": 1.1976
+      },
+      "crest_ms": {
+        "count": 12,
+        "median": 34.0,
+        "p10": 0.0,
+        "p90": 113.3
+      },
+      "level_db": {
+        "base": {
+          "count": 12,
+          "median": 3.709,
+          "p10": 1.9498,
+          "p90": 8.9281
+        },
+        "fit": {
+          "count": 12,
+          "median": 3.1158,
+          "p10": 2.0637,
+          "p90": 4.6815
+        },
+        "improved": 8,
+        "improvement": {
+          "count": 12,
+          "median": 1.2193,
+          "p10": -0.8497,
+          "p90": 4.2467
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 12,
+        "median": 0.6007,
+        "over_50": 0,
+        "p10": 0.0331,
+        "p90": 2.0234
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 12,
+          "median": 0.7944,
+          "p10": 0.5256,
+          "p90": 0.8876
+        },
+        "fit": {
+          "count": 12,
+          "median": 0.8466,
+          "p10": 0.7659,
+          "p90": 0.8782
+        },
+        "improved": 9,
+        "improvement": {
+          "count": 12,
+          "median": 0.0677,
+          "p10": -0.0427,
+          "p90": 0.1982
+        },
+        "unchanged": 0
+      },
+      "pairs": 12,
+      "pitch_cents": {
+        "count": 12,
+        "median": 0.1518,
+        "over_50": 0,
+        "p10": 0.0314,
+        "p90": 0.5565
+      },
+      "pitched": 12,
+      "reference_cents": {
+        "count": 12,
+        "median": 1.7022,
+        "over_50": 0,
+        "p10": 0.4484,
+        "p90": 5.915
+      },
+      "unique": 12
+    },
+    "horn": {
+      "bands_db": {
+        "base": {
+          "count": 5,
+          "median": 17.7883,
+          "p10": 12.8267,
+          "p90": 19.2255
+        },
+        "fit": {
+          "count": 5,
+          "median": 8.4789,
+          "p10": 7.7145,
+          "p90": 12.1453
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 5,
+          "median": 9.8812,
+          "p10": 1.316,
+          "p90": 10.216
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 5,
+        "median": 0.0636,
+        "p10": 0.0296,
+        "p90": 0.3229
+      },
+      "crest_ms": {
+        "count": 5,
+        "median": 530.0,
+        "p10": 100.0,
+        "p90": 617.0
+      },
+      "level_db": {
+        "base": {
+          "count": 5,
+          "median": 9.0385,
+          "p10": 7.2879,
+          "p90": 10.8474
+        },
+        "fit": {
+          "count": 5,
+          "median": 5.1334,
+          "p10": 3.2447,
+          "p90": 8.444
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 5,
+          "median": 3.0726,
+          "p10": 1.0011,
+          "p90": 5.9907
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 5,
+        "median": 0.7972,
+        "over_50": 0,
+        "p10": 0.421,
+        "p90": 7.1741
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 5,
+          "median": 0.5976,
+          "p10": 0.5773,
+          "p90": 0.7847
+        },
+        "fit": {
+          "count": 5,
+          "median": 0.913,
+          "p10": 0.8407,
+          "p90": 0.9158
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 5,
+          "median": 0.3191,
+          "p10": 0.0634,
+          "p90": 0.3281
+        },
+        "unchanged": 0
+      },
+      "pairs": 5,
+      "pitch_cents": {
+        "count": 5,
+        "median": 0.9805,
+        "over_50": 0,
+        "p10": 0.4685,
+        "p90": 2.0883
+      },
+      "pitched": 5,
+      "reference_cents": {
+        "count": 5,
+        "median": 13.4179,
+        "over_50": 0,
+        "p10": 3.4773,
+        "p90": 23.5908
+      },
+      "unique": 5
+    },
+    "hurdy-gurdy": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "jaw-harp": {
+      "bands_db": {
+        "base": {
+          "count": 10,
+          "median": 27.0736,
+          "p10": 19.9004,
+          "p90": 33.018
+        },
+        "fit": {
+          "count": 10,
+          "median": 17.8798,
+          "p10": 10.4042,
+          "p90": 25.7521
+        },
+        "improved": 10,
+        "improvement": {
+          "count": 10,
+          "median": 9.1939,
+          "p10": 7.3808,
+          "p90": 10.2078
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 10,
+        "median": 0.582,
+        "p10": 0.4352,
+        "p90": 1.087
+      },
+      "crest_ms": {
+        "count": 10,
+        "median": 6.5,
+        "p10": 5.85,
+        "p90": 406.0
+      },
+      "level_db": {
+        "base": {
+          "count": 10,
+          "median": 16.0746,
+          "p10": 4.3825,
+          "p90": 29.9787
+        },
+        "fit": {
+          "count": 10,
+          "median": 17.7246,
+          "p10": 9.5512,
+          "p90": 23.8723
+        },
+        "improved": 6,
+        "improvement": {
+          "count": 10,
+          "median": 1.0798,
+          "p10": -9.0388,
+          "p90": 6.4011
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 10,
+          "median": 0.086,
+          "p10": 0.0605,
+          "p90": 0.3366
+        },
+        "fit": {
+          "count": 10,
+          "median": 0.6189,
+          "p10": 0.4029,
+          "p90": 0.8029
+        },
+        "improved": 10,
+        "improvement": {
+          "count": 10,
+          "median": 0.4617,
+          "p10": 0.3375,
+          "p90": 0.5678
+        },
+        "unchanged": 0
+      },
+      "pairs": 10,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 10
+    },
+    "lute": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "lyre": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 28,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "mandolin": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "marimba": {
+      "bands_db": {
+        "base": {
+          "count": 6,
+          "median": 11.158,
+          "p10": 10.5109,
+          "p90": 13.0419
+        },
+        "fit": {
+          "count": 6,
+          "median": 11.5734,
+          "p10": 10.6644,
+          "p90": 12.1028
+        },
+        "improved": 3,
+        "improvement": {
+          "count": 6,
+          "median": 0.1929,
+          "p10": -0.9019,
+          "p90": 1.0792
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 6,
+        "median": 0.032,
+        "p10": 0.0024,
+        "p90": 0.3981
+      },
+      "crest_ms": {
+        "count": 6,
+        "median": 22.5,
+        "p10": 0.0,
+        "p90": 71.0
+      },
+      "level_db": {
+        "base": {
+          "count": 6,
+          "median": 12.3015,
+          "p10": 4.5706,
+          "p90": 17.1236
+        },
+        "fit": {
+          "count": 6,
+          "median": 6.2733,
+          "p10": 2.2231,
+          "p90": 7.9974
+        },
+        "improved": 5,
+        "improvement": {
+          "count": 6,
+          "median": 7.1321,
+          "p10": 0.9563,
+          "p90": 9.4134
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 6,
+        "median": 0.0092,
+        "over_50": 0,
+        "p10": 0.0031,
+        "p90": 0.016
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 6,
+          "median": 0.947,
+          "p10": 0.7569,
+          "p90": 0.9836
+        },
+        "fit": {
+          "count": 6,
+          "median": 0.9465,
+          "p10": 0.8317,
+          "p90": 0.9667
+        },
+        "improved": 3,
+        "improvement": {
+          "count": 6,
+          "median": -0.0006,
+          "p10": -0.0169,
+          "p90": 0.0748
+        },
+        "unchanged": 0
+      },
+      "pairs": 6,
+      "pitch_cents": {
+        "count": 6,
+        "median": 0.0787,
+        "over_50": 0,
+        "p10": 0.0096,
+        "p90": 0.2018
+      },
+      "pitched": 6,
+      "reference_cents": {
+        "count": 6,
+        "median": 1.9985,
+        "over_50": 0,
+        "p10": 0.4841,
+        "p90": 8.3873
+      },
+      "unique": 6
+    },
+    "morin-khuur": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "oboe": {
+      "bands_db": {
+        "base": {
+          "count": 12,
+          "median": 14.6188,
+          "p10": 13.9237,
+          "p90": 17.9211
+        },
+        "fit": {
+          "count": 12,
+          "median": 13.5092,
+          "p10": 12.4094,
+          "p90": 16.7895
+        },
+        "improved": 12,
+        "improvement": {
+          "count": 12,
+          "median": 1.3828,
+          "p10": 0.823,
+          "p90": 1.6712
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 12,
+        "median": 0.377,
+        "p10": 0.0408,
+        "p90": 0.6791
+      },
+      "crest_ms": {
+        "count": 12,
+        "median": 321.5,
+        "p10": 3.0,
+        "p90": 630.5
+      },
+      "level_db": {
+        "base": {
+          "count": 12,
+          "median": 8.8372,
+          "p10": 5.6008,
+          "p90": 12.43
+        },
+        "fit": {
+          "count": 12,
+          "median": 4.7869,
+          "p10": 2.6217,
+          "p90": 12.0629
+        },
+        "improved": 10,
+        "improvement": {
+          "count": 12,
+          "median": 1.969,
+          "p10": -0.1813,
+          "p90": 5.6908
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 12,
+        "median": 0.4099,
+        "over_50": 0,
+        "p10": 0.1407,
+        "p90": 0.6298
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 12,
+          "median": 0.6024,
+          "p10": 0.5737,
+          "p90": 0.7813
+        },
+        "fit": {
+          "count": 12,
+          "median": 0.8055,
+          "p10": 0.7138,
+          "p90": 0.8554
+        },
+        "improved": 10,
+        "improvement": {
+          "count": 12,
+          "median": 0.2091,
+          "p10": -0.0315,
+          "p90": 0.2984
+        },
+        "unchanged": 0
+      },
+      "pairs": 12,
+      "pitch_cents": {
+        "count": 12,
+        "median": 0.2413,
+        "over_50": 0,
+        "p10": 0.1008,
+        "p90": 0.8522
+      },
+      "pitched": 12,
+      "reference_cents": {
+        "count": 12,
+        "median": 2.255,
+        "over_50": 0,
+        "p10": 1.4055,
+        "p90": 5.3394
+      },
+      "unique": 12
+    },
+    "ocarina": {
+      "bands_db": {
+        "base": {
+          "count": 2,
+          "median": 16.2231,
+          "p10": 12.0267,
+          "p90": 20.4194
+        },
+        "fit": {
+          "count": 2,
+          "median": 9.7036,
+          "p10": 8.222,
+          "p90": 11.1853
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 2,
+          "median": 6.5194,
+          "p10": 3.8048,
+          "p90": 9.2341
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 2,
+        "median": 0.0437,
+        "p10": 0.0286,
+        "p90": 0.0587
+      },
+      "crest_ms": {
+        "count": 2,
+        "median": 295.0,
+        "p10": 171.0,
+        "p90": 419.0
+      },
+      "level_db": {
+        "base": {
+          "count": 2,
+          "median": 7.5553,
+          "p10": 5.634,
+          "p90": 9.4767
+        },
+        "fit": {
+          "count": 2,
+          "median": 2.2774,
+          "p10": 1.7078,
+          "p90": 2.847
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 2,
+          "median": 5.2779,
+          "p10": 3.9262,
+          "p90": 6.6296
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 2,
+        "median": 2.7361,
+        "over_50": 0,
+        "p10": 2.3674,
+        "p90": 3.1049
+      },
+      "out_of_range": 1,
+      "overlap": {
+        "base": {
+          "count": 2,
+          "median": 0.9591,
+          "p10": 0.9576,
+          "p90": 0.9606
+        },
+        "fit": {
+          "count": 2,
+          "median": 0.973,
+          "p10": 0.9592,
+          "p90": 0.9867
+        },
+        "improved": 1,
+        "improvement": {
+          "count": 2,
+          "median": 0.0138,
+          "p10": 0.0015,
+          "p90": 0.0261
+        },
+        "unchanged": 0
+      },
+      "pairs": 2,
+      "pitch_cents": {
+        "count": 2,
+        "median": 2.7453,
+        "over_50": 0,
+        "p10": 2.3857,
+        "p90": 3.1049
+      },
+      "pitched": 2,
+      "reference_cents": {
+        "count": 2,
+        "median": 1.344,
+        "over_50": 0,
+        "p10": 0.878,
+        "p90": 1.8099
+      },
+      "unique": 2
+    },
+    "oud": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "pan-flute": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "piano": {
+      "bands_db": {
+        "base": {
+          "count": 39,
+          "median": 14.8573,
+          "p10": 10.3859,
+          "p90": 20.8869
+        },
+        "fit": {
+          "count": 39,
+          "median": 9.6719,
+          "p10": 7.3938,
+          "p90": 14.5983
+        },
+        "improved": 39,
+        "improvement": {
+          "count": 39,
+          "median": 4.5482,
+          "p10": 2.3738,
+          "p90": 8.0678
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 39,
+        "median": 0.0893,
+        "p10": 0.0099,
+        "p90": 0.5286
+      },
+      "crest_ms": {
+        "count": 39,
+        "median": 13.0,
+        "p10": 6.0,
+        "p90": 29.2
+      },
+      "level_db": {
+        "base": {
+          "count": 39,
+          "median": 5.1567,
+          "p10": 2.3177,
+          "p90": 8.154
+        },
+        "fit": {
+          "count": 39,
+          "median": 3.3492,
+          "p10": 1.8748,
+          "p90": 6.9757
+        },
+        "improved": 28,
+        "improvement": {
+          "count": 39,
+          "median": 1.033,
+          "p10": -1.0877,
+          "p90": 4.2654
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 39,
+        "median": 0.92,
+        "over_50": 0,
+        "p10": 0.0765,
+        "p90": 5.465
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 39,
+          "median": 0.7312,
+          "p10": 0.4348,
+          "p90": 0.9171
+        },
+        "fit": {
+          "count": 39,
+          "median": 0.9142,
+          "p10": 0.7711,
+          "p90": 0.9614
+        },
+        "improved": 37,
+        "improvement": {
+          "count": 39,
+          "median": 0.1196,
+          "p10": 0.0152,
+          "p90": 0.4471
+        },
+        "unchanged": 0
+      },
+      "pairs": 39,
+      "pitch_cents": {
+        "count": 39,
+        "median": 0.8312,
+        "over_50": 0,
+        "p10": 0.0771,
+        "p90": 2.5182
+      },
+      "pitched": 39,
+      "reference_cents": {
+        "count": 39,
+        "median": 5.0105,
+        "over_50": 0,
+        "p10": 0.4989,
+        "p90": 11.204
+      },
+      "unique": 39
+    },
+    "pipe-organ": {
+      "bands_db": {
+        "base": {
+          "count": 7,
+          "median": 21.5224,
+          "p10": 12.6833,
+          "p90": 22.8581
+        },
+        "fit": {
+          "count": 7,
+          "median": 10.9929,
+          "p10": 6.8037,
+          "p90": 15.4975
+        },
+        "improved": 6,
+        "improvement": {
+          "count": 7,
+          "median": 10.1154,
+          "p10": 2.1243,
+          "p90": 11.7857
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 7,
+        "median": 0.2544,
+        "p10": 0.0024,
+        "p90": 1.7941
+      },
+      "crest_ms": {
+        "count": 7,
+        "median": 140.0,
+        "p10": 82.0,
+        "p90": 309.0
+      },
+      "level_db": {
+        "base": {
+          "count": 7,
+          "median": 10.1251,
+          "p10": 7.8592,
+          "p90": 12.7987
+        },
+        "fit": {
+          "count": 7,
+          "median": 2.3511,
+          "p10": 1.8024,
+          "p90": 3.7527
+        },
+        "improved": 7,
+        "improvement": {
+          "count": 7,
+          "median": 8.3209,
+          "p10": 5.6918,
+          "p90": 9.0578
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 7,
+        "median": 0.1775,
+        "over_50": 0,
+        "p10": 0.0611,
+        "p90": 1.2489
+      },
+      "out_of_range": 1,
+      "overlap": {
+        "base": {
+          "count": 7,
+          "median": 0.843,
+          "p10": 0.7215,
+          "p90": 0.8889
+        },
+        "fit": {
+          "count": 7,
+          "median": 0.9225,
+          "p10": 0.5684,
+          "p90": 0.9817
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 7,
+          "median": 0.0573,
+          "p10": -0.1509,
+          "p90": 0.1146
+        },
+        "unchanged": 0
+      },
+      "pairs": 7,
+      "pitch_cents": {
+        "count": 7,
+        "median": 0.1555,
+        "over_50": 0,
+        "p10": 0.0053,
+        "p90": 0.738
+      },
+      "pitched": 7,
+      "reference_cents": {
+        "count": 7,
+        "median": 1.0974,
+        "over_50": 0,
+        "p10": 0.1041,
+        "p90": 4.7771
+      },
+      "unique": 7
+    },
+    "qanun": {
+      "bands_db": {
+        "base": {
+          "count": 4,
+          "median": 14.462,
+          "p10": 13.8046,
+          "p90": 17.8735
+        },
+        "fit": {
+          "count": 4,
+          "median": 8.7113,
+          "p10": 8.369,
+          "p90": 9.3824
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 4,
+          "median": 5.9721,
+          "p10": 5.1762,
+          "p90": 8.5734
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 4,
+        "median": 0.4257,
+        "p10": 0.1615,
+        "p90": 0.6086
+      },
+      "crest_ms": {
+        "count": 4,
+        "median": 8.5,
+        "p10": 0.0,
+        "p90": 17.0
+      },
+      "level_db": {
+        "base": {
+          "count": 4,
+          "median": 4.3596,
+          "p10": 2.672,
+          "p90": 5.9966
+        },
+        "fit": {
+          "count": 4,
+          "median": 5.714,
+          "p10": 4.973,
+          "p90": 6.1001
+        },
+        "improved": 1,
+        "improvement": {
+          "count": 4,
+          "median": -1.6431,
+          "p10": -3.1699,
+          "p90": 0.9965
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 4,
+        "median": 4.9875,
+        "over_50": 0,
+        "p10": 0.1608,
+        "p90": 37.5273
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 4,
+          "median": 0.4883,
+          "p10": 0.3929,
+          "p90": 0.6873
+        },
+        "fit": {
+          "count": 4,
+          "median": 0.7517,
+          "p10": 0.7404,
+          "p90": 0.7592
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 4,
+          "median": 0.2599,
+          "p10": 0.0652,
+          "p90": 0.3571
+        },
+        "unchanged": 0
+      },
+      "pairs": 4,
+      "pitch_cents": {
+        "count": 4,
+        "median": 0.2296,
+        "over_50": 0,
+        "p10": 0.0316,
+        "p90": 34.7339
+      },
+      "pitched": 4,
+      "reference_cents": {
+        "count": 4,
+        "median": 4.1145,
+        "over_50": 0,
+        "p10": 1.3216,
+        "p90": 15.6128
+      },
+      "unique": 4
+    },
+    "recorder": {
+      "bands_db": {
+        "base": {
+          "count": 7,
+          "median": 14.5095,
+          "p10": 12.0839,
+          "p90": 16.2374
+        },
+        "fit": {
+          "count": 7,
+          "median": 10.0859,
+          "p10": 8.1417,
+          "p90": 11.0281
+        },
+        "improved": 7,
+        "improvement": {
+          "count": 7,
+          "median": 4.6368,
+          "p10": 3.5415,
+          "p90": 5.6834
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 7,
+        "median": 0.0852,
+        "p10": 0.0196,
+        "p90": 0.1176
+      },
+      "crest_ms": {
+        "count": 7,
+        "median": 60.0,
+        "p10": 0.0,
+        "p90": 160.0
+      },
+      "level_db": {
+        "base": {
+          "count": 7,
+          "median": 2.9502,
+          "p10": 1.4233,
+          "p90": 6.5052
+        },
+        "fit": {
+          "count": 7,
+          "median": 2.1271,
+          "p10": 0.9698,
+          "p90": 4.7498
+        },
+        "improved": 6,
+        "improvement": {
+          "count": 7,
+          "median": 0.8231,
+          "p10": 0.047,
+          "p90": 1.7554
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 7,
+        "median": 1.8069,
+        "over_50": 0,
+        "p10": 0.2911,
+        "p90": 1.8069
+      },
+      "out_of_range": 3,
+      "overlap": {
+        "base": {
+          "count": 7,
+          "median": 0.9193,
+          "p10": 0.7613,
+          "p90": 0.9391
+        },
+        "fit": {
+          "count": 7,
+          "median": 0.965,
+          "p10": 0.7597,
+          "p90": 0.9825
+        },
+        "improved": 6,
+        "improvement": {
+          "count": 7,
+          "median": 0.0245,
+          "p10": 0.0037,
+          "p90": 0.0556
+        },
+        "unchanged": 0
+      },
+      "pairs": 7,
+      "pitch_cents": {
+        "count": 7,
+        "median": 1.9235,
+        "over_50": 0,
+        "p10": 0.2883,
+        "p90": 1.9235
+      },
+      "pitched": 7,
+      "reference_cents": {
+        "count": 7,
+        "median": 3.5471,
+        "over_50": 0,
+        "p10": 1.2353,
+        "p90": 6.1592
+      },
+      "unique": 7
+    },
+    "reed-organ": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "saxophone": {
+      "bands_db": {
+        "base": {
+          "count": 8,
+          "median": 8.5581,
+          "p10": 7.614,
+          "p90": 9.4887
+        },
+        "fit": {
+          "count": 8,
+          "median": 8.3576,
+          "p10": 7.3189,
+          "p90": 10.0441
+        },
+        "improved": 5,
+        "improvement": {
+          "count": 8,
+          "median": 0.2765,
+          "p10": -2.0077,
+          "p90": 1.9792
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 8,
+        "median": 0.3458,
+        "p10": 0.087,
+        "p90": 0.7914
+      },
+      "crest_ms": {
+        "count": 8,
+        "median": 162.5,
+        "p10": 106.4,
+        "p90": 603.5
+      },
+      "level_db": {
+        "base": {
+          "count": 8,
+          "median": 7.4755,
+          "p10": 2.551,
+          "p90": 9.8835
+        },
+        "fit": {
+          "count": 8,
+          "median": 4.0728,
+          "p10": 2.5743,
+          "p90": 6.3956
+        },
+        "improved": 6,
+        "improvement": {
+          "count": 8,
+          "median": 3.6051,
+          "p10": -3.7556,
+          "p90": 5.9674
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 8,
+        "median": 1.4299,
+        "over_50": 0,
+        "p10": 0.7383,
+        "p90": 1.5667
+      },
+      "out_of_range": 2,
+      "overlap": {
+        "base": {
+          "count": 8,
+          "median": 0.866,
+          "p10": 0.5066,
+          "p90": 0.9681
+        },
+        "fit": {
+          "count": 8,
+          "median": 0.865,
+          "p10": 0.8027,
+          "p90": 0.9281
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 8,
+          "median": -0.004,
+          "p10": -0.0744,
+          "p90": 0.3027
+        },
+        "unchanged": 0
+      },
+      "pairs": 8,
+      "pitch_cents": {
+        "count": 8,
+        "median": 1.1915,
+        "over_50": 0,
+        "p10": 0.5637,
+        "p90": 1.5426
+      },
+      "pitched": 8,
+      "reference_cents": {
+        "count": 8,
+        "median": 0.9158,
+        "over_50": 0,
+        "p10": 0.2052,
+        "p90": 1.9434
+      },
+      "unique": 8
+    },
+    "shamisen": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "sitar": {
+      "bands_db": {
+        "base": {
+          "count": 4,
+          "median": 12.8528,
+          "p10": 12.3371,
+          "p90": 14.5898
+        },
+        "fit": {
+          "count": 4,
+          "median": 6.893,
+          "p10": 6.7684,
+          "p90": 8.8583
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 4,
+          "median": 5.5489,
+          "p10": 5.3908,
+          "p90": 6.2381
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 4,
+        "median": 0.1159,
+        "p10": 0.0402,
+        "p90": 0.3291
+      },
+      "crest_ms": {
+        "count": 4,
+        "median": 26.0,
+        "p10": 4.2,
+        "p90": 204.6
+      },
+      "level_db": {
+        "base": {
+          "count": 4,
+          "median": 2.4108,
+          "p10": 1.5131,
+          "p90": 4.3093
+        },
+        "fit": {
+          "count": 4,
+          "median": 1.6167,
+          "p10": 1.2013,
+          "p90": 2.0029
+        },
+        "improved": 3,
+        "improvement": {
+          "count": 4,
+          "median": 1.1946,
+          "p10": -0.2496,
+          "p90": 2.5474
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 4,
+        "median": 2.712,
+        "over_50": 0,
+        "p10": 1.3131,
+        "p90": 4.3851
+      },
+      "out_of_range": 1,
+      "overlap": {
+        "base": {
+          "count": 4,
+          "median": 0.6544,
+          "p10": 0.5899,
+          "p90": 0.6947
+        },
+        "fit": {
+          "count": 4,
+          "median": 0.9072,
+          "p10": 0.8981,
+          "p90": 0.9305
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 4,
+          "median": 0.2629,
+          "p10": 0.2063,
+          "p90": 0.3296
+        },
+        "unchanged": 0
+      },
+      "pairs": 4,
+      "pitch_cents": {
+        "count": 4,
+        "median": 2.7984,
+        "over_50": 0,
+        "p10": 0.8779,
+        "p90": 4.1323
+      },
+      "pitched": 4,
+      "reference_cents": {
+        "count": 4,
+        "median": 11.1868,
+        "over_50": 0,
+        "p10": 8.5792,
+        "p90": 19.1701
+      },
+      "unique": 4
+    },
+    "synthesizer": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "tabla": {
+      "bands_db": {
+        "base": {
+          "count": 6,
+          "median": 20.7693,
+          "p10": 16.361,
+          "p90": 25.1659
+        },
+        "fit": {
+          "count": 6,
+          "median": 14.6516,
+          "p10": 10.6842,
+          "p90": 16.854
+        },
+        "improved": 6,
+        "improvement": {
+          "count": 6,
+          "median": 7.5112,
+          "p10": 4.2834,
+          "p90": 8.3119
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 6,
+        "median": 1.0458,
+        "p10": 0.3309,
+        "p90": 1.6255
+      },
+      "crest_ms": {
+        "count": 6,
+        "median": 4.0,
+        "p10": 0.0,
+        "p90": 13.5
+      },
+      "level_db": {
+        "base": {
+          "count": 6,
+          "median": 7.7957,
+          "p10": 5.0808,
+          "p90": 18.247
+        },
+        "fit": {
+          "count": 6,
+          "median": 9.5978,
+          "p10": 2.4706,
+          "p90": 13.3433
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 6,
+          "median": 3.9201,
+          "p10": -6.9451,
+          "p90": 8.7367
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 6,
+          "median": 0.3328,
+          "p10": 0.1648,
+          "p90": 0.5473
+        },
+        "fit": {
+          "count": 6,
+          "median": 0.4642,
+          "p10": 0.3218,
+          "p90": 0.6736
+        },
+        "improved": 6,
+        "improvement": {
+          "count": 6,
+          "median": 0.133,
+          "p10": 0.12,
+          "p90": 0.1618
+        },
+        "unchanged": 0
+      },
+      "pairs": 6,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 6
+    },
+    "tambourine": {
+      "bands_db": {
+        "base": {
+          "count": 4,
+          "median": 29.7812,
+          "p10": 26.6097,
+          "p90": 31.1728
+        },
+        "fit": {
+          "count": 4,
+          "median": 12.6248,
+          "p10": 12.001,
+          "p90": 13.6759
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 4,
+          "median": 17.7593,
+          "p10": 13.2956,
+          "p90": 18.3276
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 4,
+        "median": 0.224,
+        "p10": 0.0308,
+        "p90": 0.5038
+      },
+      "crest_ms": {
+        "count": 4,
+        "median": 10.0,
+        "p10": 1.8,
+        "p90": 46.9
+      },
+      "level_db": {
+        "base": {
+          "count": 4,
+          "median": 9.3702,
+          "p10": 3.3636,
+          "p90": 15.2708
+        },
+        "fit": {
+          "count": 4,
+          "median": 7.7268,
+          "p10": 4.1084,
+          "p90": 11.6186
+        },
+        "improved": 3,
+        "improvement": {
+          "count": 4,
+          "median": 2.5978,
+          "p10": -1.547,
+          "p90": 3.6907
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 4,
+          "median": 0.2538,
+          "p10": 0.1826,
+          "p90": 0.3369
+        },
+        "fit": {
+          "count": 4,
+          "median": 0.7533,
+          "p10": 0.6011,
+          "p90": 0.8335
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 4,
+          "median": 0.4836,
+          "p10": 0.281,
+          "p90": 0.6467
+        },
+        "unchanged": 0
+      },
+      "pairs": 4,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 4
+    },
+    "theremin": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "timpani": {
+      "bands_db": {
+        "base": {
+          "count": 14,
+          "median": 19.3247,
+          "p10": 14.3977,
+          "p90": 22.9412
+        },
+        "fit": {
+          "count": 14,
+          "median": 9.7217,
+          "p10": 8.1256,
+          "p90": 13.0315
+        },
+        "improved": 14,
+        "improvement": {
+          "count": 14,
+          "median": 10.0114,
+          "p10": 5.6387,
+          "p90": 11.0513
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 14,
+        "median": 0.2613,
+        "p10": 0.0854,
+        "p90": 0.6608
+      },
+      "crest_ms": {
+        "count": 14,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 8.0
+      },
+      "level_db": {
+        "base": {
+          "count": 14,
+          "median": 5.465,
+          "p10": 3.5642,
+          "p90": 8.3453
+        },
+        "fit": {
+          "count": 14,
+          "median": 3.9676,
+          "p10": 2.8147,
+          "p90": 5.5063
+        },
+        "improved": 11,
+        "improvement": {
+          "count": 14,
+          "median": 2.0749,
+          "p10": -1.4449,
+          "p90": 4.1494
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 14,
+          "median": 0.6148,
+          "p10": 0.5132,
+          "p90": 0.7302
+        },
+        "fit": {
+          "count": 14,
+          "median": 0.756,
+          "p10": 0.6628,
+          "p90": 0.8295
+        },
+        "improved": 14,
+        "improvement": {
+          "count": 14,
+          "median": 0.1494,
+          "p10": 0.0629,
+          "p90": 0.2644
+        },
+        "unchanged": 0
+      },
+      "pairs": 14,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 14
+    },
+    "trombone": {
+      "bands_db": {
+        "base": {
+          "count": 28,
+          "median": 12.6496,
+          "p10": 11.9574,
+          "p90": 13.6745
+        },
+        "fit": {
+          "count": 28,
+          "median": 7.6666,
+          "p10": 6.6968,
+          "p90": 9.4387
+        },
+        "improved": 28,
+        "improvement": {
+          "count": 28,
+          "median": 4.8248,
+          "p10": 3.2024,
+          "p90": 5.9628
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 28,
+        "median": 0.1895,
+        "p10": 0.0284,
+        "p90": 0.5191
+      },
+      "crest_ms": {
+        "count": 28,
+        "median": 330.0,
+        "p10": 0.0,
+        "p90": 450.0
+      },
+      "level_db": {
+        "base": {
+          "count": 28,
+          "median": 9.722,
+          "p10": 6.7267,
+          "p90": 17.6035
+        },
+        "fit": {
+          "count": 28,
+          "median": 3.812,
+          "p10": 1.7283,
+          "p90": 11.282
+        },
+        "improved": 28,
+        "improvement": {
+          "count": 28,
+          "median": 6.0686,
+          "p10": 2.6861,
+          "p90": 8.42
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 28,
+        "median": 0.6331,
+        "over_50": 0,
+        "p10": 0.1227,
+        "p90": 1.0059
+      },
+      "out_of_range": 3,
+      "overlap": {
+        "base": {
+          "count": 28,
+          "median": 0.7189,
+          "p10": 0.674,
+          "p90": 0.8283
+        },
+        "fit": {
+          "count": 28,
+          "median": 0.8979,
+          "p10": 0.8414,
+          "p90": 0.9502
+        },
+        "improved": 25,
+        "improvement": {
+          "count": 28,
+          "median": 0.1633,
+          "p10": 0.0231,
+          "p90": 0.2622
+        },
+        "unchanged": 0
+      },
+      "pairs": 28,
+      "pitch_cents": {
+        "count": 28,
+        "median": 0.4493,
+        "over_50": 0,
+        "p10": 0.1067,
+        "p90": 0.9758
+      },
+      "pitched": 28,
+      "reference_cents": {
+        "count": 28,
+        "median": 1.0105,
+        "over_50": 0,
+        "p10": 0.1208,
+        "p90": 3.8422
+      },
+      "unique": 28
+    },
+    "trumpet": {
+      "bands_db": {
+        "base": {
+          "count": 21,
+          "median": 11.7637,
+          "p10": 10.5229,
+          "p90": 15.1154
+        },
+        "fit": {
+          "count": 21,
+          "median": 9.8079,
+          "p10": 8.6821,
+          "p90": 12.1323
+        },
+        "improved": 19,
+        "improvement": {
+          "count": 21,
+          "median": 2.1887,
+          "p10": 0.7795,
+          "p90": 4.6938
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 21,
+        "median": 0.3464,
+        "p10": 0.1662,
+        "p90": 1.0664
+      },
+      "crest_ms": {
+        "count": 21,
+        "median": 53.0,
+        "p10": 23.0,
+        "p90": 390.0
+      },
+      "level_db": {
+        "base": {
+          "count": 21,
+          "median": 6.6263,
+          "p10": 3.7151,
+          "p90": 14.8405
+        },
+        "fit": {
+          "count": 21,
+          "median": 3.8822,
+          "p10": 1.6827,
+          "p90": 13.4806
+        },
+        "improved": 17,
+        "improvement": {
+          "count": 21,
+          "median": 2.6089,
+          "p10": -0.5308,
+          "p90": 4.0418
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 21,
+        "median": 1.2493,
+        "over_50": 0,
+        "p10": 0.3304,
+        "p90": 2.2989
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 21,
+          "median": 0.6216,
+          "p10": 0.3404,
+          "p90": 0.8834
+        },
+        "fit": {
+          "count": 21,
+          "median": 0.8388,
+          "p10": 0.7571,
+          "p90": 0.9199
+        },
+        "improved": 17,
+        "improvement": {
+          "count": 21,
+          "median": 0.1642,
+          "p10": -0.0111,
+          "p90": 0.5159
+        },
+        "unchanged": 0
+      },
+      "pairs": 21,
+      "pitch_cents": {
+        "count": 21,
+        "median": 1.5855,
+        "over_50": 0,
+        "p10": 0.4134,
+        "p90": 2.5537
+      },
+      "pitched": 21,
+      "reference_cents": {
+        "count": 21,
+        "median": 3.32,
+        "over_50": 0,
+        "p10": 0.2811,
+        "p90": 6.2164
+      },
+      "unique": 21
+    },
+    "tuba": {
+      "bands_db": {
+        "base": {
+          "count": 9,
+          "median": 16.8021,
+          "p10": 14.6365,
+          "p90": 18.13
+        },
+        "fit": {
+          "count": 9,
+          "median": 10.3762,
+          "p10": 7.2229,
+          "p90": 12.1036
+        },
+        "improved": 9,
+        "improvement": {
+          "count": 9,
+          "median": 6.5951,
+          "p10": 5.3747,
+          "p90": 8.2403
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 9,
+        "median": 0.2684,
+        "p10": 0.0119,
+        "p90": 0.4354
+      },
+      "crest_ms": {
+        "count": 9,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 114.0
+      },
+      "level_db": {
+        "base": {
+          "count": 9,
+          "median": 9.0914,
+          "p10": 5.4934,
+          "p90": 14.6687
+        },
+        "fit": {
+          "count": 9,
+          "median": 6.1867,
+          "p10": 1.3974,
+          "p90": 13.9218
+        },
+        "improved": 8,
+        "improvement": {
+          "count": 9,
+          "median": 2.9047,
+          "p10": 0.3974,
+          "p90": 5.9551
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 9,
+        "median": 1.7924,
+        "over_50": 0,
+        "p10": 0.5067,
+        "p90": 4.94
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 9,
+          "median": 0.7515,
+          "p10": 0.617,
+          "p90": 0.9511
+        },
+        "fit": {
+          "count": 9,
+          "median": 0.8941,
+          "p10": 0.8662,
+          "p90": 0.9136
+        },
+        "improved": 7,
+        "improvement": {
+          "count": 9,
+          "median": 0.1614,
+          "p10": -0.0398,
+          "p90": 0.284
+        },
+        "unchanged": 0
+      },
+      "pairs": 9,
+      "pitch_cents": {
+        "count": 9,
+        "median": 2.254,
+        "over_50": 0,
+        "p10": 1.3113,
+        "p90": 3.5583
+      },
+      "pitched": 9,
+      "reference_cents": {
+        "count": 9,
+        "median": 3.3258,
+        "over_50": 0,
+        "p10": 0.947,
+        "p90": 14.1776
+      },
+      "unique": 9
+    },
+    "ukulele": {
+      "bands_db": {
+        "base": {
+          "count": 3,
+          "median": 9.4815,
+          "p10": 9.002,
+          "p90": 10.3379
+        },
+        "fit": {
+          "count": 3,
+          "median": 6.9762,
+          "p10": 6.9198,
+          "p90": 8.545
+        },
+        "improved": 3,
+        "improvement": {
+          "count": 3,
+          "median": 1.9765,
+          "p10": 1.6872,
+          "p90": 2.3995
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 3,
+        "median": 0.0948,
+        "p10": 0.0539,
+        "p90": 0.494
+      },
+      "crest_ms": {
+        "count": 3,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      },
+      "level_db": {
+        "base": {
+          "count": 3,
+          "median": 2.9794,
+          "p10": 2.026,
+          "p90": 3.4576
+        },
+        "fit": {
+          "count": 3,
+          "median": 2.2121,
+          "p10": 2.1092,
+          "p90": 2.8375
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 3,
+          "median": 0.5832,
+          "p10": -0.2229,
+          "p90": 0.8334
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 3,
+        "median": 1.0851,
+        "over_50": 0,
+        "p10": 0.3462,
+        "p90": 1.3763
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 3,
+          "median": 0.8787,
+          "p10": 0.7312,
+          "p90": 0.8859
+        },
+        "fit": {
+          "count": 3,
+          "median": 0.9316,
+          "p10": 0.8515,
+          "p90": 0.9552
+        },
+        "improved": 2,
+        "improvement": {
+          "count": 3,
+          "median": 0.0439,
+          "p10": -0.029,
+          "p90": 0.2222
+        },
+        "unchanged": 0
+      },
+      "pairs": 3,
+      "pitch_cents": {
+        "count": 3,
+        "median": 1.0306,
+        "over_50": 0,
+        "p10": 0.3252,
+        "p90": 1.3196
+      },
+      "pitched": 3,
+      "reference_cents": {
+        "count": 3,
+        "median": 3.3211,
+        "over_50": 0,
+        "p10": 1.1251,
+        "p90": 5.2891
+      },
+      "unique": 3
+    },
+    "veena": {
+      "bands_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 0
+      },
+      "crest_ms": {
+        "count": 0
+      },
+      "level_db": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 0
+        },
+        "fit": {
+          "count": 0
+        },
+        "improved": 0,
+        "improvement": {
+          "count": 0
+        },
+        "unchanged": 0
+      },
+      "pairs": 0,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 0
+    },
+    "vibraphone": {
+      "bands_db": {
+        "base": {
+          "count": 9,
+          "median": 10.3275,
+          "p10": 6.684,
+          "p90": 16.134
+        },
+        "fit": {
+          "count": 9,
+          "median": 8.8671,
+          "p10": 6.94,
+          "p90": 12.6973
+        },
+        "improved": 5,
+        "improvement": {
+          "count": 9,
+          "median": 0.3502,
+          "p10": -0.8924,
+          "p90": 3.4368
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 9,
+        "median": 0.0832,
+        "p10": 0.0001,
+        "p90": 0.2326
+      },
+      "crest_ms": {
+        "count": 9,
+        "median": 83.0,
+        "p10": 18.0,
+        "p90": 347.6
+      },
+      "level_db": {
+        "base": {
+          "count": 9,
+          "median": 10.4754,
+          "p10": 4.9624,
+          "p90": 13.6248
+        },
+        "fit": {
+          "count": 9,
+          "median": 3.2618,
+          "p10": 2.6954,
+          "p90": 10.43
+        },
+        "improved": 8,
+        "improvement": {
+          "count": 9,
+          "median": 4.7584,
+          "p10": 0.7821,
+          "p90": 7.8733
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 9,
+        "median": 0.008,
+        "over_50": 0,
+        "p10": 0.0077,
+        "p90": 0.0212
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 9,
+          "median": 0.9647,
+          "p10": 0.5035,
+          "p90": 0.9929
+        },
+        "fit": {
+          "count": 9,
+          "median": 0.9669,
+          "p10": 0.8434,
+          "p90": 0.9903
+        },
+        "improved": 5,
+        "improvement": {
+          "count": 9,
+          "median": 0.0022,
+          "p10": -0.0029,
+          "p90": 0.3373
+        },
+        "unchanged": 0
+      },
+      "pairs": 9,
+      "pitch_cents": {
+        "count": 9,
+        "median": 0.1702,
+        "over_50": 0,
+        "p10": 0.0793,
+        "p90": 0.1746
+      },
+      "pitched": 9,
+      "reference_cents": {
+        "count": 9,
+        "median": 0.466,
+        "over_50": 0,
+        "p10": 0.0761,
+        "p90": 4.5583
+      },
+      "unique": 9
+    },
+    "viola": {
+      "bands_db": {
+        "base": {
+          "count": 12,
+          "median": 12.838,
+          "p10": 10.1055,
+          "p90": 14.2484
+        },
+        "fit": {
+          "count": 12,
+          "median": 9.4674,
+          "p10": 7.1151,
+          "p90": 10.8778
+        },
+        "improved": 12,
+        "improvement": {
+          "count": 12,
+          "median": 3.09,
+          "p10": 2.6142,
+          "p90": 4.6442
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 12,
+        "median": 0.2208,
+        "p10": 0.0293,
+        "p90": 0.6974
+      },
+      "crest_ms": {
+        "count": 12,
+        "median": 90.0,
+        "p10": 0.8,
+        "p90": 340.0
+      },
+      "level_db": {
+        "base": {
+          "count": 12,
+          "median": 12.041,
+          "p10": 6.5424,
+          "p90": 17.5588
+        },
+        "fit": {
+          "count": 12,
+          "median": 8.1772,
+          "p10": 3.7328,
+          "p90": 12.1071
+        },
+        "improved": 11,
+        "improvement": {
+          "count": 12,
+          "median": 4.2552,
+          "p10": 0.5602,
+          "p90": 6.7235
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 12,
+        "median": 1.2646,
+        "over_50": 0,
+        "p10": 0.1281,
+        "p90": 4.0333
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 12,
+          "median": 0.7359,
+          "p10": 0.6016,
+          "p90": 0.8741
+        },
+        "fit": {
+          "count": 12,
+          "median": 0.8362,
+          "p10": 0.8071,
+          "p90": 0.8731
+        },
+        "improved": 9,
+        "improvement": {
+          "count": 12,
+          "median": 0.0916,
+          "p10": -0.0627,
+          "p90": 0.2676
+        },
+        "unchanged": 0
+      },
+      "pairs": 12,
+      "pitch_cents": {
+        "count": 12,
+        "median": 0.8858,
+        "over_50": 0,
+        "p10": 0.2164,
+        "p90": 3.25
+      },
+      "pitched": 12,
+      "reference_cents": {
+        "count": 12,
+        "median": 1.6336,
+        "over_50": 0,
+        "p10": 0.6467,
+        "p90": 4.5492
+      },
+      "unique": 12
+    },
+    "violin": {
+      "bands_db": {
+        "base": {
+          "count": 15,
+          "median": 12.2697,
+          "p10": 8.3016,
+          "p90": 15.1282
+        },
+        "fit": {
+          "count": 15,
+          "median": 8.6417,
+          "p10": 6.2743,
+          "p90": 12.6142
+        },
+        "improved": 14,
+        "improvement": {
+          "count": 15,
+          "median": 2.7332,
+          "p10": 0.8751,
+          "p90": 5.0861
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 15,
+        "median": 0.2771,
+        "p10": 0.0936,
+        "p90": 0.5104
+      },
+      "crest_ms": {
+        "count": 15,
+        "median": 70.0,
+        "p10": 0.0,
+        "p90": 340.0
+      },
+      "level_db": {
+        "base": {
+          "count": 15,
+          "median": 11.9569,
+          "p10": 7.5254,
+          "p90": 17.4313
+        },
+        "fit": {
+          "count": 15,
+          "median": 7.0232,
+          "p10": 2.3592,
+          "p90": 11.9055
+        },
+        "improved": 15,
+        "improvement": {
+          "count": 15,
+          "median": 4.8849,
+          "p10": 2.0181,
+          "p90": 7.4096
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 15,
+        "median": 1.3165,
+        "over_50": 0,
+        "p10": 0.0928,
+        "p90": 2.8485
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 15,
+          "median": 0.778,
+          "p10": 0.6576,
+          "p90": 0.8947
+        },
+        "fit": {
+          "count": 15,
+          "median": 0.8796,
+          "p10": 0.8183,
+          "p90": 0.9259
+        },
+        "improved": 11,
+        "improvement": {
+          "count": 15,
+          "median": 0.0986,
+          "p10": -0.0427,
+          "p90": 0.2189
+        },
+        "unchanged": 0
+      },
+      "pairs": 15,
+      "pitch_cents": {
+        "count": 15,
+        "median": 0.4498,
+        "over_50": 0,
+        "p10": 0.1452,
+        "p90": 2.4917
+      },
+      "pitched": 15,
+      "reference_cents": {
+        "count": 15,
+        "median": 2.8444,
+        "over_50": 0,
+        "p10": 0.2416,
+        "p90": 14.5454
+      },
+      "unique": 15
+    },
+    "xylophone": {
+      "bands_db": {
+        "base": {
+          "count": 6,
+          "median": 9.0827,
+          "p10": 7.0543,
+          "p90": 11.2656
+        },
+        "fit": {
+          "count": 6,
+          "median": 12.1789,
+          "p10": 11.432,
+          "p90": 14.0866
+        },
+        "improved": 1,
+        "improvement": {
+          "count": 6,
+          "median": -4.2345,
+          "p10": -5.4124,
+          "p90": -0.648
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 6,
+        "median": 0.0211,
+        "p10": 0.005,
+        "p90": 1.0091
+      },
+      "crest_ms": {
+        "count": 6,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      },
+      "level_db": {
+        "base": {
+          "count": 6,
+          "median": 13.9145,
+          "p10": 9.9543,
+          "p90": 14.429
+        },
+        "fit": {
+          "count": 6,
+          "median": 4.3938,
+          "p10": 3.9768,
+          "p90": 9.7433
+        },
+        "improved": 5,
+        "improvement": {
+          "count": 6,
+          "median": 9.8193,
+          "p10": 0.2111,
+          "p90": 10.1536
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 6,
+        "median": 0.0048,
+        "over_50": 0,
+        "p10": 0.0037,
+        "p90": 0.006
+      },
+      "out_of_range": 6,
+      "overlap": {
+        "base": {
+          "count": 6,
+          "median": 0.9237,
+          "p10": 0.6984,
+          "p90": 0.9602
+        },
+        "fit": {
+          "count": 6,
+          "median": 0.9249,
+          "p10": 0.7443,
+          "p90": 0.9476
+        },
+        "improved": 4,
+        "improvement": {
+          "count": 6,
+          "median": 0.0149,
+          "p10": -0.0264,
+          "p90": 0.0459
+        },
+        "unchanged": 0
+      },
+      "pairs": 6,
+      "pitch_cents": {
+        "count": 6,
+        "median": 3803.7873,
+        "over_50": 6,
+        "p10": 3803.7769,
+        "p90": 3803.7978
+      },
+      "pitched": 6,
+      "reference_cents": {
+        "count": 6,
+        "median": 15.8101,
+        "over_50": 0,
+        "p10": 14.2547,
+        "p90": 18.0221
+      },
+      "unique": 6
+    },
+    "zither": {
+      "bands_db": {
+        "base": {
+          "count": 18,
+          "median": 12.1279,
+          "p10": 10.5231,
+          "p90": 12.9101
+        },
+        "fit": {
+          "count": 18,
+          "median": 6.8653,
+          "p10": 6.2038,
+          "p90": 7.8489
+        },
+        "improved": 18,
+        "improvement": {
+          "count": 18,
+          "median": 4.8859,
+          "p10": 2.3058,
+          "p90": 6.6473
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 18,
+        "median": 0.2215,
+        "p10": 0.032,
+        "p90": 0.5642
+      },
+      "crest_ms": {
+        "count": 18,
+        "median": 8.0,
+        "p10": 0.0,
+        "p90": 21.0
+      },
+      "level_db": {
+        "base": {
+          "count": 18,
+          "median": 8.9551,
+          "p10": 6.0375,
+          "p90": 15.72
+        },
+        "fit": {
+          "count": 18,
+          "median": 4.3516,
+          "p10": 2.6913,
+          "p90": 7.8368
+        },
+        "improved": 18,
+        "improvement": {
+          "count": 18,
+          "median": 4.2673,
+          "p10": 2.7268,
+          "p90": 11.2247
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 18,
+        "median": 4.6922,
+        "over_50": 0,
+        "p10": 0.1574,
+        "p90": 10.5559
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 18,
+          "median": 0.6503,
+          "p10": 0.5354,
+          "p90": 0.8355
+        },
+        "fit": {
+          "count": 18,
+          "median": 0.8515,
+          "p10": 0.8163,
+          "p90": 0.9068
+        },
+        "improved": 17,
+        "improvement": {
+          "count": 18,
+          "median": 0.2088,
+          "p10": 0.0403,
+          "p90": 0.333
+        },
+        "unchanged": 0
+      },
+      "pairs": 18,
+      "pitch_cents": {
+        "count": 18,
+        "median": 4.6652,
+        "over_50": 0,
+        "p10": 0.1143,
+        "p90": 10.5826
+      },
+      "pitched": 18,
+      "reference_cents": {
+        "count": 18,
+        "median": 24.9946,
+        "over_50": 0,
+        "p10": 19.8484,
+        "p90": 31.4775
+      },
+      "unique": 18
+    }
+  },
+  "no_matching_source": {
+    "agogo": 3,
+    "balafon": 9,
+    "bell": 1,
+    "bongos": 12,
+    "cajon": 6,
+    "castanets": 3,
+    "conga": 7,
+    "dan-tranh": 9,
+    "darbuka": 9,
+    "frame-drum": 4,
+    "kalimba": 3,
+    "maracas": 4,
+    "mbira": 5,
+    "piccolo": 3,
+    "psaltery": 2,
+    "shaker": 10,
+    "tubular-bell": 4
+  },
+  "outside_every_range": 51,
+  "reserved": 685,
+  "source_relations": {
+    "components": {
+      "bands_db": {
+        "base": {
+          "count": 90,
+          "median": 15.2423,
+          "p10": 11.8272,
+          "p90": 18.6997
+        },
+        "fit": {
+          "count": 90,
+          "median": 8.9495,
+          "p10": 7.0771,
+          "p90": 12.6244
+        },
+        "improved": 85,
+        "improvement": {
+          "count": 90,
+          "median": 5.581,
+          "p10": 2.6477,
+          "p90": 8.3216
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 90,
+        "median": 0.7126,
+        "p10": 0.1416,
+        "p90": 1.4794
+      },
+      "crest_ms": {
+        "count": 90,
+        "median": 4.0,
+        "p10": 0.0,
+        "p90": 21.6
+      },
+      "level_db": {
+        "base": {
+          "count": 90,
+          "median": 10.8998,
+          "p10": 5.2378,
+          "p90": 23.2028
+        },
+        "fit": {
+          "count": 90,
+          "median": 5.5312,
+          "p10": 3.2729,
+          "p90": 15.4376
+        },
+        "improved": 76,
+        "improvement": {
+          "count": 90,
+          "median": 5.9027,
+          "p10": -0.4136,
+          "p90": 10.0193
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 90,
+          "median": 0.5115,
+          "p10": 0.3855,
+          "p90": 0.8065
+        },
+        "fit": {
+          "count": 90,
+          "median": 0.771,
+          "p10": 0.593,
+          "p90": 0.8813
+        },
+        "improved": 84,
+        "improvement": {
+          "count": 90,
+          "median": 0.1964,
+          "p10": 0.0458,
+          "p90": 0.3091
+        },
+        "unchanged": 0
+      },
+      "pairs": 90,
+      "pitch_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "pitched": 0,
+      "reference_cents": {
+        "count": 0,
+        "over_50": 0
+      },
+      "unique": 90
+    },
+    "direct": {
+      "bands_db": {
+        "base": {
+          "count": 441,
+          "median": 12.892,
+          "p10": 9.3231,
+          "p90": 19.4454
+        },
+        "fit": {
+          "count": 441,
+          "median": 9.6517,
+          "p10": 6.9565,
+          "p90": 13.3235
+        },
+        "improved": 400,
+        "improvement": {
+          "count": 441,
+          "median": 3.4775,
+          "p10": 0.0759,
+          "p90": 8.4124
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 441,
+        "median": 0.2407,
+        "p10": 0.0248,
+        "p90": 0.8105
+      },
+      "crest_ms": {
+        "count": 441,
+        "median": 30.0,
+        "p10": 0.0,
+        "p90": 340.0
+      },
+      "level_db": {
+        "base": {
+          "count": 441,
+          "median": 8.0015,
+          "p10": 3.0603,
+          "p90": 16.1338
+        },
+        "fit": {
+          "count": 441,
+          "median": 4.3754,
+          "p10": 2.0331,
+          "p90": 11.6722
+        },
+        "improved": 364,
+        "improvement": {
+          "count": 441,
+          "median": 2.9395,
+          "p10": -0.9387,
+          "p90": 8.1873
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 393,
+        "median": 1.0031,
+        "over_50": 0,
+        "p10": 0.0332,
+        "p90": 3.3137
+      },
+      "out_of_range": 51,
+      "overlap": {
+        "base": {
+          "count": 441,
+          "median": 0.737,
+          "p10": 0.4695,
+          "p90": 0.9301
+        },
+        "fit": {
+          "count": 441,
+          "median": 0.866,
+          "p10": 0.7216,
+          "p90": 0.9477
+        },
+        "improved": 343,
+        "improvement": {
+          "count": 441,
+          "median": 0.1024,
+          "p10": -0.0409,
+          "p90": 0.3466
+        },
+        "unchanged": 0
+      },
+      "pairs": 441,
+      "pitch_cents": {
+        "count": 393,
+        "median": 0.9642,
+        "over_50": 10,
+        "p10": 0.0853,
+        "p90": 2.9906
+      },
+      "pitched": 393,
+      "reference_cents": {
+        "count": 393,
+        "median": 2.5204,
+        "over_50": 1,
+        "p10": 0.3376,
+        "p90": 15.3298
+      },
+      "unique": 441
+    },
+    "related": {
+      "bands_db": {
+        "base": {
+          "count": 16,
+          "median": 18.9462,
+          "p10": 15.4432,
+          "p90": 21.4321
+        },
+        "fit": {
+          "count": 16,
+          "median": 13.9649,
+          "p10": 11.1777,
+          "p90": 16.3956
+        },
+        "improved": 16,
+        "improvement": {
+          "count": 16,
+          "median": 4.9304,
+          "p10": 3.884,
+          "p90": 5.5972
+        },
+        "unchanged": 0
+      },
+      "centroid_octaves": {
+        "count": 16,
+        "median": 0.3227,
+        "p10": 0.1097,
+        "p90": 0.6782
+      },
+      "crest_ms": {
+        "count": 16,
+        "median": 6.0,
+        "p10": 4.0,
+        "p90": 14.0
+      },
+      "level_db": {
+        "base": {
+          "count": 16,
+          "median": 7.9,
+          "p10": 5.6888,
+          "p90": 12.9957
+        },
+        "fit": {
+          "count": 16,
+          "median": 6.3889,
+          "p10": 3.3561,
+          "p90": 11.3379
+        },
+        "improved": 15,
+        "improvement": {
+          "count": 16,
+          "median": 1.4737,
+          "p10": 0.1277,
+          "p90": 2.7857
+        },
+        "unchanged": 0
+      },
+      "local_cents": {
+        "count": 16,
+        "median": 12.1179,
+        "over_50": 0,
+        "p10": 1.777,
+        "p90": 12.1179
+      },
+      "out_of_range": 0,
+      "overlap": {
+        "base": {
+          "count": 16,
+          "median": 0.6033,
+          "p10": 0.5138,
+          "p90": 0.7927
+        },
+        "fit": {
+          "count": 16,
+          "median": 0.6662,
+          "p10": 0.6056,
+          "p90": 0.8268
+        },
+        "improved": 16,
+        "improvement": {
+          "count": 16,
+          "median": 0.0628,
+          "p10": 0.0341,
+          "p90": 0.1044
+        },
+        "unchanged": 0
+      },
+      "pairs": 16,
+      "pitch_cents": {
+        "count": 16,
+        "median": 2.5153,
+        "over_50": 0,
+        "p10": 2.0387,
+        "p90": 3.7698
+      },
+      "pitched": 16,
+      "reference_cents": {
+        "count": 16,
+        "median": 37.4029,
+        "over_50": 1,
+        "p10": 27.5673,
+        "p90": 48.9715
+      },
+      "unique": 16
+    }
+  },
+  "top_50": {
+    "bands_db": {
+      "base": {
+        "count": 478,
+        "median": 13.4526,
+        "p10": 9.8079,
+        "p90": 20.1505
+      },
+      "fit": {
+        "count": 478,
+        "median": 9.6446,
+        "p10": 7.0973,
+        "p90": 13.7315
+      },
+      "improved": 440,
+      "improvement": {
+        "count": 478,
+        "median": 4.1635,
+        "p10": 0.2706,
+        "p90": 8.5136
+      },
+      "unchanged": 0
+    },
+    "centroid_octaves": {
+      "count": 478,
+      "median": 0.3175,
+      "p10": 0.0367,
+      "p90": 1.0649
+    },
+    "crest_ms": {
+      "count": 478,
+      "median": 14.0,
+      "p10": 0.0,
+      "p90": 340.0
+    },
+    "level_db": {
+      "base": {
+        "count": 478,
+        "median": 8.1516,
+        "p10": 3.3633,
+        "p90": 16.3457
+      },
+      "fit": {
+        "count": 478,
+        "median": 4.6385,
+        "p10": 2.0654,
+        "p90": 11.7919
+      },
+      "improved": 401,
+      "improvement": {
+        "count": 478,
+        "median": 3.1929,
+        "p10": -0.8392,
+        "p90": 8.5982
+      },
+      "unchanged": 0
+    },
+    "local_cents": {
+      "count": 340,
+      "median": 1.0214,
+      "over_50": 0,
+      "p10": 0.0493,
+      "p90": 4.6538
+    },
+    "out_of_range": 51,
+    "overlap": {
+      "base": {
+        "count": 478,
+        "median": 0.7083,
+        "p10": 0.4168,
+        "p90": 0.9155
+      },
+      "fit": {
+        "count": 478,
+        "median": 0.8415,
+        "p10": 0.6477,
+        "p90": 0.9373
+      },
+      "improved": 392,
+      "improvement": {
+        "count": 478,
+        "median": 0.1197,
+        "p10": -0.0361,
+        "p90": 0.3382
+      },
+      "unchanged": 0
+    },
+    "pairs": 478,
+    "pitch_cents": {
+      "count": 340,
+      "median": 1.1228,
+      "over_50": 6,
+      "p10": 0.085,
+      "p90": 3.0954
+    },
+    "pitched": 340,
+    "reference_cents": {
+      "count": 340,
+      "median": 2.9054,
+      "over_50": 2,
+      "p10": 0.3367,
+      "p90": 21.632
+    },
+    "unique": 471
+  }
+}

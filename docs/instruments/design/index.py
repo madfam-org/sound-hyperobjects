@@ -62,6 +62,8 @@ def listing(root):
             "optional calibration and its number of observations. All builds are unmeasured.",
             "The [player guide](docs/instruments/README.md) explains how to play each contact,",
             "see its motion and compare the spectrum with and without calibration.",
+            "Read the [held-out comparisons](docs/instruments/evaluation/README.md)",
+            "for the coverage, errors and limitations of each instrument.",
             "",
             "| Rank | Instrument · Instrumento | Gestures | Calibration |",
             "| ---: | --- | ---: | --- |",

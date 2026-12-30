@@ -47,5 +47,8 @@ identifies the creator, revision, file and checksums for each measurement.
 The individual Freesound selections from FSD50K carry the dataset credit
 above. The [CC0 legal text](docs/licences/CC0-1.0.txt) applies to the
 selected sounds. Each model documents the scope of its measurements.
+The [comparison rows](docs/instruments/evaluation/pairs.csv) refer to the
+same credits by observation ID. The evaluation provides derived measurements
+and uses a separate population of sounds withheld from fitting.
 
 Boundary — [public repository policy](docs/PUBLIC_REPO_BOUNDARY.md).

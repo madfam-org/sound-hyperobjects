@@ -1,0 +1,12 @@
+{
+  "contract": "sound.complex.v1",
+  "slug": "harpsichord",
+  "version": "0.1.0",
+  "name": {
+    "en": "Harpsichord",
+    "es": "Clave"
+  },
+  "licence": "MIT",
+  "basis": "Original physical simulation derived from an unmeasured assembly. Response calibration uses 46 CC0 observations of this instrument type. The small probe represents one gesture. See the source graph for the other contacts and spatial modes.",
+  "graph_file": "sound.graph.json"
+}
