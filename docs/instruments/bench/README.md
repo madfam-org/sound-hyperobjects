@@ -119,6 +119,8 @@ No report changes a graph, fits a response or verifies a specimen.
   review flags without changing them.
 
 The [additional study](observations/README.md) illustrates common failures.
+The [grouped development comparison](transfer/README.md) leaves one pitch
+or identified take group out of 44 fits and reports every skipped position.
 The [mallet study](mallets/README.md) separates development by pitch.
 The [independent comparison](strikes/README.md) uses 146 additional strikes
 to test the two published players without changing either.

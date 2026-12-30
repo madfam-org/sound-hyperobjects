@@ -50,6 +50,10 @@ selected sounds. Each model documents the scope of its measurements.
 The [comparison rows](docs/instruments/evaluation/pairs.csv) refer to the
 same credits by observation ID. The evaluation provides derived measurements
 and uses a separate population of sounds withheld from fitting.
+The [grouped development comparison](docs/instruments/bench/transfer/README.md)
+and its residual tests refer to the same inventory. Each observation ID
+resolves to the original source lock, including repeated uses of a sound
+across models. The tables contain measured quantities and model scores.
 
 A [separate comparison](docs/instruments/bench/observations/README.md) uses
 76 additional isolated CC0 sounds from stamperadam, hammondman,

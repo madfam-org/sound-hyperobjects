@@ -169,6 +169,13 @@ geometry pack.
 
 ## Reproduce
 
+The [first report](https://github.com/madfam-org/sound-hyperobjects/tree/bb4e9c9a09a0b92564f4a37e92e57751de94bfef/docs/instruments/bench/strikes)
+retains the exact players and hashes used for this test. The later
+[noise change](../transfer/README.md) excludes all four bars. We repeated
+the experiment and checked the entire CSV against its original SHA-256.
+Every assignment and measurement stayed identical. The snapshot records
+both player hashes. This rerun adds no new evidence.
+
 Run `python -m bench.strikes` in `docs/instruments` for an offline check.
 It verifies the selection, plan, assignments, module digests, program
 digests, source receipts, paired rows and summaries. This is the CI check.

@@ -1,0 +1,1662 @@
+{
+  "controls": [
+    "bagpipe",
+    "clarinet",
+    "oboe"
+  ],
+  "development": {
+    "accordion": {
+      "bands_db": {
+        "current": 12.150396,
+        "previous": 12.153608,
+        "update": {
+          "groups_improved": 11,
+          "improved": 11,
+          "median_change": -0.01267,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "failed": [
+        "pairs",
+        "change"
+      ],
+      "level_db": {
+        "current": 2.872792,
+        "previous": 2.8702,
+        "update": {
+          "groups_improved": 5,
+          "improved": 5,
+          "median_change": 6.1e-05,
+          "ties": 0,
+          "worse": 6
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.551626,
+        "previous": 0.552738,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": -0.00057,
+          "ties": 0,
+          "worse": 11
+        }
+      },
+      "pairs": 11,
+      "pitches": 11
+    },
+    "bagpipe": {
+      "bands_db": {
+        "current": 11.97136,
+        "previous": 11.746134,
+        "update": {
+          "groups_improved": 2,
+          "improved": 3,
+          "median_change": -0.027937,
+          "ties": 0,
+          "worse": 2
+        }
+      },
+      "failed": [
+        "pairs",
+        "pitches",
+        "bands",
+        "groups",
+        "change"
+      ],
+      "level_db": {
+        "current": 2.858822,
+        "previous": 2.888108,
+        "update": {
+          "groups_improved": 2,
+          "improved": 4,
+          "median_change": -0.020239,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.840427,
+        "previous": 0.842629,
+        "update": {
+          "groups_improved": 1,
+          "improved": 1,
+          "median_change": -0.000758,
+          "ties": 0,
+          "worse": 4
+        }
+      },
+      "pairs": 5,
+      "pitches": 3
+    },
+    "banjo": {
+      "bands_db": {
+        "current": 12.277453,
+        "previous": 12.209866,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": 0.168565,
+          "ties": 0,
+          "worse": 45
+        }
+      },
+      "failed": [
+        "direct",
+        "bands",
+        "groups",
+        "change"
+      ],
+      "level_db": {
+        "current": 7.893118,
+        "previous": 7.896014,
+        "update": {
+          "groups_improved": 11,
+          "improved": 23,
+          "median_change": -8.3e-05,
+          "ties": 0,
+          "worse": 22
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.651627,
+        "previous": 0.652883,
+        "update": {
+          "groups_improved": 0,
+          "improved": 0,
+          "median_change": -0.002063,
+          "ties": 0,
+          "worse": 45
+        }
+      },
+      "pairs": 45,
+      "pitches": 22
+    },
+    "bass-guitar": {
+      "bands_db": {
+        "current": 8.108965,
+        "previous": 7.246818,
+        "update": {
+          "groups_improved": 9,
+          "improved": 15,
+          "median_change": -0.439092,
+          "ties": 0,
+          "worse": 4
+        }
+      },
+      "failed": [
+        "pairs",
+        "bands",
+        "change"
+      ],
+      "level_db": {
+        "current": 3.449023,
+        "previous": 3.44185,
+        "update": {
+          "groups_improved": 5,
+          "improved": 9,
+          "median_change": 0.001142,
+          "ties": 0,
+          "worse": 10
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.932862,
+        "previous": 0.932218,
+        "update": {
+          "groups_improved": 8,
+          "improved": 15,
+          "median_change": 0.001141,
+          "ties": 0,
+          "worse": 4
+        }
+      },
+      "pairs": 19,
+      "pitches": 10
+    },
+    "bassoon": {
+      "bands_db": {
+        "current": 8.018896,
+        "previous": 8.902347,
+        "update": {
+          "groups_improved": 16,
+          "improved": 44,
+          "median_change": -1.092932,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 5.889658,
+        "previous": 5.9036,
+        "update": {
+          "groups_improved": 12,
+          "improved": 32,
+          "median_change": -0.023627,
+          "ties": 0,
+          "worse": 12
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.879076,
+        "previous": 0.879418,
+        "update": {
+          "groups_improved": 10,
+          "improved": 26,
+          "median_change": 0.00042,
+          "ties": 0,
+          "worse": 18
+        }
+      },
+      "pairs": 44,
+      "pitches": 16
+    },
+    "cello": {
+      "bands_db": {
+        "current": 8.326969,
+        "previous": 8.645109,
+        "update": {
+          "groups_improved": 8,
+          "improved": 32,
+          "median_change": -0.201208,
+          "ties": 0,
+          "worse": 11
+        }
+      },
+      "failed": [
+        "bands",
+        "change"
+      ],
+      "level_db": {
+        "current": 5.518003,
+        "previous": 5.549523,
+        "update": {
+          "groups_improved": 5,
+          "improved": 25,
+          "median_change": -0.002764,
+          "ties": 0,
+          "worse": 18
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.8314,
+        "previous": 0.833254,
+        "update": {
+          "groups_improved": 7,
+          "improved": 27,
+          "median_change": 0.000377,
+          "ties": 0,
+          "worse": 16
+        }
+      },
+      "pairs": 43,
+      "pitches": 10
+    },
+    "clarinet": {
+      "bands_db": {
+        "current": 11.810472,
+        "previous": 11.855182,
+        "update": {
+          "groups_improved": 5,
+          "improved": 17,
+          "median_change": 0.017056,
+          "ties": 0,
+          "worse": 19
+        }
+      },
+      "failed": [
+        "bands",
+        "groups",
+        "change"
+      ],
+      "level_db": {
+        "current": 7.456984,
+        "previous": 7.447743,
+        "update": {
+          "groups_improved": 3,
+          "improved": 16,
+          "median_change": 0.00122,
+          "ties": 0,
+          "worse": 20
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.755601,
+        "previous": 0.755881,
+        "update": {
+          "groups_improved": 6,
+          "improved": 17,
+          "median_change": -0.000101,
+          "ties": 0,
+          "worse": 19
+        }
+      },
+      "pairs": 36,
+      "pitches": 9
+    },
+    "classical-guitar": {
+      "bands_db": {
+        "current": 8.299122,
+        "previous": 8.723679,
+        "update": {
+          "groups_improved": 27,
+          "improved": 27,
+          "median_change": -0.590318,
+          "ties": 0,
+          "worse": 3
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 5.568819,
+        "previous": 5.553743,
+        "update": {
+          "groups_improved": 12,
+          "improved": 12,
+          "median_change": 0.018937,
+          "ties": 0,
+          "worse": 18
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.932341,
+        "previous": 0.931626,
+        "update": {
+          "groups_improved": 23,
+          "improved": 23,
+          "median_change": 0.000463,
+          "ties": 0,
+          "worse": 7
+        }
+      },
+      "pairs": 30,
+      "pitches": 30
+    },
+    "double-bass": {
+      "bands_db": {
+        "current": 8.663253,
+        "previous": 8.835314,
+        "update": {
+          "groups_improved": 6,
+          "improved": 39,
+          "median_change": -0.131406,
+          "ties": 0,
+          "worse": 25
+        }
+      },
+      "failed": [
+        "bands",
+        "groups",
+        "change"
+      ],
+      "level_db": {
+        "current": 4.76818,
+        "previous": 4.742211,
+        "update": {
+          "groups_improved": 6,
+          "improved": 36,
+          "median_change": -0.00218,
+          "ties": 0,
+          "worse": 28
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.843003,
+        "previous": 0.844046,
+        "update": {
+          "groups_improved": 7,
+          "improved": 34,
+          "median_change": 0.000126,
+          "ties": 0,
+          "worse": 30
+        }
+      },
+      "pairs": 64,
+      "pitches": 11
+    },
+    "electric-guitar": {
+      "bands_db": {
+        "current": 9.583759,
+        "previous": 11.100279,
+        "update": {
+          "groups_improved": 14,
+          "improved": 178,
+          "median_change": -1.259167,
+          "ties": 0,
+          "worse": 2
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 4.024501,
+        "previous": 4.027213,
+        "update": {
+          "groups_improved": 3,
+          "improved": 68,
+          "median_change": 0.009924,
+          "ties": 0,
+          "worse": 112
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.860111,
+        "previous": 0.859793,
+        "update": {
+          "groups_improved": 13,
+          "improved": 146,
+          "median_change": 0.001244,
+          "ties": 0,
+          "worse": 34
+        }
+      },
+      "pairs": 180,
+      "pitches": 14
+    },
+    "flute": {
+      "bands_db": {
+        "current": 8.949157,
+        "previous": 9.972384,
+        "update": {
+          "groups_improved": 8,
+          "improved": 46,
+          "median_change": -0.930645,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 4.616101,
+        "previous": 4.576989,
+        "update": {
+          "groups_improved": 3,
+          "improved": 20,
+          "median_change": 0.001673,
+          "ties": 0,
+          "worse": 27
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.882085,
+        "previous": 0.88369,
+        "update": {
+          "groups_improved": 8,
+          "improved": 37,
+          "median_change": 0.001156,
+          "ties": 0,
+          "worse": 10
+        }
+      },
+      "pairs": 47,
+      "pitches": 8
+    },
+    "harmonica": {
+      "bands_db": {
+        "current": 10.291527,
+        "previous": 10.633601,
+        "update": {
+          "groups_improved": 8,
+          "improved": 29,
+          "median_change": -0.417532,
+          "ties": 0,
+          "worse": 2
+        }
+      },
+      "failed": [
+        "change"
+      ],
+      "level_db": {
+        "current": 6.263962,
+        "previous": 6.268908,
+        "update": {
+          "groups_improved": 6,
+          "improved": 17,
+          "median_change": -0.001952,
+          "ties": 0,
+          "worse": 14
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.805351,
+        "previous": 0.804392,
+        "update": {
+          "groups_improved": 7,
+          "improved": 28,
+          "median_change": 0.001035,
+          "ties": 0,
+          "worse": 3
+        }
+      },
+      "pairs": 31,
+      "pitches": 8
+    },
+    "harp": {
+      "bands_db": {
+        "current": 9.124133,
+        "previous": 9.184495,
+        "update": {
+          "groups_improved": 30,
+          "improved": 67,
+          "median_change": -0.386549,
+          "ties": 0,
+          "worse": 16
+        }
+      },
+      "failed": [
+        "change"
+      ],
+      "level_db": {
+        "current": 3.468616,
+        "previous": 3.342946,
+        "update": {
+          "groups_improved": 19,
+          "improved": 41,
+          "median_change": 3.3e-05,
+          "ties": 0,
+          "worse": 42
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.896341,
+        "previous": 0.896274,
+        "update": {
+          "groups_improved": 26,
+          "improved": 61,
+          "median_change": 0.000508,
+          "ties": 0,
+          "worse": 22
+        }
+      },
+      "pairs": 83,
+      "pitches": 36
+    },
+    "harpsichord": {
+      "bands_db": {
+        "current": 9.162982,
+        "previous": 9.461053,
+        "update": {
+          "groups_improved": 18,
+          "improved": 35,
+          "median_change": -0.227769,
+          "ties": 0,
+          "worse": 10
+        }
+      },
+      "failed": [
+        "bands",
+        "change"
+      ],
+      "level_db": {
+        "current": 3.218753,
+        "previous": 3.184093,
+        "update": {
+          "groups_improved": 10,
+          "improved": 15,
+          "median_change": 0.013291,
+          "ties": 0,
+          "worse": 30
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.809979,
+        "previous": 0.807286,
+        "update": {
+          "groups_improved": 18,
+          "improved": 33,
+          "median_change": 0.000556,
+          "ties": 0,
+          "worse": 12
+        }
+      },
+      "pairs": 45,
+      "pitches": 23
+    },
+    "horn": {
+      "bands_db": {
+        "current": 8.340021,
+        "previous": 9.86607,
+        "update": {
+          "groups_improved": 9,
+          "improved": 38,
+          "median_change": -0.991945,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 5.749229,
+        "previous": 5.753672,
+        "update": {
+          "groups_improved": 8,
+          "improved": 26,
+          "median_change": -0.005435,
+          "ties": 0,
+          "worse": 13
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.907208,
+        "previous": 0.90663,
+        "update": {
+          "groups_improved": 7,
+          "improved": 27,
+          "median_change": 0.000628,
+          "ties": 0,
+          "worse": 12
+        }
+      },
+      "pairs": 39,
+      "pitches": 9
+    },
+    "lyre": {
+      "bands_db": {
+        "current": 7.596064,
+        "previous": 8.972867,
+        "update": {
+          "groups_improved": 1,
+          "improved": 8,
+          "median_change": -0.04105,
+          "ties": 0,
+          "worse": 6
+        }
+      },
+      "failed": [
+        "pairs",
+        "pitches",
+        "bands",
+        "change"
+      ],
+      "level_db": {
+        "current": 5.151287,
+        "previous": 5.106095,
+        "update": {
+          "groups_improved": 0,
+          "improved": 7,
+          "median_change": 0.010755,
+          "ties": 0,
+          "worse": 7
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.817127,
+        "previous": 0.816739,
+        "update": {
+          "groups_improved": 0,
+          "improved": 7,
+          "median_change": -0.000137,
+          "ties": 0,
+          "worse": 7
+        }
+      },
+      "pairs": 14,
+      "pitches": 1
+    },
+    "oboe": {
+      "bands_db": {
+        "current": 15.3384,
+        "previous": 16.013362,
+        "update": {
+          "groups_improved": 6,
+          "improved": 33,
+          "median_change": -0.350227,
+          "ties": 0,
+          "worse": 5
+        }
+      },
+      "failed": [
+        "change"
+      ],
+      "level_db": {
+        "current": 4.736394,
+        "previous": 4.740403,
+        "update": {
+          "groups_improved": 2,
+          "improved": 18,
+          "median_change": 0.000849,
+          "ties": 0,
+          "worse": 20
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.776004,
+        "previous": 0.776074,
+        "update": {
+          "groups_improved": 6,
+          "improved": 29,
+          "median_change": 0.001271,
+          "ties": 0,
+          "worse": 9
+        }
+      },
+      "pairs": 38,
+      "pitches": 7
+    },
+    "ocarina": {
+      "bands_db": {
+        "current": 8.350048,
+        "previous": 9.200175,
+        "update": {
+          "groups_improved": 7,
+          "improved": 11,
+          "median_change": -0.972196,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "failed": [
+        "pairs"
+      ],
+      "level_db": {
+        "current": 3.817348,
+        "previous": 3.787129,
+        "update": {
+          "groups_improved": 4,
+          "improved": 6,
+          "median_change": -0.00424,
+          "ties": 0,
+          "worse": 5
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.98353,
+        "previous": 0.980888,
+        "update": {
+          "groups_improved": 5,
+          "improved": 7,
+          "median_change": 0.000703,
+          "ties": 0,
+          "worse": 4
+        }
+      },
+      "pairs": 11,
+      "pitches": 7
+    },
+    "piano": {
+      "bands_db": {
+        "current": 9.89724,
+        "previous": 10.271881,
+        "update": {
+          "groups_improved": 35,
+          "improved": 113,
+          "median_change": -0.235634,
+          "ties": 0,
+          "worse": 45
+        }
+      },
+      "failed": [
+        "bands",
+        "groups",
+        "change"
+      ],
+      "level_db": {
+        "current": 3.410659,
+        "previous": 3.415223,
+        "update": {
+          "groups_improved": 16,
+          "improved": 65,
+          "median_change": 0.003388,
+          "ties": 0,
+          "worse": 93
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.903317,
+        "previous": 0.902422,
+        "update": {
+          "groups_improved": 31,
+          "improved": 100,
+          "median_change": 0.000283,
+          "ties": 0,
+          "worse": 58
+        }
+      },
+      "pairs": 158,
+      "pitches": 47
+    },
+    "pipe-organ": {
+      "bands_db": {
+        "current": 12.05717,
+        "previous": 12.013941,
+        "update": {
+          "groups_improved": 15,
+          "improved": 16,
+          "median_change": -0.060948,
+          "ties": 0,
+          "worse": 9
+        }
+      },
+      "failed": [
+        "bands",
+        "groups",
+        "change"
+      ],
+      "level_db": {
+        "current": 2.68764,
+        "previous": 2.700602,
+        "update": {
+          "groups_improved": 13,
+          "improved": 15,
+          "median_change": -0.006494,
+          "ties": 0,
+          "worse": 10
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.844191,
+        "previous": 0.845926,
+        "update": {
+          "groups_improved": 10,
+          "improved": 13,
+          "median_change": 7.9e-05,
+          "ties": 0,
+          "worse": 12
+        }
+      },
+      "pairs": 25,
+      "pitches": 22
+    },
+    "qanun": {
+      "bands_db": {
+        "current": 9.113976,
+        "previous": 9.563774,
+        "update": {
+          "groups_improved": 10,
+          "improved": 10,
+          "median_change": -0.093089,
+          "ties": 0,
+          "worse": 3
+        }
+      },
+      "failed": [
+        "pairs",
+        "bands",
+        "change"
+      ],
+      "level_db": {
+        "current": 3.973311,
+        "previous": 3.948793,
+        "update": {
+          "groups_improved": 3,
+          "improved": 3,
+          "median_change": 0.012238,
+          "ties": 0,
+          "worse": 10
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.788514,
+        "previous": 0.790456,
+        "update": {
+          "groups_improved": 2,
+          "improved": 2,
+          "median_change": -0.001166,
+          "ties": 0,
+          "worse": 11
+        }
+      },
+      "pairs": 13,
+      "pitches": 13
+    },
+    "recorder": {
+      "bands_db": {
+        "current": 8.111606,
+        "previous": 9.341501,
+        "update": {
+          "groups_improved": 11,
+          "improved": 25,
+          "median_change": -0.925477,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 3.208218,
+        "previous": 3.200909,
+        "update": {
+          "groups_improved": 8,
+          "improved": 18,
+          "median_change": -0.009091,
+          "ties": 0,
+          "worse": 7
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.960299,
+        "previous": 0.957588,
+        "update": {
+          "groups_improved": 7,
+          "improved": 16,
+          "median_change": 0.000247,
+          "ties": 0,
+          "worse": 9
+        }
+      },
+      "pairs": 25,
+      "pitches": 11
+    },
+    "saxophone": {
+      "bands_db": {
+        "current": 7.471363,
+        "previous": 8.185142,
+        "update": {
+          "groups_improved": 13,
+          "improved": 26,
+          "median_change": -0.892526,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 3.356783,
+        "previous": 3.44699,
+        "update": {
+          "groups_improved": 9,
+          "improved": 12,
+          "median_change": 0.007265,
+          "ties": 0,
+          "worse": 14
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.881246,
+        "previous": 0.880474,
+        "update": {
+          "groups_improved": 12,
+          "improved": 23,
+          "median_change": 0.000924,
+          "ties": 0,
+          "worse": 3
+        }
+      },
+      "pairs": 26,
+      "pitches": 13
+    },
+    "sitar": {
+      "bands_db": {
+        "current": 7.969359,
+        "previous": 8.468571,
+        "update": {
+          "groups_improved": 15,
+          "improved": 15,
+          "median_change": -0.431308,
+          "ties": 0,
+          "worse": 2
+        }
+      },
+      "failed": [
+        "pairs",
+        "change"
+      ],
+      "level_db": {
+        "current": 2.040395,
+        "previous": 2.081223,
+        "update": {
+          "groups_improved": 8,
+          "improved": 8,
+          "median_change": 0.007392,
+          "ties": 0,
+          "worse": 9
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.874362,
+        "previous": 0.873968,
+        "update": {
+          "groups_improved": 14,
+          "improved": 14,
+          "median_change": 0.000779,
+          "ties": 0,
+          "worse": 3
+        }
+      },
+      "pairs": 17,
+      "pitches": 17
+    },
+    "trombone": {
+      "bands_db": {
+        "current": 7.48897,
+        "previous": 8.498636,
+        "update": {
+          "groups_improved": 16,
+          "improved": 175,
+          "median_change": -0.943039,
+          "ties": 0,
+          "worse": 9
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 4.192066,
+        "previous": 4.209569,
+        "update": {
+          "groups_improved": 10,
+          "improved": 101,
+          "median_change": -0.003746,
+          "ties": 0,
+          "worse": 83
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.888814,
+        "previous": 0.888906,
+        "update": {
+          "groups_improved": 12,
+          "improved": 133,
+          "median_change": 0.000495,
+          "ties": 0,
+          "worse": 51
+        }
+      },
+      "pairs": 184,
+      "pitches": 16
+    },
+    "trumpet": {
+      "bands_db": {
+        "current": 9.541064,
+        "previous": 9.918077,
+        "update": {
+          "groups_improved": 7,
+          "improved": 44,
+          "median_change": -0.375463,
+          "ties": 0,
+          "worse": 17
+        }
+      },
+      "failed": [
+        "bands",
+        "groups",
+        "change"
+      ],
+      "level_db": {
+        "current": 3.716488,
+        "previous": 3.715746,
+        "update": {
+          "groups_improved": 5,
+          "improved": 32,
+          "median_change": -0.000801,
+          "ties": 0,
+          "worse": 29
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.814676,
+        "previous": 0.81511,
+        "update": {
+          "groups_improved": 9,
+          "improved": 41,
+          "median_change": 0.000205,
+          "ties": 0,
+          "worse": 20
+        }
+      },
+      "pairs": 61,
+      "pitches": 10
+    },
+    "tuba": {
+      "bands_db": {
+        "current": 9.95119,
+        "previous": 10.063021,
+        "update": {
+          "groups_improved": 6,
+          "improved": 24,
+          "median_change": -0.741214,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 5.172864,
+        "previous": 5.175415,
+        "update": {
+          "groups_improved": 1,
+          "improved": 11,
+          "median_change": 0.00381,
+          "ties": 0,
+          "worse": 14
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.865215,
+        "previous": 0.864895,
+        "update": {
+          "groups_improved": 5,
+          "improved": 23,
+          "median_change": 0.000968,
+          "ties": 0,
+          "worse": 2
+        }
+      },
+      "pairs": 25,
+      "pitches": 6
+    },
+    "ukulele": {
+      "bands_db": {
+        "current": 9.845163,
+        "previous": 9.939357,
+        "update": {
+          "groups_improved": 5,
+          "improved": 5,
+          "median_change": -0.07798,
+          "ties": 0,
+          "worse": 5
+        }
+      },
+      "failed": [
+        "pairs",
+        "bands",
+        "groups",
+        "change"
+      ],
+      "level_db": {
+        "current": 4.086554,
+        "previous": 4.14346,
+        "update": {
+          "groups_improved": 6,
+          "improved": 6,
+          "median_change": -0.009691,
+          "ties": 0,
+          "worse": 4
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.843997,
+        "previous": 0.844045,
+        "update": {
+          "groups_improved": 7,
+          "improved": 7,
+          "median_change": 0.000556,
+          "ties": 0,
+          "worse": 3
+        }
+      },
+      "pairs": 10,
+      "pitches": 10
+    },
+    "viola": {
+      "bands_db": {
+        "current": 8.458055,
+        "previous": 8.962986,
+        "update": {
+          "groups_improved": 9,
+          "improved": 33,
+          "median_change": -0.13136,
+          "ties": 0,
+          "worse": 9
+        }
+      },
+      "failed": [
+        "bands",
+        "change"
+      ],
+      "level_db": {
+        "current": 7.49926,
+        "previous": 7.496781,
+        "update": {
+          "groups_improved": 6,
+          "improved": 23,
+          "median_change": -0.001693,
+          "ties": 0,
+          "worse": 19
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.847075,
+        "previous": 0.846552,
+        "update": {
+          "groups_improved": 5,
+          "improved": 19,
+          "median_change": -0.000124,
+          "ties": 0,
+          "worse": 23
+        }
+      },
+      "pairs": 42,
+      "pitches": 10
+    },
+    "violin": {
+      "bands_db": {
+        "current": 8.854982,
+        "previous": 8.923884,
+        "update": {
+          "groups_improved": 11,
+          "improved": 56,
+          "median_change": -0.089834,
+          "ties": 0,
+          "worse": 37
+        }
+      },
+      "failed": [
+        "bands",
+        "groups",
+        "change"
+      ],
+      "level_db": {
+        "current": 6.820664,
+        "previous": 6.864888,
+        "update": {
+          "groups_improved": 13,
+          "improved": 67,
+          "median_change": -0.007779,
+          "ties": 0,
+          "worse": 26
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.841458,
+        "previous": 0.842932,
+        "update": {
+          "groups_improved": 5,
+          "improved": 37,
+          "median_change": -0.00027,
+          "ties": 0,
+          "worse": 56
+        }
+      },
+      "pairs": 93,
+      "pitches": 16
+    },
+    "zither": {
+      "bands_db": {
+        "current": 7.222643,
+        "previous": 7.238044,
+        "update": {
+          "groups_improved": 15,
+          "improved": 47,
+          "median_change": -0.141877,
+          "ties": 0,
+          "worse": 25
+        }
+      },
+      "failed": [
+        "bands",
+        "groups",
+        "change"
+      ],
+      "level_db": {
+        "current": 4.291895,
+        "previous": 4.294776,
+        "update": {
+          "groups_improved": 10,
+          "improved": 33,
+          "median_change": 0.000884,
+          "ties": 0,
+          "worse": 39
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.851025,
+        "previous": 0.85148,
+        "update": {
+          "groups_improved": 10,
+          "improved": 28,
+          "median_change": -0.000131,
+          "ties": 0,
+          "worse": 44
+        }
+      },
+      "pairs": 72,
+      "pitches": 24
+    }
+  },
+  "folds_sha256": "30b38602523ba9b7c7b757f98e107c35b2ab64d301bdced34a30cee2db34503e",
+  "pilot": [
+    "bassoon",
+    "saxophone"
+  ],
+  "previous": "ce2be81b60acb97ae90bb04c00e8508532a0cf8a",
+  "previous_pairs_sha256": "bd794dd834255165bbd8c8c4c98d79ffcb824f1aeff318c65f25b75dc6b25124",
+  "prior_sha256": "b951137fe26e006feb26f0588c416ab8aa1668feb09850851dd380bbe5f78867",
+  "recheck": {
+    "bassoon": {
+      "bands_db": {
+        "current": 8.13073,
+        "previous": 9.466253,
+        "update": {
+          "groups_improved": 4,
+          "improved": 16,
+          "median_change": -1.26744,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 4.287269,
+        "previous": 4.418674,
+        "update": {
+          "groups_improved": 3,
+          "improved": 14,
+          "median_change": -0.123671,
+          "ties": 0,
+          "worse": 2
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.858278,
+        "previous": 0.858214,
+        "update": {
+          "groups_improved": 2,
+          "improved": 10,
+          "median_change": 0.000847,
+          "ties": 0,
+          "worse": 6
+        }
+      },
+      "pairs": 16,
+      "pitches": 4
+    },
+    "classical-guitar": {
+      "bands_db": {
+        "current": 7.827052,
+        "previous": 8.73711,
+        "update": {
+          "groups_improved": 8,
+          "improved": 8,
+          "median_change": -0.736146,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 3.301791,
+        "previous": 3.333003,
+        "update": {
+          "groups_improved": 3,
+          "improved": 3,
+          "median_change": 0.001742,
+          "ties": 0,
+          "worse": 5
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.932771,
+        "previous": 0.932392,
+        "update": {
+          "groups_improved": 5,
+          "improved": 5,
+          "median_change": 0.000882,
+          "ties": 0,
+          "worse": 3
+        }
+      },
+      "pairs": 8,
+      "pitches": 8
+    },
+    "electric-guitar": {
+      "bands_db": {
+        "current": 9.607036,
+        "previous": 10.506818,
+        "update": {
+          "groups_improved": 4,
+          "improved": 48,
+          "median_change": -0.942344,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 4.648259,
+        "previous": 4.690134,
+        "update": {
+          "groups_improved": 2,
+          "improved": 26,
+          "median_change": -0.001901,
+          "ties": 0,
+          "worse": 22
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.864745,
+        "previous": 0.863739,
+        "update": {
+          "groups_improved": 3,
+          "improved": 31,
+          "median_change": 0.000475,
+          "ties": 0,
+          "worse": 17
+        }
+      },
+      "pairs": 48,
+      "pitches": 4
+    },
+    "flute": {
+      "bands_db": {
+        "current": 8.908518,
+        "previous": 9.611727,
+        "update": {
+          "groups_improved": 2,
+          "improved": 12,
+          "median_change": -0.65909,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 3.662082,
+        "previous": 3.702046,
+        "update": {
+          "groups_improved": 1,
+          "improved": 6,
+          "median_change": 0.002708,
+          "ties": 0,
+          "worse": 7
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.913627,
+        "previous": 0.911626,
+        "update": {
+          "groups_improved": 2,
+          "improved": 11,
+          "median_change": 0.001096,
+          "ties": 0,
+          "worse": 2
+        }
+      },
+      "pairs": 13,
+      "pitches": 2
+    },
+    "horn": {
+      "bands_db": {
+        "current": 7.924178,
+        "previous": 8.478914,
+        "update": {
+          "groups_improved": 1,
+          "improved": 4,
+          "median_change": -0.554736,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 5.080048,
+        "previous": 5.13339,
+        "update": {
+          "groups_improved": 2,
+          "improved": 3,
+          "median_change": -0.005169,
+          "ties": 0,
+          "worse": 2
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.912953,
+        "previous": 0.912985,
+        "update": {
+          "groups_improved": 1,
+          "improved": 2,
+          "median_change": -3.2e-05,
+          "ties": 0,
+          "worse": 3
+        }
+      },
+      "pairs": 5,
+      "pitches": 2
+    },
+    "recorder": {
+      "bands_db": {
+        "current": 8.948304,
+        "previous": 10.085855,
+        "update": {
+          "groups_improved": 3,
+          "improved": 7,
+          "median_change": -0.970339,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 2.159477,
+        "previous": 2.127102,
+        "update": {
+          "groups_improved": 2,
+          "improved": 3,
+          "median_change": 0.001267,
+          "ties": 0,
+          "worse": 4
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.96615,
+        "previous": 0.965045,
+        "update": {
+          "groups_improved": 3,
+          "improved": 7,
+          "median_change": 0.000587,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "pairs": 7,
+      "pitches": 3
+    },
+    "saxophone": {
+      "bands_db": {
+        "current": 7.623007,
+        "previous": 8.357569,
+        "update": {
+          "groups_improved": 4,
+          "improved": 8,
+          "median_change": -0.565491,
+          "ties": 0,
+          "worse": 0
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 4.083156,
+        "previous": 4.072766,
+        "update": {
+          "groups_improved": 2,
+          "improved": 3,
+          "median_change": 0.010391,
+          "ties": 0,
+          "worse": 5
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.865559,
+        "previous": 0.864968,
+        "update": {
+          "groups_improved": 4,
+          "improved": 7,
+          "median_change": 0.000713,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "pairs": 8,
+      "pitches": 4
+    },
+    "trombone": {
+      "bands_db": {
+        "current": 6.642336,
+        "previous": 7.666583,
+        "update": {
+          "groups_improved": 3,
+          "improved": 27,
+          "median_change": -0.908227,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 3.81276,
+        "previous": 3.812006,
+        "update": {
+          "groups_improved": 3,
+          "improved": 23,
+          "median_change": -0.010823,
+          "ties": 0,
+          "worse": 5
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.897802,
+        "previous": 0.897909,
+        "update": {
+          "groups_improved": 3,
+          "improved": 19,
+          "median_change": 0.000351,
+          "ties": 0,
+          "worse": 9
+        }
+      },
+      "pairs": 28,
+      "pitches": 3
+    },
+    "tuba": {
+      "bands_db": {
+        "current": 9.175005,
+        "previous": 10.37616,
+        "update": {
+          "groups_improved": 2,
+          "improved": 8,
+          "median_change": -0.63276,
+          "ties": 0,
+          "worse": 1
+        }
+      },
+      "failed": [],
+      "level_db": {
+        "current": 6.197161,
+        "previous": 6.186747,
+        "update": {
+          "groups_improved": 0,
+          "improved": 3,
+          "median_change": 0.010414,
+          "ties": 0,
+          "worse": 6
+        }
+      },
+      "new_pitch_misses": 0,
+      "overlap": {
+        "current": 0.894049,
+        "previous": 0.894091,
+        "update": {
+          "groups_improved": 1,
+          "improved": 5,
+          "median_change": 0.000471,
+          "ties": 0,
+          "worse": 4
+        }
+      },
+      "pairs": 9,
+      "pitches": 2
+    }
+  },
+  "reserved_pairs_sha256": "550e3dd273009c38e15c08a1374e5af0826625cebbfd0e0cee6d7fbb6fe3043e",
+  "script_sha256": "69381d027b0519fe09656e11218dd77cdf3a7bb024b36130924b44a73670c20c",
+  "trial_sha256": "080028c6236fbea82812707144b4e7d19b2726016de834284ba55fe2cc631533"
+}

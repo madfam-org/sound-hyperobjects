@@ -103,11 +103,12 @@ The [reserved-set replay](evaluation/README.md) includes the matched observation
 per-instrument results, misses and cases where calibration made an error larger.
 The fifty selected designs have 2,716 playing positions. For 35 designs with
 reserved observations, median spectral error across 478 matched comparisons
-fell from 13.45 to 9.60 dB with calibration. Six xylophone comparisons
-revisit a known issue in the original player. Treat them as regression
-checks. The other 15 designs have no reserved comparison. Separate
-studies test [mallet decay](bench/mallets/README.md) and
-[air rise time](bench/observations/README.md). A further
+fell from 13.45 to 9.35 dB with calibration. The six xylophone and
+142 revised guitar and wind comparisons revisit earlier results. Treat
+them as regression checks. The other 15 designs have no reserved comparison.
+See the [grouped development tests](bench/transfer/README.md) for all
+44 fits. Separate studies test [mallet decay](bench/mallets/README.md) and
+[air rise time](bench/observations/README.md).
 [146 additional strikes](bench/strikes/README.md) test the published
 decay settings on other recordings. These numbers describe
 digital signals. No build has been checked against a physical specimen.
@@ -115,9 +116,12 @@ digital signals. No build has been checked against a physical specimen.
 Los cincuenta diseños seleccionados permiten 2.716 posiciones de ejecución.
 El [informe de evaluación](evaluation/README.md) incluye las 478 comparaciones
 de 35 diseños con muestras reservadas, los casos sin correspondencia y las
-diferencias que aumentaron tras la calibración. Seis comparaciones del
-xilófono vuelven a evaluar un problema conocido. En los otros quince
-diseños faltan tomas reservadas. Los estudios de [percusión](bench/mallets/README.md)
+diferencias que aumentaron tras la calibración. El error espectral mediano
+pasó de 13,45 a 9,35 dB. Conocíamos los resultados anteriores de las seis
+pruebas del xilófono y las 142 de guitarras e instrumentos de viento que
+volvimos a evaluar. En los otros quince diseños faltan tomas reservadas.
+La [prueba por grupos](bench/transfer/README.md) abarca los 44 ajustes.
+Los estudios de [percusión](bench/mallets/README.md)
 y [entrada de aire](bench/observations/README.md) se presentan por separado.
 En otra [prueba con 146 golpes](bench/strikes/README.md) comparamos las dos
 versiones publicadas con grabaciones ajenas al ajuste.

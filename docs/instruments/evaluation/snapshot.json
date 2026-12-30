@@ -5,7 +5,7 @@
     "player/batch.mjs": "4299b985120275a0018006e2f53f87be60124527dcb9eed481ca5a46c36fa6f6",
     "player/math.mjs": "ec1d5d3c048d1960eded28114417835f41fd6b62beb89f9c3cc8edb718827813",
     "player/motion.mjs": "0fa1725dd43707a3b60beac22b315a96523b6f359b5ba07e92d9e8592b99b840",
-    "player/noise.mjs": "3f7ebe7b2510226d5f44f5a89cf7041f5c546682ef518b2e12c20fa8fb1b4d51",
+    "player/noise.mjs": "5a17fc34c8f2bb3104e8d438c5cd30b693275b6d75fc01ec83670b2b9f639217",
     "player/perform.mjs": "a3468bab7d4bbbe95ed5c5dc6f072f1e02740cee44766e01b56c36475f0103b6",
     "player/phrasing.mjs": "39446202de42736250b30dcb237749af79625999076d18d4affc9e3ed7ac9b61",
     "player/play.mjs": "06a5c264b5217d17ffaada8f793b46992e38d50bb2d63dcce5bdc2c612a6cbd9",
@@ -83,7 +83,7 @@
     "zither": "eda9de2087ccd65f0d9b04fb0ac75f1f4ce621aa1478fbb5fc632a6fb68aa92a"
   },
   "ledger": "481d0ef9038a839df89971b5cb6701c67e6a16560e5d6b55879739c8cd8fb77e",
-  "metrics": "bd794dd834255165bbd8c8c4c98d79ffcb824f1aeff318c65f25b75dc6b25124",
+  "metrics": "550e3dd273009c38e15c08a1374e5af0826625cebbfd0e0cee6d7fbb6fe3043e",
   "reserved": 685,
   "unique_fit": 2365,
   "versions": {

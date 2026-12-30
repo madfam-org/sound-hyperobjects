@@ -13,7 +13,7 @@ jobs:
   validate:
     name: Native graph census and frequency probes
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -46,6 +46,8 @@ jobs:
           python -m bench.study
           python -m bench.mallets
           python -m bench.strikes
+          python -m bench.transfer
+          python -m bench.residual
           python -m design.audit --complete --playback sample
           python -m design.evaluate --check evaluation
           python -m design.index --check

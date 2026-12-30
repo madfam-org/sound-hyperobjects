@@ -66,13 +66,13 @@
     "bench/period.py": "8d9550f315b00da57f7d881f55cd40052b9ad1bcebcb43a7faaf5e1f67239503",
     "bench/plan.py": "c74f9a56dec9ce9212a4ac8664a54e928481e80ad01a01f4b073e5fb5fe55a76",
     "bench/session.py": "d549316cb84657a98f459f703c85e0430512b8a204444dc30ce4e5432ab38c1d",
-    "bench/strikes.py": "dd48feb079f3b69971aa719b49ec1ff156cd0cf13a81bde13881e42e7eabb177",
+    "bench/strikes.py": "e4ffd643282a65b76763223f1b120bff6812f486efd839eb20a54ef1ee802685",
     "design/compare.py": "31c743f1d45c85fd03e94e6841a050e0aa35b51ab88748665fac2092d543f13b",
     "player/audio.mjs": "35ec396fa8032e3b5a3bb1e7c26b1af28b9e2beca91965b4510c646b68892191",
     "player/batch.mjs": "4299b985120275a0018006e2f53f87be60124527dcb9eed481ca5a46c36fa6f6",
     "player/math.mjs": "ec1d5d3c048d1960eded28114417835f41fd6b62beb89f9c3cc8edb718827813",
     "player/motion.mjs": "0fa1725dd43707a3b60beac22b315a96523b6f359b5ba07e92d9e8592b99b840",
-    "player/noise.mjs": "3f7ebe7b2510226d5f44f5a89cf7041f5c546682ef518b2e12c20fa8fb1b4d51",
+    "player/noise.mjs": "5a17fc34c8f2bb3104e8d438c5cd30b693275b6d75fc01ec83670b2b9f639217",
     "player/perform.mjs": "a3468bab7d4bbbe95ed5c5dc6f072f1e02740cee44766e01b56c36475f0103b6",
     "player/phrasing.mjs": "39446202de42736250b30dcb237749af79625999076d18d4affc9e3ed7ac9b61",
     "player/play.mjs": "06a5c264b5217d17ffaada8f793b46992e38d50bb2d63dcce5bdc2c612a6cbd9",
@@ -400,8 +400,7 @@
       "total": 12
     }
   },
-  "current": "ce2be81b60acb97ae90bb04c00e8508532a0cf8a",
-  "current_player_tree_sha256": "7f90e84aca8aabf3447e71490078b7c7e8be9293062829dabc4baacefe6df6f1",
+  "current_player_tree_sha256": "78d7c73a8252740b1e756761193a2ace9f02cf4f882a1d08badbe636ffa047c3",
   "instruments": {
     "glockenspiel": {
       "disagreements": 0,
@@ -645,6 +644,8 @@
   "measurements_sha256": "2e3dcfdc5138d87c816f620ccdbc86b8bd707a74ff02729cc27ca4750e8fde4a",
   "metadata_sha256": "9a738e032546f9a2c6e3d04566928d04a65fb79b422cc9d78bb781723537bd19",
   "original_ledger_sha256": "481d0ef9038a839df89971b5cb6701c67e6a16560e5d6b55879739c8cd8fb77e",
+  "original_player_tree_sha256": "7f90e84aca8aabf3447e71490078b7c7e8be9293062829dabc4baacefe6df6f1",
+  "original_release": "ce2be81b60acb97ae90bb04c00e8508532a0cf8a",
   "plan_sha256": "346629a1972335d9082a3b449f43aaeb2541928e8a69da0df0be082089f0a77e",
   "previous": "7da66de750e0444b64b50a3b1108647abb55ac7f",
   "previous_player_sha256": "1a39e080442b43d0857ae02ed0a8f691168e0f0f7c4db5754d4cfd858787aa08",
