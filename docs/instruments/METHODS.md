@@ -137,6 +137,16 @@ steady comparison. Set `calibration: 0` for the underlying mechanical model.
 The response of a musical family can vary much more than a fit on this
 library suggests.
 
+For a [calibrated bar](bench/mallets/README.md), let `p` be the tuned
+playing frequency, `f` the band centre and `a` the mallet attack time.
+Write `x = clamp(log2(f/p) − 0.5, 0, 1)` and
+`b = 0.1 + 0.9 (1 − cos(π x)) / 2`. Multiply the extra fitted noise
+amplitude by `b + (1 − b) exp(−t / (9 a))`. At contact the multiplier
+is one. Below √2 times the playing frequency it approaches 0.1.
+Above 2√2 times the playing frequency it remains one. This empirical
+correction only affects the added noise contribution. The solved wave
+levels, geometry, intrinsic texture and motion use their original rules.
+
 The [comparison](design/compare.py) renders a preselected control with and
 without calibration. It omits unavailable pitches explicitly. It compares
 relative level, frequency distribution and onset through 740 ms. A blind

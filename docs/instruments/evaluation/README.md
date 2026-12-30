@@ -1,19 +1,35 @@
-# Isolated gestures on the reserved set
+# Replaying isolated gestures on the reserved set
 
 [All pairs](pairs.csv) · [Coverage and distributions](summary.json) · [Program fingerprints](snapshot.json) · [Method](../METHODS.md) · [Recording ledger](../references/README.md)
 
-The physical models and their calibration were frozen before this run.
-The paired experiment changes one input, the strength of the fitted
-response. Both settings use the same graph, geometry, playing instruction,
-random seed and stereo player. The player receives no recording.
+The [first run](https://github.com/madfam-org/sound-hyperobjects/tree/a1231129f0fd4460326e57551295d2ba4cad3a0b/docs/instruments/evaluation)
+tested pitches and hits omitted from calibration. The
+[air control release](https://github.com/madfam-org/sound-hyperobjects/tree/7da66de750e0444b64b50a3b1108647abb55ac7f/docs/instruments/evaluation)
+reproduced those results exactly at the default setting. The original
+pairs, summaries and player versions are available at both links.
 
-After the [initial run](https://github.com/madfam-org/sound-hyperobjects/blob/a1231129f0fd4460326e57551295d2ba4cad3a0b/docs/instruments/evaluation/snapshot.json),
-we repeated all 685 observations with the optional air rise at zero.
-The pairs and summary reproduced byte for byte. Only the player and CLI
-fingerprints changed. [Additional single notes](../bench/observations/README.md)
-and their exploratory gestures stay outside this set.
+The table below uses the current player. One setting changes between
+members of each pair, the strength of the fitted response. Geometry,
+control, graph, seed and stereo renderer stay fixed. No recording
+enters the player. The [air study](../bench/observations/README.md) and
+[pitch omissions](../bench/mallets/README.md) stay separate.
 
-## What changed
+## What changed in the player
+
+The first run revealed a problem in the noise after a mallet strike.
+The [revised decay](../METHODS.md) changes 24 calibrated renders.
+The other 1,121 rows, including every uncalibrated render, are identical.
+These 24 are **regression checks**. They were excluded from parameter
+fitting, but seeing their earlier results informed the investigation.
+Use a fresh collection to evaluate generalisation.
+
+Across these same 24 gestures, median band error fell from 11.40 to
+9.62 dB and improved in 22 cases. Spectral overlap rose from 0.935 to
+0.938. Median level error rose from 4.394 to 4.399 dB. These three
+comparisons are between player versions with calibration enabled.
+The following tables compare calibration off and on within this version.
+
+## Effect of calibration
 
 Across **35 of the 50 selected instruments**, 478 matched comparisons
 covered 471 distinct observations. The other 15 instruments have no
@@ -24,9 +40,9 @@ microphone can give a different result.
 
 | Population | Matched pairs | Spectral error, dB ↓ | Level envelope error, dB ↓ | Spectral overlap ↑ |
 |---|---:|---:|---:|---:|
-| Top 50, all evaluated cases | 478 | 13.45 → 9.64 | 8.15 → 4.64 | 0.708 → 0.842 |
-| Full collection, including 12 additional designs | 547 | 13.36 → 9.58 | 8.24 → 4.67 | 0.712 → 0.845 |
-| Same instrument type, full collection | 441 | 12.89 → 9.65 | 8.00 → 4.38 | 0.737 → 0.866 |
+| Top 50, all evaluated cases | 478 | 13.45 → 9.60 | 8.15 → 4.64 | 0.708 → 0.842 |
+| Full collection, including 12 additional designs | 547 | 13.36 → 9.54 | 8.24 → 4.67 | 0.712 → 0.845 |
+| Same instrument type, full collection | 441 | 12.89 → 9.55 | 8.00 → 4.38 | 0.737 → 0.866 |
 
 Each cell compares medians before and after calibration. The underlying
 rows each count once. A model with more recordings contributes more rows.
@@ -46,23 +62,22 @@ played alone and as a kit component. The rows include 441 same-type,
 90 kit-component and 16 related-instrument comparisons. The banjo uses
 a ganjo reference. We keep this distinction in the table.
 
-**Pitch.** The blind estimate against the requested note has a median
-absolute error of 1.12 cents on 340 pitched top-50 gestures. It misses by
-more than 50 cents in six cases, all xylophone G5. Across the full set the
-median is 1.01 cents and ten of 409 estimates exceed 50 cents. The four
-additional cases involve cello and double bass. A second check finds the
-strongest peak within one semitone of the expected frequency. All 409 such
-peaks were within 50 cents. They include the dominant peaks of the six
-xylophone cases, where the blind estimator selected a subharmonic.
-This guided test cannot establish the perceived fundamental. Both checks
-remain in the data. Event labels have no requested pitch and are excluded
-from pitch statistics.
+**Pitch.** The spectral estimator runs without a pitch label. Its median
+absolute error on 340 pitched top-50 gestures is 1.04 cents. None exceed
+50 cents on this replay. Over the full set the median is 0.98 cents and
+four of 409 estimates exceed 50 cents, on cello and double bass.
+The six earlier disagreements on xylophone G5 disappear. Even in the
+previous version the strongest line was near G5. Other lines had led
+the estimator towards a subharmonic. The second, guided check finds
+the strongest peak within a semitone of the expected frequency. All
+409 peaks fell within 50 cents. Neither test can establish the perceived
+pitch. Events without a requested note stay outside these statistics.
 
-**Timbre.** The median band error rose on marimba and xylophone,
-even as the strongest frequencies matched closely. Tabla had the lowest
-median calibrated overlap (0.46). Results with few observations have
-especially limited scope. Preserve these as regression cases and reserve
-a fresh independent set before using them for tuning.
+**Timbre.** Xylophone still has higher median band error after calibration
+than with mechanics alone, despite better overlap and envelope agreement.
+The marimba now improves on that metric. Tabla has the lowest median
+calibrated overlap (0.46). Small groups and repeated takes of one pitch
+have especially limited scope.
 
 ## By model
 
@@ -99,7 +114,7 @@ response. Follow its name for the source relationship and geometry.
 | 25 | [Tuba](../../../tuba/docs/README.md) | direct | 9 | 0 | 16.80 → 10.38 | 9.09 → 6.19 | 0.75 → 0.89 | 0/9 |
 | 26 | [Harmonica](../../../harmonica/docs/README.md) | direct | 8 | 2 | 11.70 → 9.94 | 16.03 → 6.76 | 0.75 → 0.77 | 0/8 |
 | 27 | [Sitar](../../../sitar/docs/README.md) | direct | 4 | 1 | 12.85 → 6.89 | 2.41 → 1.62 | 0.65 → 0.91 | 0/4 |
-| 28 | [Xylophone](../../../xylophone/docs/README.md) | direct | 6 | 6 | 9.08 → 12.18 | 13.91 → 4.39 | 0.92 → 0.92 | 6/6 |
+| 28 | [Xylophone](../../../xylophone/docs/README.md) | direct | 6 | 6 | 9.08 → 9.34 | 13.91 → 4.40 | 0.92 → 0.93 | 0/6 |
 | 29 | [Recorder](../../../recorder/docs/README.md) | direct | 7 | 3 | 14.51 → 10.09 | 2.95 → 2.13 | 0.92 → 0.96 | 0/7 |
 | 30 | [Seven-string lyre](../../../lyre/docs/README.md) | direct | 0 | 28 | — | — | — | — |
 | 31 | [Jaw harp](../../../jaw-harp/docs/README.md) | direct | 10 | 0 | 27.07 → 17.88 | 16.07 → 17.72 | 0.09 → 0.62 | — |
@@ -128,11 +143,11 @@ response. Follow its name for the source relationship and geometry.
 | + | [Charango](../../../charango/docs/README.md) | — | 0 | 0 | — | — | — | — |
 | + | [Double bass](../../../double-bass/docs/README.md) | direct | 18 | 0 | 13.68 → 7.56 | 7.02 → 5.51 | 0.74 → 0.86 | 3/18 |
 | + | [Euphonium](../../../euphonium/docs/README.md) | — | 0 | 0 | — | — | — | — |
-| + | [Glockenspiel](../../../glockenspiel/docs/README.md) | direct | 3 | 0 | 12.18 → 11.33 | 5.64 → 4.65 | 0.66 → 0.87 | 0/3 |
-| + | [Marimba](../../../marimba/docs/README.md) | direct | 6 | 0 | 11.16 → 11.57 | 12.30 → 6.27 | 0.95 → 0.95 | 0/6 |
+| + | [Glockenspiel](../../../glockenspiel/docs/README.md) | direct | 3 | 0 | 12.18 → 9.56 | 5.64 → 4.65 | 0.66 → 0.86 | 0/3 |
+| + | [Marimba](../../../marimba/docs/README.md) | direct | 6 | 0 | 11.16 → 10.51 | 12.30 → 6.29 | 0.95 → 0.95 | 0/6 |
 | + | [Pan flute](../../../pan-flute/docs/README.md) | — | 0 | 0 | — | — | — | — |
 | + | [Ukulele](../../../ukulele/docs/README.md) | direct | 3 | 0 | 9.48 → 6.98 | 2.98 → 2.21 | 0.88 → 0.93 | 0/3 |
-| + | [Vibraphone](../../../vibraphone/docs/README.md) | direct | 9 | 0 | 10.33 → 8.87 | 10.48 → 3.26 | 0.96 → 0.97 | 0/9 |
+| + | [Vibraphone](../../../vibraphone/docs/README.md) | direct | 9 | 0 | 10.33 → 8.50 | 10.48 → 3.27 | 0.96 → 0.97 | 0/9 |
 | + | [Viola](../../../viola/docs/README.md) | direct | 12 | 0 | 12.84 → 9.47 | 12.04 → 8.18 | 0.74 → 0.84 | 0/12 |
 
 ## Protocol

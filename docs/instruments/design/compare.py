@@ -24,9 +24,10 @@ PLAYER = Path(__file__).resolve().parents[1] / "player" / "batch.mjs"
 
 
 @contextmanager
-def player():
+def player(*, batch=PLAYER):
+    """Start the current player or the checked baseline for a paired replay."""
     with subprocess.Popen(
-        ["node", str(PLAYER)], stdin=subprocess.PIPE, stdout=subprocess.PIPE
+        ["node", str(batch)], stdin=subprocess.PIPE, stdout=subprocess.PIPE
     ) as child:
 
         def send(data):

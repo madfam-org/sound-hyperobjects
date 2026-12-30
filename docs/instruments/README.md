@@ -99,20 +99,25 @@ const earlier = at((sample - 1) / voice.c.rate)
 
 ## What the comparisons tell us
 
-The [held-out report](evaluation/README.md) includes the matched observations,
+The [reserved-set replay](evaluation/README.md) includes the matched observations,
 per-instrument results, misses and cases where calibration made an error larger.
 The fifty selected designs have 2,716 playing positions. For 35 designs with
 reserved observations, median spectral error across 478 matched comparisons
-fell from 13.45 to 9.64 dB. The other 15 have no reserved comparison in this
-release. These are digital signal comparisons. No build has been checked
-against measurements of an individual instrument.
+fell from 13.45 to 9.60 dB with calibration. Six xylophone comparisons
+revisit a known issue in the original player. Treat them as regression
+checks. The other 15 designs have no reserved comparison. Separate
+studies test [mallet decay](bench/mallets/README.md) and
+[air rise time](bench/observations/README.md). These numbers describe
+digital signals. No build has been checked against a physical specimen.
 
 Los cincuenta diseños seleccionados permiten 2.716 posiciones de ejecución.
 El [informe de evaluación](evaluation/README.md) incluye las 478 comparaciones
 de 35 diseños con muestras reservadas, los casos sin correspondencia y las
-diferencias que aumentaron tras la calibración. Los otros quince diseños
-aún no cuentan con una comparación independiente. Falta contrastar los
-modelos con mediciones de instrumentos físicos concretos.
+diferencias que aumentaron tras la calibración. Seis comparaciones del
+xilófono vuelven a evaluar un problema conocido. En los otros quince
+diseños faltan tomas reservadas. Los estudios de [percusión](bench/mallets/README.md)
+y [entrada de aire](bench/observations/README.md) se presentan por separado.
+Falta contrastar los modelos con mediciones de instrumentos físicos concretos.
 
 ## Inspect the source
 

@@ -124,6 +124,23 @@ class Signal(unittest.TestCase):
         self.assertEqual(sent[0], sent[1])
 
 
+class WindLinks(unittest.TestCase):
+    def test_plan_links_keep_exact_browser_timings(self):
+        def first(ms):
+            _, rows = plan.schedule(["pan-flute"], [0], [68], 1, ms)
+            return rows[0]
+
+        immediate = first(0)
+        timed = first(400)
+        self.assertTrue(timed["lab"].endswith("?port=0&air=400#pan-flute"))
+        self.assertTrue(timed["practice"].endswith("port=0&view=inspect&air=400"))
+        finer = first(401)
+        self.assertEqual(finer["air_rise_ms"], 401)
+        self.assertEqual(finer["lab"], immediate["lab"])
+        self.assertEqual(finer["practice"], immediate["practice"])
+        self.assertEqual(timed["studio"], immediate["studio"])
+
+
 class Sessions(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
