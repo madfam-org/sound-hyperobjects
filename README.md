@@ -1,9 +1,11 @@
 # Sound hyperobjects
 
-Explore **1,159 native graphs** for instruments, nature, human voices and animals.
+Explore **1,160 native graphs** for instruments, nature, human voices and animals.
 Open the [Vibes lab](https://vibes-lab.madfam.io/) to hear a short synthesis,
 inspect the node graph and change its reference frequency. Every cartridge has
 an English and Spanish name, an explanation of its origin and a listening comparison.
+
+The original collection below also has a separate [instrument section](#play-a-physical-instrument) for geometry-driven synthesis.
 
 | Family | Hand-authored | From CC0 recordings | Browse |
 | --- | ---: | ---: | --- |
@@ -44,6 +46,20 @@ The result is a simulated mono or stereo 24-bit WAV at 44,100 Hz. The
 [fit and replay guide](docs/importer/README.md) explains which information
 is retained. The 32 authored studies below have no recording to reconstruct.
 Use Vibes to play them or inspect their modal response.
+
+<!-- physical:start -->
+## Play a physical instrument
+
+The first instrument provides **120 gestures**. It belongs to the [selection of 50](docs/instruments/selection/README.md).
+A dash marks a companion model. The last column gives the source of the
+optional calibration and its number of observations. All builds are unmeasured.
+The [player guide](docs/instruments/README.md) explains how to play each contact,
+see its motion and compare the spectrum with and without calibration.
+
+| Rank | Instrument · Instrumento | Gestures | Calibration |
+| ---: | --- | ---: | --- |
+| 1 | [Classical guitar · Guitarra clásica](classical-guitar/docs/README.md) | 120 | Same instrument type (38) |
+<!-- physical:end -->
 
 ## Browse the collection
 
@@ -105,8 +121,10 @@ These are the original 32 hand-authored studies. Try the three vowels at
 ## Inspect a study without a twin
 
 The `excite` node takes a frequency directly. All 1,127 recording-based studies
-and 29 hand-authored studies have the role `probe`. They stay out of instrument
-banks. With the sound-enabled specification installed,
+and 29 hand-authored studies have the role `probe`. Each physical graph also
+exposes a compact probe of one gesture. The performance graph is needed for
+the full instrument. These probes stay out of the three-voice guitar bank.
+With the sound-enabled specification installed,
 run this from the repository root.
 
 ```python
