@@ -23,7 +23,10 @@ from .plan import digest, encode, external, instrument, table, versions
 HOME = Path(__file__).parent / "strikes"
 RELEASE = "ce2be81b60acb97ae90bb04c00e8508532a0cf8a"
 SELECTION = "6bc037e4ef1fafecfd344023c521a3b9d0075d91cfa183c43c2f0872ebe9fa3b"
-PLAYER_TREE = "7f90e84aca8aabf3447e71490078b7c7e8be9293062829dabc4baacefe6df6f1"
+# Only an exact reproduction of the published table is a replay of this test.
+MEASUREMENTS = "2e3dcfdc5138d87c816f620ccdbc86b8bd707a74ff02729cc27ca4750e8fde4a"
+PLAYER_TREE = "78d7c73a8252740b1e756761193a2ace9f02cf4f882a1d08badbe636ffa047c3"
+ORIGINAL_TREE = "7f90e84aca8aabf3447e71490078b7c7e8be9293062829dabc4baacefe6df6f1"
 PROTOCOL = "346629a1972335d9082a3b449f43aaeb2541928e8a69da0df0be082089f0a77e"
 GROUPS = {
     "atonia": ("vibraphone", 37),
@@ -152,7 +155,9 @@ def fingerprints():
     """Verify the whole player before preparing either end of a comparison."""
     code = versions()
     tree = {k: v for k, v in code.items() if k.startswith("player/")}
-    require(digest(encode(tree)) == PLAYER_TREE, f"Use the player from {RELEASE}")
+    require(
+        digest(encode(tree)) == PLAYER_TREE, "Use the player shipped with this replay"
+    )
     for source in ("bench/strikes.py", "bench/mallets.py", "references/clip.py"):
         code[source] = digest((HOME.parents[1] / source).read_bytes())
     return code
@@ -436,6 +441,10 @@ def snapshot(rows, raw):
                     all(bool(r[f"{p}_{window}_{key}"]) == used for p in PLAYERS),
                     "Partial or unexpected comparison",
                 )
+    require(
+        digest(raw) == MEASUREMENTS,
+        "Unexpected strike results against the locked table",
+    )
     return {
         "selection_sha256": SELECTION,
         "plan_sha256": PROTOCOL,
@@ -443,7 +452,8 @@ def snapshot(rows, raw):
         "measurements_sha256": digest(raw),
         "previous": mallets.BASE,
         "previous_player_sha256": mallets.BASE_SHA256,
-        "current": RELEASE,
+        "original_release": RELEASE,
+        "original_player_tree_sha256": ORIGINAL_TREE,
         "original_ledger_sha256": catalog.LOCK,
         "separate_study_sha256": study.LEDGER,
         "code": fingerprints(),

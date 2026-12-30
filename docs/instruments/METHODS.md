@@ -147,6 +147,18 @@ Above 2√2 times the playing frequency it remains one. This empirical
 correction only affects the added noise contribution. The solved wave
 levels, geometry, intrinsic texture and motion use their original rules.
 
+For [nine pitched models](bench/transfer/README.md), the fit adds less
+noise once the contact settles. Let `c` be the interpolated ratio of
+estimated harmonic RMS to total RMS, bounded to [0, 1]. Local peak offsets
+reduce the weights of uncertain partials. Let `t` be elapsed seconds and
+`u = exp(−t / 0.023)`. The fitted residual amplitude gets the additional
+factor `u + (1 − u) √(1 − c²)`. This leaves the initial contact at full
+strength. A predominantly harmonic response adds little broadband energy
+to a sustained note. The native jet, scrape, hammer and string excitation,
+phase, modal amplitudes and geometry keep their previous equations.
+The time constant is empirical. The comparison includes the controls and
+pitches where the earlier player did better.
+
 The [comparison](design/compare.py) renders a preselected control with and
 without calibration. It omits unavailable pitches explicitly. It compares
 relative level, frequency distribution and onset through 740 ms. A blind

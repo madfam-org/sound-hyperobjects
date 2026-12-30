@@ -57,7 +57,8 @@ The [player guide](docs/instruments/README.md) explains how to play each contact
 see its motion and compare the spectrum with and without calibration.
 Read the [reserved-set replay](docs/instruments/evaluation/README.md)
 for the coverage, errors and limitations of each instrument.
-Explore [mallet decay](docs/instruments/bench/mallets/README.md),
+Examine [pitch and take omissions](docs/instruments/bench/transfer/README.md),
+[mallet decay](docs/instruments/bench/mallets/README.md),
 [air rise time](docs/instruments/bench/observations/README.md) and
 [a separate test on 146 new strikes](docs/instruments/bench/strikes/README.md).
 

@@ -344,3 +344,66 @@ test("a tuned bar rings in the same modes with or without diffuse sound", () => 
 	}
 	assert.equal(start, note.c.frames);
 });
+
+test("coherence scales the fitted residual only after the initial contact", () => {
+	function residual(slug, t, coherent = 0.8) {
+		const bands = noiseBands([1700], 48000, 20000, 1, 42);
+		populate(
+			bands,
+			t,
+			0,
+			{
+				level: 1,
+				target: { band: [0.02], coherent, contour: 1 },
+				bands: [0],
+			},
+			{
+				kind: "wire",
+				system: { hz: 400, motion: {} },
+				contact: 0.2,
+				c: { ratio: 1, hardness: 0.5, velocity: 0.7, texture: 1, limit: 20000 },
+				net: { origin: { slug }, actuator: { texture: 0 } },
+				fit: { event: false, amount: 1 },
+			},
+			0.002,
+		);
+		return bands[0].levels[0];
+	}
+	for (const slug of [
+		"bassoon",
+		"classical-guitar",
+		"electric-guitar",
+		"flute",
+		"horn",
+		"recorder",
+		"saxophone",
+		"trombone",
+		"tuba",
+	]) {
+		assert.equal(residual(slug, 0), residual("clarinet", 0));
+		assert.equal(residual(slug, 0.5, 0), residual("piano", 0.5, 0));
+		for (const t of [0.004, 0.023, 0.13, 0.5]) {
+			const reference = residual("oboe", t);
+			const ratio = residual(slug, t) / reference;
+			assert.ok(Math.abs(ratio - (0.6 + 0.4 * Math.exp(-t / 0.023))) < 1e-7);
+			assert.equal(residual("bagpipe", t), reference);
+		}
+	}
+});
+
+test("a calibrated pluck keeps the same modal motion and uncalibrated sound", () => {
+	const controls = { seconds: 0.36, velocity: 0.68, seed: 19 };
+	const source = structuredClone(program);
+	// Use the same geometry and fit with an unlisted origin as a control.
+	source.instrument.origin.slug = "control";
+	const pair = (extra) =>
+		[program, source].map((p) => prepare(p, 21, { ...controls, ...extra }));
+	const [now, before] = pair({});
+	assert.deepEqual(now.waves, before.waves);
+	assert.deepEqual(observer(now)(0.18), observer(before)(0.18));
+	assert.ok(diff(render(now)[0], render(before)[0]) > 1e-6);
+	for (const extra of [{ texture: 0 }, { calibration: 0 }]) {
+		const [a, b] = pair(extra);
+		assert.deepEqual(render(a), render(b));
+	}
+});
