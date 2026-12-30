@@ -1,0 +1,384 @@
+{
+  "libraries": {
+    "FSD50K": {
+      "count": 32,
+      "credits": [
+        "Ninad_P",
+        "Sojan",
+        "connersaw8",
+        "dADDoiT",
+        "mmiron",
+        "subodh3012"
+      ],
+      "evidence": [
+        {
+          "sha256": "9a738e032546f9a2c6e3d04566928d04a65fb79b422cc9d78bb781723537bd19",
+          "url": "https://zenodo.org/api/records/4060432/files/FSD50K.metadata.zip/content"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "metadata_licence": "CC-BY-4.0",
+      "notice": "../../../NOTICE.md",
+      "revision": "4060432",
+      "url": "https://zenodo.org/records/4060432"
+    },
+    "FreePats/bagpipe": {
+      "count": 26,
+      "credits": [
+        "Gilles Sadowski"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE.txt",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "url": "https://github.com/freepats/bagpipe/blob/496f2f6e82f226d650e270c0f0ad5febbebec249/LICENSE.txt"
+        },
+        {
+          "member": "README.txt",
+          "sha256": "c2f97afd45331aee70f120746aa4c0c0e017b03731a0e8196c60c53cddd317dc",
+          "url": "https://github.com/freepats/bagpipe/blob/496f2f6e82f226d650e270c0f0ad5febbebec249/README.txt"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "496f2f6e82f226d650e270c0f0ad5febbebec249",
+      "url": "https://github.com/freepats/bagpipe/tree/496f2f6e82f226d650e270c0f0ad5febbebec249"
+    },
+    "FreePats/button-accordion-HN": {
+      "count": 17,
+      "credits": [
+        "Jeff Stauffer, FreePats"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE.txt",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "url": "https://github.com/freepats/button-accordion-HN/blob/d70d16456fd99305d1c24c612b205ab38846eb0f/LICENSE.txt"
+        },
+        {
+          "member": "README.txt",
+          "sha256": "e1c60cd66b0d6167eb29f581b43a141fd39dd6abe90e68b69fed7fd625e66957",
+          "url": "https://github.com/freepats/button-accordion-HN/blob/d70d16456fd99305d1c24c612b205ab38846eb0f/README.txt"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "d70d16456fd99305d1c24c612b205ab38846eb0f",
+      "url": "https://github.com/freepats/button-accordion-HN/tree/d70d16456fd99305d1c24c612b205ab38846eb0f"
+    },
+    "FreePats/electric-bass-YR": {
+      "count": 25,
+      "credits": [
+        "Andrea Biasior"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE.txt",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "url": "https://github.com/freepats/electric-bass-YR/blob/8dcb7ea9116f417273ef8c030d15e7b3aa654301/LICENSE.txt"
+        },
+        {
+          "member": "README.txt",
+          "sha256": "5a5cba6c7c44bdebd3ca195e4e3077c477bbfbee7947a6a37da52b2249649c2f",
+          "url": "https://github.com/freepats/electric-bass-YR/blob/8dcb7ea9116f417273ef8c030d15e7b3aa654301/README.txt"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "8dcb7ea9116f417273ef8c030d15e7b3aa654301",
+      "url": "https://github.com/freepats/electric-bass-YR/tree/8dcb7ea9116f417273ef8c030d15e7b3aa654301"
+    },
+    "FreePats/electric-guitar-FSBS-clean": {
+      "count": 122,
+      "credits": [
+        "FreePats project"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE.txt",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "url": "https://github.com/freepats/electric-guitar-FSBS-clean/blob/192cf0d9bf2c4ba6ead8e3524ba3f78818e4fe91/LICENSE.txt"
+        },
+        {
+          "member": "README.txt",
+          "sha256": "9d0f723bf48f9e0aae245360aed45eb4328f3f881cd6f34afe4eeabf66f09e43",
+          "url": "https://github.com/freepats/electric-guitar-FSBS-clean/blob/192cf0d9bf2c4ba6ead8e3524ba3f78818e4fe91/README.txt"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "192cf0d9bf2c4ba6ead8e3524ba3f78818e4fe91",
+      "url": "https://github.com/freepats/electric-guitar-FSBS-clean/tree/192cf0d9bf2c4ba6ead8e3524ba3f78818e4fe91"
+    },
+    "FreePats/electric-guitar-FSBS-direct": {
+      "count": 122,
+      "credits": [
+        "FreePats project"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE.txt",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "url": "https://github.com/freepats/electric-guitar-FSBS-direct/blob/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/LICENSE.txt"
+        },
+        {
+          "member": "README.txt",
+          "sha256": "21f6df0420418df89b7c8824b52ee62e65554e9e7561d99fef3c2a5b48e3230d",
+          "url": "https://github.com/freepats/electric-guitar-FSBS-direct/blob/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/README.txt"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3",
+      "url": "https://github.com/freepats/electric-guitar-FSBS-direct/tree/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3"
+    },
+    "FreePats/jaw-harp": {
+      "count": 48,
+      "credits": [
+        "Eugene Vlaskin, Michail Chayka and N.K. Chayka, prepared by Roberto for FreePats"
+      ],
+      "evidence": [
+        {
+          "member": "JawHarp-SFZ-20200606/readme.txt",
+          "sha256": "a9ce1feca04477b9e2c51ed9e22cf251758604a63f04f65a12cb1556875394d5",
+          "url": "https://freepats.zenvoid.org/Ethnic/JawHarp/JawHarp-SFZ-20200606.tar.bz2"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "8f635c9bf279774cd34dd5a336b63a6e652015f3514253f7be53467d67e5b90c",
+      "url": "https://freepats.zenvoid.org/Ethnic/JawHarp/JawHarp-SFZ-20200606.tar.bz2"
+    },
+    "FreePats/ocarina1": {
+      "count": 13,
+      "credits": [
+        "Xavimart, Gonzalo and Roberto for FreePats"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE.txt",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "url": "https://github.com/freepats/ocarina1/blob/241bdfde388624d9ea598ac183c3e50071c89924/LICENSE.txt"
+        },
+        {
+          "member": "README.txt",
+          "sha256": "9c7a08d62f8a65dccaa933371876b5391ee1d13428f422050c97b8437ff874fe",
+          "url": "https://github.com/freepats/ocarina1/blob/241bdfde388624d9ea598ac183c3e50071c89924/README.txt"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "241bdfde388624d9ea598ac183c3e50071c89924",
+      "url": "https://github.com/freepats/ocarina1/tree/241bdfde388624d9ea598ac183c3e50071c89924"
+    },
+    "FreePats/spanish-classical-guitar": {
+      "count": 48,
+      "credits": [
+        "Roberto for FreePats"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "url": "https://github.com/freepats/spanish-classical-guitar/blob/6f4eb1b092acc88f5448cea1a0001bd07b971af8/LICENSE"
+        },
+        {
+          "member": "README.md",
+          "sha256": "441fd174c3cf718bdd6e00f9bc8e19ee16b69aebb551450bd8bdef378b746e94",
+          "url": "https://github.com/freepats/spanish-classical-guitar/blob/6f4eb1b092acc88f5448cea1a0001bd07b971af8/README.md"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "6f4eb1b092acc88f5448cea1a0001bd07b971af8",
+      "url": "https://github.com/freepats/spanish-classical-guitar/tree/6f4eb1b092acc88f5448cea1a0001bd07b971af8"
+    },
+    "FreePats/ukulele1": {
+      "count": 13,
+      "credits": [
+        "Mateusz Dąbrowski"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE.txt",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "url": "https://github.com/freepats/ukulele1/blob/86d345f6f7b79a106ace98eca0da19b087786dba/LICENSE.txt"
+        },
+        {
+          "member": "README.txt",
+          "sha256": "5f3286dee9c8d0dc2dd943298f5f85b0a1feff5d37dc7192b992724509ece2d4",
+          "url": "https://github.com/freepats/ukulele1/blob/86d345f6f7b79a106ace98eca0da19b087786dba/README.txt"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "86d345f6f7b79a106ace98eca0da19b087786dba",
+      "url": "https://github.com/freepats/ukulele1/tree/86d345f6f7b79a106ace98eca0da19b087786dba"
+    },
+    "FreePats/world-percussion": {
+      "count": 163,
+      "credits": [
+        "Xavimart, Gonzalo and Roberto for FreePats"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE.txt",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "url": "https://github.com/freepats/world-percussion/blob/e54eb2912a0d6d4444ab205d52f778e27da0fc96/LICENSE.txt"
+        },
+        {
+          "member": "README.txt",
+          "sha256": "b24e433686aa99d3960c2608780c446e53bd6353cd4e6d3daf2c318922922151",
+          "url": "https://github.com/freepats/world-percussion/blob/e54eb2912a0d6d4444ab205d52f778e27da0fc96/README.txt"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "e54eb2912a0d6d4444ab205d52f778e27da0fc96",
+      "url": "https://github.com/freepats/world-percussion/tree/e54eb2912a0d6d4444ab205d52f778e27da0fc96"
+    },
+    "Kanun": {
+      "count": 18,
+      "credits": [
+        "barisbozkurt, slices by joetessy"
+      ],
+      "evidence": [
+        {
+          "member": "public/samples/qanun/NOTICE.md",
+          "sha256": "02778b7f1ad1da996bfcaf1ed796f195a4f9464f1d2e6ab5f296e8d5f4cbed73",
+          "url": "https://github.com/joetessy/qanun/blob/781775a018735ba9e7f83f9d84d8ef326bcbc5f2/public/samples/qanun/NOTICE.md"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "original": "https://freesound.org/people/barisbozkurt/sounds/211133/",
+      "revision": "781775a018735ba9e7f83f9d84d8ef326bcbc5f2",
+      "scope": "kanun_moderate_Chromatic_moreIsolated · single notes, MP3 to AAC",
+      "url": "https://github.com/joetessy/qanun/tree/781775a018735ba9e7f83f9d84d8ef326bcbc5f2"
+    },
+    "SFZ/Discord-SFZ-GM-Bank": {
+      "count": 26,
+      "credits": [
+        "Dr. Narayan Bhagawan Raikar"
+      ],
+      "evidence": [
+        {
+          "member": "Discord GM/Melodic/105-Sitar/readme.md",
+          "sha256": "e8c33e9354e5ff750bdd2b8808ffd3742a3aac85cff8d6c3c5f79576af818769",
+          "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/105-Sitar/readme.md"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "7a9c478fe331f94f246d33332f0adedb25bbbe27",
+      "scope": "Discord GM/Melodic/105-Sitar/StrNN.flac only",
+      "url": "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/tree/7a9c478fe331f94f246d33332f0adedb25bbbe27"
+    },
+    "SFZ/cithara-barbarica": {
+      "count": 140,
+      "credits": [
+        "Karoryfer Samples"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "url": "https://github.com/sfzinstruments/cithara-barbarica/blob/a47c10dc4a26538a8a56d31d3436488138292ca2/LICENSE"
+        },
+        {
+          "member": "readme.txt",
+          "sha256": "4077c34ae95e8ff99af3d32e786876e4ae68654ddb949f8a2c9578e5501a85b9",
+          "url": "https://github.com/sfzinstruments/cithara-barbarica/blob/a47c10dc4a26538a8a56d31d3436488138292ca2/readme.txt"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "a47c10dc4a26538a8a56d31d3436488138292ca2",
+      "url": "https://github.com/sfzinstruments/cithara-barbarica/tree/a47c10dc4a26538a8a56d31d3436488138292ca2"
+    },
+    "SFZ/ganjo": {
+      "count": 61,
+      "credits": [
+        "itsclipping"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE.md",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "url": "https://github.com/sfzinstruments/ganjo/blob/ccff5cd5cd3b513873a48994c07724d9d3c39e1c/LICENSE.md"
+        },
+        {
+          "member": "README.md",
+          "sha256": "d62ac7d28ca7db3613902c4ba641133826dcfa0ec947a5347b2c5839fd3daf34",
+          "url": "https://github.com/sfzinstruments/ganjo/blob/ccff5cd5cd3b513873a48994c07724d9d3c39e1c/README.md"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "ccff5cd5cd3b513873a48994c07724d9d3c39e1c",
+      "url": "https://github.com/sfzinstruments/ganjo/tree/ccff5cd5cd3b513873a48994c07724d9d3c39e1c"
+    },
+    "SFZ/hungarian_zither": {
+      "count": 90,
+      "credits": [
+        "Hungarian zither contributors, sfzinstruments"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "url": "https://github.com/sfzinstruments/hungarian_zither/blob/973d9445ba890661a4f4cd8e417d36134fb5f337/LICENSE"
+        },
+        {
+          "member": "README.md",
+          "sha256": "3b901aa0c6c451d5a8c072afef60bfeb977f3a1883734c56f572a813814c168f",
+          "url": "https://github.com/sfzinstruments/hungarian_zither/blob/973d9445ba890661a4f4cd8e417d36134fb5f337/README.md"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "973d9445ba890661a4f4cd8e417d36134fb5f337",
+      "url": "https://github.com/sfzinstruments/hungarian_zither/tree/973d9445ba890661a4f4cd8e417d36134fb5f337"
+    },
+    "SFZ/virtuosity_drums": {
+      "count": 340,
+      "credits": [
+        "Austin McMahon, recorded by Versilian Studios"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/LICENSE"
+        },
+        {
+          "member": "README.md",
+          "sha256": "53e3b1fecbbc9b71db173543b6204251b9f2363dac036aaaa7db3da7091b781a",
+          "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/README.md"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+      "url": "https://github.com/sfzinstruments/virtuosity_drums/tree/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc"
+    },
+    "VCSL": {
+      "count": 1209,
+      "credits": [
+        "Versilian Studios LLC and contributors"
+      ],
+      "evidence": [
+        {
+          "member": "README.md",
+          "sha256": "0a64ba6987f3b5c4d5372e76c3e09db105eaaaa0f3bbcc0facc82ab05eefe85e",
+          "url": "https://github.com/sgossner/VCSL/blob/7f9e4b50cf48d03092cbcb8091c77bc67cd81409/README.md"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "7f9e4b50cf48d03092cbcb8091c77bc67cd81409",
+      "url": "https://github.com/sgossner/VCSL/tree/7f9e4b50cf48d03092cbcb8091c77bc67cd81409"
+    },
+    "VSCO 2 CE": {
+      "count": 966,
+      "credits": [
+        "Versilian Studios / Sam Gossner, Ivy Audio / Simon Dalzell"
+      ],
+      "evidence": [
+        {
+          "member": "LICENSE",
+          "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+          "url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/LICENSE"
+        }
+      ],
+      "licence": "CC0-1.0",
+      "revision": "52ceb8232052f43e60090dbdccc6eff7d0252ac2",
+      "url": "https://github.com/sgossner/VSCO-2-CE/tree/52ceb8232052f43e60090dbdccc6eff7d0252ac2"
+    }
+  },
+  "observations": "a7eb1bef190a124d5715390373d324a1aa5e8d8ff7978f573e2669327b946281",
+  "sources": "481d0ef9038a839df89971b5cb6701c67e6a16560e5d6b55879739c8cd8fb77e"
+}

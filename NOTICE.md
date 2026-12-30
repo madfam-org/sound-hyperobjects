@@ -38,4 +38,14 @@ dataset. No endorsement is implied.
 - [CC BY 4.0 legal text](docs/licences/CC-BY-4.0.txt) from
   [SPDX licence data](https://github.com/spdx/license-list-data/blob/31ba1a50e5397e00a304dbadc76531740e89ee48/text/CC-BY-4.0.txt).
 
+## Instrument measurements
+
+[The instrument inventory](docs/instruments/references/README.md) credits the
+creators and links to the exact notices for 3,479 isolated CC0 sounds in
+19 libraries. The [second source lock](docs/instruments/references/sources.jsonl.gz)
+identifies the creator, revision, file and checksums for each measurement.
+The individual Freesound selections from FSD50K carry the dataset credit
+above. The [CC0 legal text](docs/licences/CC0-1.0.txt) applies to the
+selected sounds. Each model documents the scope of its measurements.
+
 Boundary — [public repository policy](docs/PUBLIC_REPO_BOUNDARY.md).

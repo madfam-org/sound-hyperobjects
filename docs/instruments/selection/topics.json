@@ -1,0 +1,4961 @@
+{
+  "Q1001877": {
+    "group": "Q1001877",
+    "identifiers": {
+      "P1330": "fb751686-80c2-4bd0-9ae3-06cb9a37d02b",
+      "P1762": "421.221.12",
+      "P3763": "3946"
+    },
+    "name": "flageolet",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q101401": {
+    "group": "Q101401",
+    "identifiers": {
+      "P1330": "c95c7129-d180-4218-afea-4b74ef70e2be",
+      "P1762": "111.242",
+      "P3763": "2381"
+    },
+    "name": "bell",
+    "priority": false,
+    "sitelinks": 112
+  },
+  "Q1024685": {
+    "group": "Q1024685",
+    "identifiers": {
+      "P1330": "33b6ba89-8265-4d8f-bbdc-ecff41e29e8c",
+      "P1762": "112.13",
+      "P3763": "6634"
+    },
+    "name": "cabasa",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q1043002": {
+    "group": "Q1043002",
+    "identifiers": {
+      "P1330": "e23fb2a1-69bf-4c6e-baef-cf51f19a1b24",
+      "P3763": "3038"
+    },
+    "name": "shekere",
+    "priority": false,
+    "sitelinks": 24
+  },
+  "Q1044408": {
+    "group": "Q1044408",
+    "identifiers": {
+      "P1330": "2f5aa3e2-993e-42ab-85a9-97cad29c430c",
+      "P1762": "314.122",
+      "P3763": "3677"
+    },
+    "name": "psaltery",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q1051615": {
+    "group": "Q1051615",
+    "identifiers": {
+      "P1330": "4ffe5341-4d63-4b1f-8b00-b008954bc7a4",
+      "P3763": "3234"
+    },
+    "name": "resonator guitar",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q1051772": {
+    "group": "class",
+    "identifiers": {
+      "P1762": "3"
+    },
+    "name": "chordophone",
+    "priority": false,
+    "sitelinks": 37
+  },
+  "Q1051805": {
+    "group": "Q1051805",
+    "identifiers": {
+      "P1330": "aa129b27-d572-4eb7-9def-4a6869f21cda",
+      "P1762": "321.322-5",
+      "P3763": "3232"
+    },
+    "name": "cavaquinho",
+    "priority": false,
+    "sitelinks": 24
+  },
+  "Q1056351": {
+    "group": "brand",
+    "identifiers": {
+      "P1330": "566b5377-1dc9-4745-80eb-3fb03f67c85e"
+    },
+    "name": "Dobro",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q105738": {
+    "group": "class",
+    "identifiers": {
+      "P1762": "5"
+    },
+    "name": "electrophone",
+    "priority": false,
+    "sitelinks": 29
+  },
+  "Q105891": {
+    "group": "brand",
+    "identifiers": {
+      "P1330": "0fa6ef90-4c92-4456-9965-ad3f96c51db3",
+      "P1762": "521"
+    },
+    "name": "Hammond organ",
+    "priority": false,
+    "sitelinks": 38
+  },
+  "Q1060334": {
+    "group": "Q1060334",
+    "identifiers": {
+      "P1330": "e3511ed1-3d73-4340-880f-c8ccc8eda11c",
+      "P1762": "422.211",
+      "P3763": "4184"
+    },
+    "name": "chalumeau",
+    "priority": false,
+    "sitelinks": 23
+  },
+  "Q1062015": {
+    "group": "Q1062015",
+    "identifiers": {
+      "P1330": "0a050b86-ba63-4a5e-a384-1650996073d1",
+      "P3763": "2524"
+    },
+    "name": "janggu",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q1078965": {
+    "group": "Q1078965",
+    "identifiers": {
+      "P1330": "280ae6d4-03ad-4009-ba8d-de793e4c87c0",
+      "P1762": "321.321-71",
+      "P3763": "3143"
+    },
+    "name": "gadulka",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q1093290": {
+    "group": "Q1093290",
+    "identifiers": {
+      "P1330": "7b935bb5-798b-43bd-92ad-85511a132e44",
+      "P1762": "321.322-5",
+      "P3763": "3102"
+    },
+    "name": "cittern",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q1094813": {
+    "basis": "Bowed violin family. A bowed string, fretless board, bridge and soundpost remain the common action at different registers and playing positions.",
+    "group": "Q8355",
+    "identifiers": {
+      "P1762": "321.322-71",
+      "P3763": "3571"
+    },
+    "name": "pochette",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q1095084": {
+    "group": "Q1095084",
+    "identifiers": {
+      "P1330": "7c7468e5-85aa-4c7a-b9a8-5d385b769918",
+      "P1762": "321.321-71",
+      "P3763": "3519"
+    },
+    "name": "tromba marina",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q10969818": {
+    "group": "Q10969818",
+    "identifiers": {
+      "P1330": "01ba56a2-4306-493d-8088-c7e9b671c74e",
+      "P1762": "321.32",
+      "P3763": "4701"
+    },
+    "name": "kemenche",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q1099153": {
+    "group": "Q1099153",
+    "identifiers": {
+      "P1330": "563a9f16-e84b-409a-bda5-2e4ce09d5573",
+      "P1762": "513"
+    },
+    "name": "clavinet",
+    "priority": false,
+    "sitelinks": 23
+  },
+  "Q11084057": {
+    "group": "Q11084057",
+    "identifiers": {
+      "P1330": "182121b7-ecec-4a56-a480-563c895225f9",
+      "P1762": "211.311",
+      "P3763": "2533"
+    },
+    "name": "daf",
+    "priority": false,
+    "sitelinks": 38
+  },
+  "Q1112687": {
+    "group": "Q163829",
+    "identifiers": {
+      "P1330": "b11361d3-643f-4ccb-bc3b-0ba26f7e01d4",
+      "P1762": "54"
+    },
+    "name": "keytar",
+    "priority": false,
+    "sitelinks": 24
+  },
+  "Q1115244": {
+    "group": "outside",
+    "identifiers": {
+      "P1762": "412.131"
+    },
+    "name": "party horn",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q1129422": {
+    "group": "Q1129422",
+    "identifiers": {
+      "P1330": "1bf9e39f-5ffc-4588-990b-d48609613f8f",
+      "P1762": "321.322-71",
+      "P3763": "5759"
+    },
+    "name": "morin khuur",
+    "priority": false,
+    "sitelinks": 36
+  },
+  "Q1134287": {
+    "group": "Q1134287",
+    "identifiers": {
+      "P3763": "4390"
+    },
+    "name": "cornu",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q1136507": {
+    "group": "Q1136507",
+    "identifiers": {
+      "P1330": "75b8297f-d9fe-455d-85cf-d62843f14da5",
+      "P1762": "52",
+      "P3763": "2281"
+    },
+    "name": "electric piano",
+    "priority": false,
+    "sitelinks": 30
+  },
+  "Q1136653": {
+    "group": "Q1136653",
+    "identifiers": {
+      "P1762": "314.122",
+      "P3763": "3518"
+    },
+    "name": "monochord",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q11404": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "b3e097c7-c167-4436-984f-5742a4542bb2",
+      "P1762": "21",
+      "P3763": "2585"
+    },
+    "name": "drum",
+    "priority": false,
+    "sitelinks": 151
+  },
+  "Q11405": {
+    "group": "Q11405",
+    "identifiers": {
+      "P1330": "540280f1-d6cf-46bf-968b-695e99e216d7",
+      "P1762": "421",
+      "P3763": "3955"
+    },
+    "name": "flute",
+    "priority": true,
+    "sitelinks": 144
+  },
+  "Q1141589": {
+    "group": "Q1141589",
+    "identifiers": {
+      "P1330": "e599d391-7a7c-491d-9843-2cdd140b23d4",
+      "P1762": "111.22",
+      "P3763": "2470"
+    },
+    "name": "crotales",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q1143814": {
+    "group": "Q1143814",
+    "identifiers": {
+      "P1330": "b3cf8cff-f7c7-4311-bf4e-cfc09bdb07ca",
+      "P1762": "321.322",
+      "P3763": "3358"
+    },
+    "name": "dutar",
+    "priority": false,
+    "sitelinks": 40
+  },
+  "Q1144761": {
+    "group": "Q1144761",
+    "identifiers": {
+      "P1330": "23171239-1d9d-4482-b057-1ba884bcfda6",
+      "P1762": "131.22",
+      "P3763": "2368"
+    },
+    "name": "musical saw",
+    "priority": false,
+    "sitelinks": 27
+  },
+  "Q1146067": {
+    "group": "Q1146067",
+    "identifiers": {
+      "P1330": "d6fa07a5-0060-4288-a974-156905cebcc3",
+      "P1762": "421.121.12"
+    },
+    "name": "dizi",
+    "priority": false,
+    "sitelinks": 24
+  },
+  "Q1146163": {
+    "group": "outside",
+    "identifiers": {
+      "P1762": "412"
+    },
+    "name": "vehicle horn",
+    "priority": false,
+    "sitelinks": 26
+  },
+  "Q1147128": {
+    "group": "Q1147128",
+    "identifiers": {
+      "P1330": "bb08cebd-ff6c-49e8-8f8f-914cc2d68c27",
+      "P1762": "314.122-5",
+      "P3763": "6709"
+    },
+    "name": "gusli",
+    "priority": false,
+    "sitelinks": 30
+  },
+  "Q1148709": {
+    "group": "Q5994",
+    "identifiers": {
+      "P1330": "e8694e08-43c7-4658-b39d-bfe8f85d573e",
+      "P1762": "314.122-4-8",
+      "P3763": "2284"
+    },
+    "name": "grand piano",
+    "priority": false,
+    "sitelinks": 24
+  },
+  "Q1158229": {
+    "group": "Q1158229",
+    "identifiers": {
+      "P1762": "212.241",
+      "P3763": "2548"
+    },
+    "name": "damaru",
+    "priority": false,
+    "sitelinks": 30
+  },
+  "Q1158854": {
+    "group": "Q1158854",
+    "identifiers": {
+      "P1330": "9f860a2b-e38f-4699-94a9-f9f5730afc02",
+      "P1762": "421.222.11"
+    },
+    "name": "calliope",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q1163742": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "9fb5bbba-2ee3-4791-98f5-e256429e353b"
+    },
+    "name": "poi",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q1164636": {
+    "group": "Q1164636",
+    "identifiers": {
+      "P1330": "a19ae157-702a-40c6-892f-9bcb97328b7b",
+      "P1762": "321.321-6",
+      "P3763": "3461"
+    },
+    "name": "tanpura",
+    "priority": false,
+    "sitelinks": 33
+  },
+  "Q1165766": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "906e1945-bfcb-4952-bba5-f43296d7aff6",
+      "P1762": "111.222",
+      "P3763": "2965"
+    },
+    "name": "metallophone",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q11705089": {
+    "basis": "Acoustic fretted guitar, ukulele and related shapes. A fretted pluck drives a wooden bridge and hollow waisted body, including re-entrant tunings.",
+    "group": "Q6607",
+    "identifiers": {
+      "P1330": "a11f1ba4-f2e1-4498-860e-f1b22b17f75b"
+    },
+    "name": "Mexican vihuela",
+    "priority": true,
+    "sitelinks": 10
+  },
+  "Q1178361": {
+    "group": "Q1178361",
+    "identifiers": {
+      "P1330": "681639fb-9112-4b94-88b1-f78ef36465c0",
+      "P1762": "211.212.12",
+      "P3763": "2572"
+    },
+    "name": "davul",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q11787": {
+    "group": "Q11787",
+    "identifiers": {
+      "P1330": "54c58a0e-cd47-436b-872a-dc5fe89bd213",
+      "P1762": "421.211.12",
+      "P3763": "3968"
+    },
+    "name": "fujara",
+    "priority": false,
+    "sitelinks": 30
+  },
+  "Q1195473": {
+    "group": "Q1195473",
+    "identifiers": {
+      "P3763": "2999"
+    },
+    "name": "semantron",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q1196263": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "e47f81f3-bc5c-489d-aedc-de967ee1e0d1"
+    },
+    "name": "suikinkutsu",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q120585": {
+    "group": "Q120585",
+    "identifiers": {
+      "P1330": "b35084cc-0e82-4047-9698-828c478f994f",
+      "P1762": "211.24"
+    },
+    "name": "tsuzumi",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q1207707": {
+    "group": "Q1207707",
+    "identifiers": {
+      "P1330": "9eda0cee-d33f-402e-b7bc-96b9e6962d5c",
+      "P3763": "2572"
+    },
+    "name": "dhol",
+    "priority": false,
+    "sitelinks": 30
+  },
+  "Q1233386": {
+    "group": "Q1233386",
+    "identifiers": {
+      "P1762": "111.242.11",
+      "P3763": "2361"
+    },
+    "name": "jal tarang",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q1236670": {
+    "group": "Q1236670",
+    "identifiers": {
+      "P1330": "ba30c0de-373c-44e4-ac28-594c4f316ab0"
+    },
+    "name": "ektara",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q1236973": {
+    "group": "Q1236973",
+    "identifiers": {
+      "P1330": "115d7724-356c-4086-be40-2fef51415260",
+      "P1762": "321.321-6"
+    },
+    "name": "dombra",
+    "priority": false,
+    "sitelinks": 49
+  },
+  "Q12460259": {
+    "group": "Q12460259",
+    "identifiers": {
+      "P1330": "20443ce3-cde1-4968-b7cc-65e45bb9714f",
+      "P1762": "412.132",
+      "P3763": "5767"
+    },
+    "name": "reed organ",
+    "priority": false,
+    "sitelinks": 61
+  },
+  "Q1255518": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "90086448-eb94-4ee1-a3a6-1412398088b9",
+      "P1762": "321.312-71",
+      "P3763": "3156"
+    },
+    "name": "huqin",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q12634515": {
+    "group": "Q12634515",
+    "identifiers": {
+      "P1330": "dbf82b8f-1bc5-4a7d-9811-48e743546442",
+      "P1762": "321.22",
+      "P3763": "4940"
+    },
+    "name": "kithara",
+    "priority": false,
+    "sitelinks": 45
+  },
+  "Q12639": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "06266b6a-2fb8-4c71-9894-186edbac5dff",
+      "P1762": "1"
+    },
+    "name": "idiophone",
+    "priority": false,
+    "sitelinks": 52
+  },
+  "Q1264870": {
+    "group": "Q1264870",
+    "identifiers": {
+      "P1330": "bd57c6a6-616b-4c00-bcde-f0f34e8d6eb0",
+      "P1762": "422.113",
+      "P3763": "4194"
+    },
+    "name": "dulzaina",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q1265690": {
+    "group": "Q1265690",
+    "identifiers": {
+      "P3763": "4393"
+    },
+    "name": "dungchen",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q128309": {
+    "group": "Q128309",
+    "identifiers": {
+      "P1330": "12092505-6ee1-46af-a15a-b5b468b6b155",
+      "P1762": "211.212.21",
+      "P3763": "5703"
+    },
+    "name": "drum kit",
+    "priority": true,
+    "sitelinks": 81
+  },
+  "Q1283177": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "f7d3dd06-721b-4258-8c5e-cf3b5085b45c",
+      "P1762": "211.3",
+      "P3763": "2598"
+    },
+    "name": "frame drum",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q1288250": {
+    "alternative": "Q47369",
+    "basis": "A lever changes the speaking length instead of a pedal action.",
+    "group": "Q1288250",
+    "identifiers": {
+      "P1330": "e9b4bcb7-4731-42c3-9464-9d58fb12ec2d",
+      "P1762": "322.221",
+      "P3763": "3286"
+    },
+    "name": "celtic harp",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q131168": {
+    "basis": "Conical low brass with valves. The bell, bore size and register change.",
+    "group": "Q131168",
+    "identifiers": {
+      "P1330": "e297fcf6-29a7-4673-a15d-a6f54819b2d1",
+      "P1762": "423.232",
+      "P3763": "4467"
+    },
+    "name": "tuba",
+    "priority": false,
+    "sitelinks": 83
+  },
+  "Q1321104": {
+    "group": "Q1321104",
+    "identifiers": {
+      "P1330": "3b6d0bdc-2e39-424f-81d9-098be2efa707",
+      "P1762": "211.242.11"
+    },
+    "name": "talking drum",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q1327327": {
+    "group": "Q1327327",
+    "identifiers": {
+      "P1330": "63d0f29f-37df-4c3e-bb3c-6a7c8f1b4c3d",
+      "P1762": "52",
+      "P3763": "2319"
+    },
+    "name": "electronic organ",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q1327480": {
+    "group": "Q1327480",
+    "identifiers": {
+      "P1330": "174d408c-2e3c-4dd6-aeee-3583ea9b206e"
+    },
+    "name": "electronic drum",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q1327500": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "a51219e5-fc36-4427-93a9-743e616c6f0c",
+      "P1762": "53",
+      "P3763": "2208"
+    },
+    "name": "electronic musical instrument",
+    "priority": false,
+    "sitelinks": 33
+  },
+  "Q133163": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "8e9abdf1-0afc-4544-b201-c6fa768d01f4",
+      "P3763": "2370"
+    },
+    "name": "percussion instrument",
+    "priority": false,
+    "sitelinks": 77
+  },
+  "Q133506": {
+    "group": "Q133506",
+    "identifiers": {
+      "P1330": "4573bc1b-9388-47d6-b184-ed8a4d1fb47e",
+      "P1762": "52",
+      "P3763": "2224"
+    },
+    "name": "telharmonium",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q1335907": {
+    "group": "Q1335907",
+    "identifiers": {
+      "P1330": "7b95d4e0-7a5f-4d09-b2fb-700b90322450",
+      "P1762": "423.121.21",
+      "P3763": "4127"
+    },
+    "name": "olifant",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q133722": {
+    "group": "Q133722",
+    "identifiers": {
+      "P1762": "111.242.221",
+      "P3763": "2382"
+    },
+    "name": "bianzhong",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q1343007": {
+    "group": "Q1343007",
+    "identifiers": {
+      "P1330": "95b0c3d2-9606-4ef5-a019-9b7437f3adda"
+    },
+    "name": "electronic keyboard",
+    "priority": false,
+    "sitelinks": 37
+  },
+  "Q1365097": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "39354e17-ab05-4aa5-b503-3092a6b4622c",
+      "P1762": "321.322-71"
+    },
+    "name": "violin family",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q1365218": {
+    "group": "Q1365218",
+    "identifiers": {
+      "P1330": "2f5f6a67-2b2b-4857-92b0-5b25d485f632",
+      "P1762": "112.1",
+      "P3763": "4494"
+    },
+    "name": "music box",
+    "priority": false,
+    "sitelinks": 42
+  },
+  "Q1366388": {
+    "group": "Q8343",
+    "identifiers": {
+      "P1330": "fd749773-a4c8-4fa9-85f9-a56eb016bcc3",
+      "P1762": "422.211.2"
+    },
+    "name": "E♭ clarinet",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q1370147": {
+    "group": "Q1370147",
+    "identifiers": {
+      "P1330": "d16da325-4ae5-45fd-a0ec-338766795391",
+      "P1762": "321.322",
+      "P3763": "3482"
+    },
+    "name": "yueqin",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q139300": {
+    "group": "brand",
+    "identifiers": {
+      "P1762": "541.12"
+    },
+    "name": "Yamaha DX7",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q1394795": {
+    "group": "Q1394795",
+    "identifiers": {
+      "P1330": "649c0df6-18d1-47dd-a96f-6713e7fd9496",
+      "P1762": "421.221.12",
+      "P3763": "4103"
+    },
+    "name": "xiao",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q139727": {
+    "group": "Q139727",
+    "identifiers": {
+      "P1330": "65b8bd3c-c194-415b-b075-1f3cd9d031bd",
+      "P1762": "321.322-5"
+    },
+    "name": "tres",
+    "priority": true,
+    "sitelinks": 20
+  },
+  "Q1410790": {
+    "group": "Q1410790",
+    "identifiers": {
+      "P1330": "0b9887d6-e05d-42b0-bdfc-02c36b930642",
+      "P1762": "111.12",
+      "P3763": "2444"
+    },
+    "name": "whip",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q1413983": {
+    "group": "Q1413983",
+    "identifiers": {
+      "P1330": "01571d2e-c4a0-4544-86d2-b289ef837498",
+      "P1762": "133.2",
+      "P3763": "6318"
+    },
+    "name": "singing bowl",
+    "priority": false,
+    "sitelinks": 26
+  },
+  "Q1414882": {
+    "group": "Q1414882",
+    "identifiers": {
+      "P1330": "6682190e-1ead-40cf-903f-76cbe351c019",
+      "P1762": "111.242.222",
+      "P3763": "2877"
+    },
+    "name": "Turkish crescent",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q1414932": {
+    "group": "Q9798",
+    "identifiers": {
+      "P1330": "ef7382cf-d5b4-4923-8b9e-3c482ed84b5e",
+      "P1762": "422.212-71",
+      "P3763": "4349"
+    },
+    "name": "tenor saxophone",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q1414941": {
+    "group": "outside",
+    "identifiers": {
+      "P3763": "6321"
+    },
+    "name": "Ben Wa balls",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q1420096": {
+    "group": "Q1420096",
+    "identifiers": {
+      "P1762": "321.321-71"
+    },
+    "name": "lijerica",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q1422412": {
+    "group": "Q8347",
+    "identifiers": {
+      "P1330": "68785e1c-0541-4db7-af12-2e4e7eb0b7e3",
+      "P1762": "422.22-62"
+    },
+    "name": "gaida",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q1423051": {
+    "group": "outside",
+    "identifiers": {
+      "P1762": "421.221.421"
+    },
+    "name": "dog whistle",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q1423158": {
+    "group": "Q1423158",
+    "identifiers": {
+      "P1330": "d76c5a9e-bc07-4088-99d5-b76fbda1eaec",
+      "P1762": "321.321"
+    },
+    "name": "tamburica",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q1426827": {
+    "group": "Q1426827",
+    "identifiers": {
+      "P1762": "154",
+      "P3763": "2990"
+    },
+    "name": "flexatone",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q1432696": {
+    "group": "Q1432696",
+    "identifiers": {
+      "P1762": "423.121.11"
+    },
+    "name": "kangling",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q1437089": {
+    "group": "Q1437089",
+    "identifiers": {
+      "P1762": "211.311+112.122",
+      "P3763": "2706"
+    },
+    "name": "pandeiro",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q1437981": {
+    "group": "Q1437981",
+    "identifiers": {
+      "P1330": "3a2a5c61-ad2d-415e-b141-c9b22a6bf836",
+      "P1762": "422.211.2",
+      "P3763": "4675"
+    },
+    "name": "zhaleika",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q1444": {
+    "group": "Q281460",
+    "identifiers": {
+      "P1330": "55a37f4f-39a4-45a7-851d-586569985519",
+      "P1762": "421.222.11",
+      "P3763": "2264"
+    },
+    "name": "organ",
+    "priority": false,
+    "sitelinks": 36
+  },
+  "Q145840": {
+    "group": "Q145840",
+    "identifiers": {
+      "P1330": "d96160fe-57f5-4dc0-a6ae-bc05314f9743",
+      "P1762": "314.122-5",
+      "P3763": "3660"
+    },
+    "name": "kantele",
+    "priority": false,
+    "sitelinks": 40
+  },
+  "Q1463985": {
+    "group": "Q9798",
+    "identifiers": {
+      "P1330": "4a32d2f2-2ac7-423d-9820-2c0b7ff37f60",
+      "P1762": "422.212-71",
+      "P3763": "4347"
+    },
+    "name": "soprano saxophone",
+    "priority": false,
+    "sitelinks": 24
+  },
+  "Q1467960": {
+    "group": "Q1467960",
+    "identifiers": {
+      "P1330": "4dc550d6-973f-42bd-8c9b-7dfd09bd3f6e",
+      "P1762": "122.1",
+      "P3763": "2939"
+    },
+    "name": "mbira",
+    "priority": true,
+    "sitelinks": 41
+  },
+  "Q1471374": {
+    "group": "Q1471374",
+    "identifiers": {
+      "P1330": "4cdeebe9-aaa5-4f13-9842-77a387d890ce",
+      "P1762": "13"
+    },
+    "name": "waterphone",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q1474569": {
+    "group": "Q1474569",
+    "identifiers": {
+      "P1330": "22fc02a8-0f6e-4b69-895b-b4db47cc8eac"
+    },
+    "name": "Muyu",
+    "priority": false,
+    "sitelinks": 24
+  },
+  "Q1474853": {
+    "group": "Q1474853",
+    "identifiers": {
+      "P1330": "6a539558-5585-4803-a705-a4520f23189d",
+      "P1762": "423.232",
+      "P3763": "3863"
+    },
+    "name": "mellophone",
+    "priority": false,
+    "sitelinks": 23
+  },
+  "Q1478007": {
+    "group": "Q1478007",
+    "identifiers": {
+      "P1330": "da111bba-76e4-43ec-b03f-8fe8e558626e",
+      "P1762": "412.3"
+    },
+    "name": "hulusi",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q1494360": {
+    "alternative": "Q79838",
+    "basis": "A separate button and reed layout.",
+    "group": "Q1494360",
+    "identifiers": {
+      "P1330": "3ec414ba-6b15-4a78-8ac0-d399eff41b3c",
+      "P1762": "412.132",
+      "P3763": "4640"
+    },
+    "name": "garmon",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q1500255": {
+    "group": "Q1500255",
+    "identifiers": {
+      "P1330": "ccb8a525-85e0-4d20-ba76-5730a086cfc1",
+      "P1762": "111.24+413.2"
+    },
+    "name": "udu",
+    "priority": false,
+    "sitelinks": 24
+  },
+  "Q1515888": {
+    "group": "Q1515888",
+    "identifiers": {
+      "P1330": "104b6bfb-d695-4214-9ea7-1117857065c3",
+      "P1762": "211.311",
+      "P3763": "6684"
+    },
+    "name": "rototom",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q1521313": {
+    "group": "Q5994",
+    "identifiers": {
+      "P1330": "814b1c15-1f5c-470d-ab8f-5e7615ff8586"
+    },
+    "name": "fortepiano",
+    "priority": false,
+    "sitelinks": 29
+  },
+  "Q1542137": {
+    "group": "Q1542137",
+    "identifiers": {
+      "P1330": "b2cc0011-1bd1-4906-a77f-f15c7a5bae12",
+      "P1762": "112.13",
+      "P3763": "5167"
+    },
+    "name": "caxixi",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q1544746": {
+    "group": "Q1544746",
+    "identifiers": {
+      "P1330": "f1299271-c5d7-4f7c-8b72-d64aa152c3bb",
+      "P1762": "321.321",
+      "P3763": "3444"
+    },
+    "name": "setar",
+    "priority": false,
+    "sitelinks": 27
+  },
+  "Q1554184": {
+    "group": "Q1554184",
+    "identifiers": {
+      "P1330": "c1dbb66d-2356-417a-81ad-f688fee33257",
+      "P1762": "321.321-5",
+      "P3763": "3238"
+    },
+    "name": "guitarrón",
+    "priority": true,
+    "sitelinks": 12
+  },
+  "Q1557633": {
+    "group": "brand",
+    "identifiers": {
+      "P1330": "6b18e468-2ae1-4b4c-ad1f-5296894e956f",
+      "P3763": "2320"
+    },
+    "name": "Synclavier",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q1569742": {
+    "group": "Q8338",
+    "identifiers": {
+      "P1330": "9d718374-101c-495b-9402-7e3a5f2a3d0e",
+      "P1762": "423.233"
+    },
+    "name": "piccolo trumpet",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q1571002": {
+    "group": "Q8377",
+    "identifiers": {
+      "P1330": "ede795b9-6bf8-4cc7-95c9-2bc9c5d5b858",
+      "P1762": "422.112-71",
+      "P3763": "4214"
+    },
+    "name": "heckelphone",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q157420": {
+    "group": "Q157420",
+    "identifiers": {
+      "P1330": "2d5bfd00-f0ef-41e5-aa33-fd706b1d0da0",
+      "P1762": "423.232.2",
+      "P3763": "4319"
+    },
+    "name": "tenor horn",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q1588017": {
+    "group": "Q8374",
+    "identifiers": {
+      "P1330": "9cbe04a2-0014-474c-b530-b0d4f4b73413",
+      "P1762": "314.122",
+      "P3763": "3644"
+    },
+    "name": "hammered dulcimer",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q159998": {
+    "group": "Q159998",
+    "identifiers": {
+      "P1330": "5318ae3e-fb33-4187-a1a1-1df9a59930f8",
+      "P1762": "422.112-71",
+      "P3763": "3786"
+    },
+    "name": "bassoon",
+    "priority": false,
+    "sitelinks": 76
+  },
+  "Q1611652": {
+    "group": "Q1611652",
+    "identifiers": {
+      "P1330": "c104db3d-30c6-41a6-a7d3-214598fcc301",
+      "P1762": "422.112.2",
+      "P3763": "4226"
+    },
+    "name": "Nadaswaram",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q1621499": {
+    "group": "Q1621499",
+    "identifiers": {
+      "P1330": "43c68c41-8b93-4330-b1af-524705ec289e",
+      "P1762": "111.2"
+    },
+    "name": "wind chime",
+    "priority": false,
+    "sitelinks": 32
+  },
+  "Q1628293": {
+    "group": "Q1628293",
+    "identifiers": {
+      "P1330": "d8afa42b-9287-41a2-82b2-2a96cb6b6fca",
+      "P1762": "423.121.22",
+      "P3763": "3822"
+    },
+    "name": "bugle",
+    "priority": false,
+    "sitelinks": 35
+  },
+  "Q1630744": {
+    "group": "Q1630744",
+    "identifiers": {
+      "P1330": "89e04164-5c7b-45df-94f4-e979b21da9bc",
+      "P1762": "311.1",
+      "P3763": "3538"
+    },
+    "name": "musical bow",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q1633881": {
+    "group": "Q180733",
+    "identifiers": {
+      "P1330": "b4804589-9529-482e-86c9-4a288aae193f",
+      "P1762": "321.321-5",
+      "P3763": "3316"
+    },
+    "name": "archlute",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q16346": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "b0f83029-6d38-4f6f-bd30-db44e427f497"
+    },
+    "name": "speech synthesis",
+    "priority": false,
+    "sitelinks": 56
+  },
+  "Q163759": {
+    "group": "Q163759",
+    "identifiers": {
+      "P1330": "f9abcd44-52d6-4424-b3a0-67f003bbbf3d",
+      "P1762": "423.232",
+      "P3763": "4118"
+    },
+    "name": "horn",
+    "priority": false,
+    "sitelinks": 77
+  },
+  "Q163829": {
+    "group": "Q163829",
+    "identifiers": {
+      "P1330": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "P1762": "53",
+      "P3763": "2321"
+    },
+    "name": "synthesizer",
+    "priority": false,
+    "sitelinks": 78
+  },
+  "Q1640934": {
+    "group": "Q1640934",
+    "identifiers": {
+      "P1330": "7e42e637-c7b4-422c-ad56-f7fafbd961bb",
+      "P1762": "321.321-6",
+      "P3763": "3429"
+    },
+    "name": "rubab",
+    "priority": false,
+    "sitelinks": 27
+  },
+  "Q165666": {
+    "basis": "Wooden bar keyboards. Alternate overtone targets and resonator lengths form variations of the same mallet action.",
+    "group": "Q165666",
+    "identifiers": {
+      "P1330": "db95a035-6a3d-44b4-8694-74ff71b61768",
+      "P1762": "111.212",
+      "P3763": "3099"
+    },
+    "name": "xylophone",
+    "priority": true,
+    "sitelinks": 85
+  },
+  "Q167126": {
+    "group": "Q167126",
+    "identifiers": {
+      "P1762": "321.32-5"
+    },
+    "name": "kobza",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q1672931": {
+    "group": "Q11405",
+    "identifiers": {
+      "P1330": "2f625ae3-a07c-4ca5-84cf-93dc1a763b07",
+      "P1762": "421.121.12"
+    },
+    "name": "Irish flute",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q1678302": {
+    "group": "Q1678302",
+    "identifiers": {
+      "P1762": "423.121",
+      "P3763": "4138"
+    },
+    "name": "hunting horn",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q1680874": {
+    "group": "Q1680874",
+    "identifiers": {
+      "P1762": "423.121-12"
+    },
+    "name": "trembita",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q1683429": {
+    "group": "Q1683429",
+    "identifiers": {
+      "P1762": "321.322-5",
+      "P3763": "3244"
+    },
+    "name": "jarana jarocha",
+    "priority": true,
+    "sitelinks": 10
+  },
+  "Q1685320": {
+    "group": "Q1685320",
+    "identifiers": {
+      "P1330": "987da87e-c5d3-42eb-805d-27b8c3f3ebde",
+      "P1762": "421.221.11"
+    },
+    "name": "willow flute",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q16875637": {
+    "group": "Q11405",
+    "identifiers": {
+      "P1330": "ebc071ab-24b6-4b2f-8981-340f1f76f2bd",
+      "P1762": "421.12",
+      "P3763": "4093"
+    },
+    "name": "transverse flute",
+    "priority": false,
+    "sitelinks": 26
+  },
+  "Q170060": {
+    "group": "Q170060",
+    "identifiers": {
+      "P1330": "b0edfd1a-e728-4b93-802e-96c1c2f9d84a"
+    },
+    "name": "tumbi",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q1704079": {
+    "group": "Q1704079",
+    "identifiers": {
+      "P1330": "efcb65d1-e987-4dd9-b8c7-65a379cb2556",
+      "P1762": "111.222",
+      "P3763": "2949"
+    },
+    "name": "lithophone",
+    "priority": false,
+    "sitelinks": 24
+  },
+  "Q1709776": {
+    "group": "Q1709776",
+    "identifiers": {
+      "P1330": "2474c241-d267-433a-a404-688b13c51d11",
+      "P1762": "321.22"
+    },
+    "name": "jouhikko",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q173453": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "77a0f1d3-f9ec-4055-a6e7-24d7258c21f7",
+      "P1762": "42"
+    },
+    "name": "wind instrument",
+    "priority": false,
+    "sitelinks": 73
+  },
+  "Q1740479": {
+    "group": "Q1740479",
+    "identifiers": {
+      "P1330": "5053c10b-0a2c-4298-946f-b9a608827874",
+      "P1762": "412.132",
+      "P3763": "4148"
+    },
+    "name": "khene",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q1746025": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "ffa61786-07ed-48ed-b7bb-a17d248fba8c"
+    },
+    "name": "piano quartet",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q1760274": {
+    "group": "Q8377",
+    "identifiers": {
+      "P1330": "de947c13-0406-4e70-badb-689d26e7d11d",
+      "P1762": "422.112-71",
+      "P3763": "4233"
+    },
+    "name": "oboe da caccia",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q176926": {
+    "group": "Q176926",
+    "identifiers": {
+      "P1330": "fa174c32-b348-4939-89b2-bde85af4ee02",
+      "P1762": "231.11"
+    },
+    "name": "cuíca",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q1778051": {
+    "group": "Q1778051",
+    "identifiers": {
+      "P1762": "321.321-7",
+      "P3763": "3195"
+    },
+    "name": "kobyz",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q1778683": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "9eecc5ee-d625-4330-85dd-a338d80ea433"
+    },
+    "name": "Talk box",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q178374": {
+    "group": "Q178374",
+    "identifiers": {
+      "P1330": "e6c0f0f4-9e03-4177-8ccc-c4c99c8a9d83",
+      "P1762": "421.111.12",
+      "P3763": "3983"
+    },
+    "name": "kaval",
+    "priority": false,
+    "sitelinks": 30
+  },
+  "Q178389": {
+    "group": "Q178389",
+    "identifiers": {
+      "P1330": "f6b51493-c7bd-41be-901b-245380ec96ce",
+      "P1762": "321.321",
+      "P3763": "3318"
+    },
+    "name": "balalaika",
+    "priority": false,
+    "sitelinks": 58
+  },
+  "Q178812": {
+    "group": "Q178812",
+    "identifiers": {
+      "P1330": "7d6964ff-b1f5-472b-bdd7-b53de3739ad3",
+      "P1762": "111.232",
+      "P3763": "2416"
+    },
+    "name": "tubular bell",
+    "priority": false,
+    "sitelinks": 32
+  },
+  "Q178933": {
+    "group": "Q178933",
+    "identifiers": {
+      "P1330": "13300a83-2776-481a-80fb-cd68f7be4051",
+      "P1762": "321.322-71",
+      "P3763": "3154"
+    },
+    "name": "Hardanger fiddle",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q1798603": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "32eca297-dde6-45d0-9305-ae479947c2a8",
+      "P1762": "3",
+      "P3763": "3101"
+    },
+    "name": "string instrument",
+    "priority": false,
+    "sitelinks": 84
+  },
+  "Q1799406": {
+    "group": "brand",
+    "identifiers": {
+      "P1330": "515da853-78ae-49ac-9b02-471a4eb0a9df"
+    },
+    "name": "Stylophone",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q1806700": {
+    "alternative": "Q281460",
+    "basis": "One hand pumps a portable chest while the other hand plays.",
+    "group": "Q1806700",
+    "identifiers": {
+      "P1330": "66345913-2e2c-4527-a27d-403f619c3b3d",
+      "P3763": "2267"
+    },
+    "name": "portative organ",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q180733": {
+    "group": "Q180733",
+    "identifiers": {
+      "P1330": "38237fcc-b833-4cd6-8dc1-e5fe2f308a2b",
+      "P1762": "321.321-5"
+    },
+    "name": "lute",
+    "priority": false,
+    "sitelinks": 75
+  },
+  "Q180744": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "82157c40-112f-4e4a-a3c0-5388ebb12931",
+      "P1762": "423",
+      "P3763": "4370"
+    },
+    "name": "brass instrument",
+    "priority": false,
+    "sitelinks": 65
+  },
+  "Q1808586": {
+    "group": "Q1808586",
+    "identifiers": {
+      "P1330": "b1c85f31-40b0-43cc-bf99-2d65ff29facf"
+    },
+    "name": "Lautenwerck",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q181247": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "35df3318-7a89-4601-bccc-4cd27ba062f7"
+    },
+    "name": "woodwind instrument",
+    "priority": false,
+    "sitelinks": 62
+  },
+  "Q1818847": {
+    "group": "Q1818847",
+    "identifiers": {
+      "P1330": "105db479-f28e-40fb-9cbe-9305172238f9",
+      "P1762": "321.321-71",
+      "P3763": "3140"
+    },
+    "name": "esraj",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q181890": {
+    "group": "outside",
+    "identifiers": {
+      "P3763": "6074"
+    },
+    "name": "plectrum",
+    "priority": false,
+    "sitelinks": 61
+  },
+  "Q182718": {
+    "group": "Q182718",
+    "identifiers": {
+      "P1330": "3be28a98-61eb-403d-a9fb-62e04f9b79ac",
+      "P1762": "321.322-71",
+      "P3763": "3193"
+    },
+    "name": "nyckelharpa",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q183932": {
+    "group": "Q183932",
+    "identifiers": {
+      "P1330": "dd53d958-d4dd-43df-bf61-2e62d4772109",
+      "P1762": "111.141",
+      "P3763": "2420"
+    },
+    "name": "castanets",
+    "priority": false,
+    "sitelinks": 54
+  },
+  "Q185003": {
+    "group": "Q185003",
+    "identifiers": {
+      "P1330": "ffaf7204-92f1-4c03-846a-748218ebf2a5",
+      "P1762": "121.2",
+      "P3763": "2861"
+    },
+    "name": "Jew's harp",
+    "priority": false,
+    "sitelinks": 77
+  },
+  "Q185041": {
+    "group": "Q8377",
+    "identifiers": {
+      "P1330": "3590521b-8c97-4f4b-b1bb-5f68d3663d8a",
+      "P1762": "422.112-71",
+      "P3763": "4197"
+    },
+    "name": "cor anglais",
+    "priority": false,
+    "sitelinks": 53
+  },
+  "Q1860805": {
+    "group": "Q1860805",
+    "identifiers": {
+      "P1330": "ce8d4fc7-08cd-4d13-a84f-297f799e672f",
+      "P1762": "321.322-5",
+      "P3763": "3436"
+    },
+    "name": "sanxian",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q187780": {
+    "group": "Q187780",
+    "identifiers": {
+      "P1330": "e93eda0f-9475-45c1-9194-29020d9b83e9",
+      "P1762": "421.221.422",
+      "P3763": "4020"
+    },
+    "name": "ocarina",
+    "priority": true,
+    "sitelinks": 54
+  },
+  "Q187851": {
+    "group": "Q187851",
+    "identifiers": {
+      "P1330": "3cf4c0c9-160a-4d73-9243-7d0e0df17050",
+      "P1762": "421.221.12",
+      "P3763": "4039"
+    },
+    "name": "recorder",
+    "priority": true,
+    "sitelinks": 59
+  },
+  "Q1879664": {
+    "group": "Q1879664",
+    "identifiers": {
+      "P1330": "8dfbf2ce-239d-4e6e-90c1-4467a8c853ba",
+      "P1762": "111.141",
+      "P3763": "6787"
+    },
+    "name": "spoons",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q1889070": {
+    "basis": "Paired steel courses plucked over frets on a bowl or carved body. Scale length and tuning vary.",
+    "group": "Q302497",
+    "identifiers": {
+      "P1330": "03de7e59-d275-4b21-b16a-ab363e909df6",
+      "P1762": "321.321-6",
+      "P3763": "3511"
+    },
+    "name": "mandocello",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q189388": {
+    "group": "Q189388",
+    "identifiers": {
+      "P1330": "8a0f37bb-65f1-48f9-a58f-95227d28470c",
+      "P1762": "423.121.11",
+      "P3763": "4391"
+    },
+    "name": "didgeridoo",
+    "priority": false,
+    "sitelinks": 56
+  },
+  "Q189737": {
+    "group": "Q189737",
+    "identifiers": {
+      "P1330": "7d86c75c-bccd-4c9d-a73d-4bb443e5110b",
+      "P1762": "211.11-922",
+      "P3763": "2879"
+    },
+    "name": "timpani",
+    "priority": false,
+    "sitelinks": 68
+  },
+  "Q1898734": {
+    "group": "Q1898734",
+    "identifiers": {
+      "P3763": "2894"
+    },
+    "name": "Naqareh",
+    "priority": false,
+    "sitelinks": 29
+  },
+  "Q190172": {
+    "alternative": "Q128309",
+    "basis": "The hand-clashed or suspended plate is also an independent instrument.",
+    "group": "Q190172",
+    "identifiers": {
+      "P1330": "0fe1a768-45ba-49e4-8363-14db8e73ca85",
+      "P1762": "111.142",
+      "P3763": "2451"
+    },
+    "name": "cymbal",
+    "priority": false,
+    "sitelinks": 67
+  },
+  "Q191000": {
+    "group": "Q191000",
+    "identifiers": {
+      "P1330": "758c62c1-39c9-4fe9-8cb0-07398f3cb15a",
+      "P1762": "321.321-6",
+      "P3763": "3476"
+    },
+    "name": "oud",
+    "priority": false,
+    "sitelinks": 64
+  },
+  "Q191823": {
+    "group": "Q191823",
+    "identifiers": {
+      "P1330": "eacc32ac-8ff4-4ebd-b9ef-148986524761",
+      "P1762": "314.122-4-8",
+      "P3763": "2232"
+    },
+    "name": "clavichord",
+    "priority": false,
+    "sitelinks": 53
+  },
+  "Q192096": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "4c1916f0-4643-45ce-afaf-c9c5dabbb4f7"
+    },
+    "name": "bowed string instrument",
+    "priority": false,
+    "sitelinks": 53
+  },
+  "Q1930186": {
+    "group": "Q281460",
+    "identifiers": {
+      "P3763": "2268"
+    },
+    "name": "positive organ",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q193666": {
+    "group": "Q193666",
+    "identifiers": {
+      "P1330": "4431f7b0-69a4-49ee-b84f-15dda19fb70c",
+      "P1762": "211.311",
+      "P3763": "2746"
+    },
+    "name": "tambourine",
+    "priority": false,
+    "sitelinks": 71
+  },
+  "Q194492": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "a26a663e-3add-42e1-ac07-ce289d5f330a",
+      "P3763": "2806"
+    },
+    "name": "gamelan",
+    "priority": false,
+    "sitelinks": 61
+  },
+  "Q1968760": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "0d2ef84f-197b-405b-9a7c-293bbe331e30"
+    },
+    "name": "shaker",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q1975355": {
+    "group": "Q1975355",
+    "identifiers": {
+      "P1330": "58a2fe57-147c-4a48-a2af-cf87305fcaab",
+      "P1762": "412.13"
+    },
+    "name": "shō",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q200823": {
+    "group": "Q200823",
+    "identifiers": {
+      "P1330": "18fb4427-58c5-4ab6-88a3-2b67a6afd718",
+      "P1762": "423.21",
+      "P3763": "4294"
+    },
+    "name": "ophicleide",
+    "priority": false,
+    "sitelinks": 27
+  },
+  "Q201129": {
+    "group": "Q201129",
+    "identifiers": {
+      "P1330": "21bd4d63-a75a-4022-abd3-52ba7487c2de",
+      "P1762": "321.21-5"
+    },
+    "name": "lyre",
+    "priority": false,
+    "sitelinks": 70
+  },
+  "Q201735": {
+    "group": "Q201735",
+    "identifiers": {
+      "P1330": "63cfd648-2022-4390-8740-1ea86259574f",
+      "P1762": "111.211",
+      "P3763": "3005"
+    },
+    "name": "triangle",
+    "priority": false,
+    "sitelinks": 55
+  },
+  "Q202027": {
+    "group": "Q202027",
+    "identifiers": {
+      "P1330": "257dad59-02e6-47d9-958a-659843737827",
+      "P1762": "423.232",
+      "P3763": "3860"
+    },
+    "name": "cornet",
+    "priority": false,
+    "sitelinks": 51
+  },
+  "Q202094": {
+    "group": "Q202094",
+    "identifiers": {
+      "P1330": "e5d0ff68-3005-4c5f-8cf1-61eaa3bbb332"
+    },
+    "name": "laser harp",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q2030802": {
+    "group": "Q2030802",
+    "identifiers": {
+      "P1762": "423.121.1"
+    },
+    "name": "Roman tuba",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q203449": {
+    "group": "Q203449",
+    "identifiers": {
+      "P1330": "8fb042f2-32d1-4ab2-9417-e13c6c78f960",
+      "P1762": "111.142",
+      "P3763": "2492"
+    },
+    "name": "zill",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q2035157": {
+    "group": "Q2035157",
+    "identifiers": {
+      "P1762": "422.121-62"
+    },
+    "name": "balaban",
+    "priority": false,
+    "sitelinks": 30
+  },
+  "Q204638": {
+    "group": "Q204638",
+    "identifiers": {
+      "P1330": "29b024c3-f6cd-4415-83ec-2b6765856881",
+      "P1762": "423.21",
+      "P3763": "3868"
+    },
+    "name": "cornett",
+    "priority": false,
+    "sitelinks": 32
+  },
+  "Q204917": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "3d7aca42-f7a7-46d8-9531-d39841a8aa6d",
+      "P1762": "421.221.11",
+      "P3763": "4101"
+    },
+    "name": "whistle",
+    "priority": false,
+    "sitelinks": 56
+  },
+  "Q204948": {
+    "group": "outside",
+    "identifiers": {
+      "P3763": "2207"
+    },
+    "name": "bow",
+    "priority": false,
+    "sitelinks": 61
+  },
+  "Q205234": {
+    "group": "outside",
+    "identifiers": {
+      "P1762": "412.21",
+      "P3763": "5648"
+    },
+    "name": "siren",
+    "priority": false,
+    "sitelinks": 45
+  },
+  "Q206987": {
+    "group": "Q206987",
+    "identifiers": {
+      "P1330": "799af440-c0e7-4d8f-83d5-ecfee8b25787",
+      "P1762": "111.222",
+      "P3763": "2985"
+    },
+    "name": "vibraphone",
+    "priority": false,
+    "sitelinks": 47
+  },
+  "Q207338": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "708c6d50-c768-4f93-a5c7-b41fb3cf029f"
+    },
+    "name": "string quartet",
+    "priority": false,
+    "sitelinks": 48
+  },
+  "Q207691": {
+    "group": "Q207691",
+    "identifiers": {
+      "P1330": "96c9c681-ee2f-42a7-894b-c50d983b9e7f",
+      "P1762": "531.1",
+      "P3763": "2225"
+    },
+    "name": "theremin",
+    "priority": false,
+    "sitelinks": 51
+  },
+  "Q207821": {
+    "group": "Q207821",
+    "identifiers": {
+      "P1330": "303d4f1a-f799-4c42-9bac-dbedd9139e91",
+      "P1762": "321.321-72",
+      "P3763": "3304"
+    },
+    "name": "hurdy-gurdy",
+    "priority": false,
+    "sitelinks": 51
+  },
+  "Q208320": {
+    "group": "Q208320",
+    "identifiers": {
+      "P1330": "21e8f13c-aca2-4a34-83a3-951cc347c14a",
+      "P1762": "111.241",
+      "P3763": "2820"
+    },
+    "name": "gong",
+    "priority": false,
+    "sitelinks": 65
+  },
+  "Q208421": {
+    "alternative": "Q128309",
+    "basis": "A lower membrane transfers energy into wire snares.",
+    "group": "Q208421",
+    "identifiers": {
+      "P1330": "947cca7d-74c6-4044-b6cc-71a1180d0b28",
+      "P1762": "211.212.11",
+      "P3763": "2729"
+    },
+    "name": "snare drum",
+    "priority": false,
+    "sitelinks": 50
+  },
+  "Q209554": {
+    "group": "Q11405",
+    "identifiers": {
+      "P1330": "3274e7ce-8487-4258-8706-4447c65c34e5",
+      "P1762": "421.121.12",
+      "P3763": "4093"
+    },
+    "name": "Western concert flute",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q2096912": {
+    "group": "Q2096912",
+    "identifiers": {
+      "P1330": "15cd573d-15a8-4f9f-a48f-f73218d85e14",
+      "P1762": "422.112",
+      "P3763": "4267"
+    },
+    "name": "suona",
+    "priority": false,
+    "sitelinks": 27
+  },
+  "Q211028": {
+    "alternative": "Q128309",
+    "basis": "A beater drives one head of a low double membrane drum.",
+    "group": "Q211028",
+    "identifiers": {
+      "P1330": "e78b40c0-acc8-4db8-911a-adf991e0c73d",
+      "P1762": "211.212.1",
+      "P3763": "2506"
+    },
+    "name": "kick drum",
+    "priority": false,
+    "sitelinks": 49
+  },
+  "Q212483": {
+    "group": "brand",
+    "identifiers": {
+      "P1330": "3715ab17-124b-4011-b324-d2bb2cd46f6b",
+      "P1762": "524",
+      "P3763": "2215"
+    },
+    "name": "mellotron",
+    "priority": false,
+    "sitelinks": 36
+  },
+  "Q212892": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "P1762": "2"
+    },
+    "name": "Membranophone",
+    "priority": false,
+    "sitelinks": 47
+  },
+  "Q213100": {
+    "group": "Q213100",
+    "identifiers": {
+      "P1330": "18e6998b-e53b-415b-b484-d3ac286da99d",
+      "P1762": "211.11",
+      "P3763": "2899"
+    },
+    "name": "tabla",
+    "priority": false,
+    "sitelinks": 60
+  },
+  "Q2132068": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "bd734382-68be-4b7b-adbd-cbdf35cdf740",
+      "P1762": "112.1",
+      "P3763": "3036"
+    },
+    "name": "rattle",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q213461": {
+    "alternative": "Q12460259",
+    "basis": "A hand bellows drives a separate free-reed keyboard.",
+    "group": "Q213461",
+    "identifiers": {
+      "P1330": "c43c7647-077d-4d60-a01b-769de71b82f2",
+      "P1762": "412.132",
+      "P3763": "2235"
+    },
+    "name": "Indian harmonium",
+    "priority": false,
+    "sitelinks": 8
+  },
+  "Q2145031": {
+    "group": "Q2145031",
+    "identifiers": {
+      "P1330": "e618d02c-41c0-475c-be70-7ef0f92da7d0",
+      "P1762": "314-122-5",
+      "P3763": "3613"
+    },
+    "name": "Appalachian dulcimer",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q215032": {
+    "group": "Q215032",
+    "identifiers": {
+      "P1330": "007d6c88-c6fd-4fe7-9af7-8a0cac0d2526",
+      "P1762": "412.132",
+      "P3763": "3733"
+    },
+    "name": "bandoneon",
+    "priority": false,
+    "sitelinks": 42
+  },
+  "Q216217": {
+    "group": "outside",
+    "identifiers": {
+      "P3763": "6406"
+    },
+    "name": "megaphone",
+    "priority": false,
+    "sitelinks": 42
+  },
+  "Q2164192": {
+    "group": "Q8347",
+    "identifiers": {
+      "P1330": "b7ebf30d-ca2f-4795-ad29-409f9f754b46",
+      "P1762": "422.112-7+422.22-62",
+      "P3763": "6528"
+    },
+    "name": "great Highland bagpipe",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q218802": {
+    "group": "Q218802",
+    "identifiers": {
+      "P1330": "6b5b72d8-6e9c-4e31-bd21-062d10bcf661",
+      "P1762": "421.112",
+      "P3763": "4024"
+    },
+    "name": "pan flute",
+    "priority": false,
+    "sitelinks": 48
+  },
+  "Q220971": {
+    "basis": "Wooden bar keyboards. Alternate overtone targets and resonator lengths form variations of the same mallet action.",
+    "group": "Q165666",
+    "identifiers": {
+      "P1330": "c436b34a-3017-472d-a003-49a2b24d55da",
+      "P1762": "111.212",
+      "P3763": "2937"
+    },
+    "name": "marimba",
+    "priority": true,
+    "sitelinks": 50
+  },
+  "Q2216785": {
+    "group": "Q2216785",
+    "identifiers": {
+      "P1762": "321.321-6",
+      "P3763": "3336"
+    },
+    "name": "cobza",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q221769": {
+    "group": "Q221769",
+    "identifiers": {
+      "P1330": "69e695d1-e4e0-4c18-9b9a-134b189ca2bc",
+      "P1762": "21",
+      "P3763": "2741"
+    },
+    "name": "taiko",
+    "priority": false,
+    "sitelinks": 37
+  },
+  "Q2237198": {
+    "group": "Q2237198",
+    "identifiers": {
+      "P1330": "f297a140-d442-446d-9a2e-a7f1923f7df6",
+      "P1762": "112.23",
+      "P3763": "3052"
+    },
+    "name": "güiro",
+    "priority": true,
+    "sitelinks": 28
+  },
+  "Q2255516": {
+    "group": "Q11405",
+    "identifiers": {
+      "P1330": "996e6514-37a4-4b22-af71-e968f30913fd",
+      "P1762": "421.121.12",
+      "P3763": "3945"
+    },
+    "name": "fife",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q227484": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "c3f3aacc-d9c0-4b6e-92e8-05df9af50e17"
+    },
+    "name": "piano four hands",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q229205": {
+    "group": "Q229205",
+    "identifiers": {
+      "P1330": "9290b2c1-97c3-4355-a26f-c6dba89cf8ff",
+      "P1762": "321.321-6",
+      "P3763": "3456"
+    },
+    "name": "sitar",
+    "priority": false,
+    "sitelinks": 64
+  },
+  "Q230262": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "b879ca9a-bf4b-41f8-b1a3-aa109f2e3bea"
+    },
+    "name": "plucked string instrument",
+    "priority": false,
+    "sitelinks": 35
+  },
+  "Q230471": {
+    "group": "Q230471",
+    "identifiers": {
+      "P1330": "0666c718-137e-4cc6-881d-fc6430d7dea4",
+      "P1762": "422.112",
+      "P3763": "4291"
+    },
+    "name": "zurna",
+    "priority": false,
+    "sitelinks": 47
+  },
+  "Q2305258": {
+    "alternative": "Q8347",
+    "basis": "Two reed pipes sound together with no separate drone stock.",
+    "group": "Q2305258",
+    "identifiers": {
+      "P1330": "27d05e5b-1801-4596-8646-c091ed545fe8",
+      "P3763": "3775"
+    },
+    "name": "tulum",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q2312868": {
+    "group": "Q2312868",
+    "identifiers": {
+      "P1762": "111.242",
+      "P3763": "2399"
+    },
+    "name": "dōtaku",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q241337": {
+    "group": "Q241337",
+    "identifiers": {
+      "P1330": "c03753c7-1735-4e24-9c9a-8cb5994d6bc5",
+      "P1762": "321.312-6",
+      "P3763": "3451"
+    },
+    "name": "shamisen",
+    "priority": false,
+    "sitelinks": 50
+  },
+  "Q24196576": {
+    "basis": "Acoustic fretted guitar, ukulele and related shapes. A fretted pluck drives a wooden bridge and hollow waisted body, including re-entrant tunings.",
+    "group": "Q6607",
+    "identifiers": {
+      "P1762": "321.322",
+      "P3763": "4616"
+    },
+    "name": "requinto guitar",
+    "priority": false,
+    "sitelinks": 8
+  },
+  "Q243998": {
+    "group": "Q243998",
+    "identifiers": {
+      "P1330": "af593522-6dc8-45b3-8419-35f22adb5c03",
+      "P1762": "211.251.2",
+      "P3763": "2515"
+    },
+    "name": "bongo",
+    "priority": true,
+    "sitelinks": 44
+  },
+  "Q244475": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "57be0c41-d871-424d-a4e0-db6d5cbb6aea"
+    },
+    "name": "tap dance",
+    "priority": false,
+    "sitelinks": 45
+  },
+  "Q244976": {
+    "group": "Q244976",
+    "identifiers": {
+      "P1330": "1759833f-e25d-41a1-9133-780b9c9ee506",
+      "P1762": "211.311",
+      "P3763": "2514"
+    },
+    "name": "bodhrán",
+    "priority": false,
+    "sitelinks": 40
+  },
+  "Q2452218": {
+    "group": "Q2452218",
+    "identifiers": {
+      "P3763": "4407"
+    },
+    "name": "karnay",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q2479786": {
+    "group": "Q2479786",
+    "identifiers": {
+      "P1762": "423.111.2"
+    },
+    "name": "shankha",
+    "priority": false,
+    "sitelinks": 26
+  },
+  "Q2510552": {
+    "group": "Q2510552",
+    "identifiers": {
+      "P3763": "2892"
+    },
+    "name": "nagara",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q255358": {
+    "group": "Q255358",
+    "identifiers": {
+      "P1330": "9c48582f-f54f-4d08-ac3a-bb3520d3df09",
+      "P1762": "314.122",
+      "P3763": "3612"
+    },
+    "name": "aeolian harp",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q2563510": {
+    "basis": "Acoustic fretted guitar, ukulele and related shapes. A fretted pluck drives a wooden bridge and hollow waisted body, including re-entrant tunings.",
+    "group": "Q6607",
+    "identifiers": {
+      "P1330": "26d4b233-19a2-4b73-b59f-0cae9895ac96",
+      "P1762": "321.322-6"
+    },
+    "name": "steel-string acoustic guitar",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q258896": {
+    "group": "Q258896",
+    "identifiers": {
+      "P1330": "6bf88fc7-a235-4d95-a910-a4ce4a4853c6",
+      "P1762": "321.322-8",
+      "P3763": "3226"
+    },
+    "name": "banjo",
+    "priority": false,
+    "sitelinks": 73
+  },
+  "Q2606377": {
+    "group": "Q2606377",
+    "identifiers": {
+      "P1330": "8eb9019f-36ec-4fed-be43-e4f22cf87fb7",
+      "P1762": "423.11",
+      "P3763": "4389"
+    },
+    "name": "conch",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q2617520": {
+    "group": "Q2617520",
+    "identifiers": {
+      "P1330": "921330d6-eb1b-4e59-b4b6-824ebcdb89c2",
+      "P1762": "321.322"
+    },
+    "name": "steel guitar",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q262414": {
+    "group": "Q262414",
+    "identifiers": {
+      "P1330": "3c84f7d8-c8c1-4ec5-8e71-4bc9a1625e10",
+      "P1762": "321.322-5",
+      "P3763": "3617"
+    },
+    "name": "bandura",
+    "priority": false,
+    "sitelinks": 45
+  },
+  "Q2642697": {
+    "group": "Q1467960",
+    "identifiers": {
+      "P1762": "122.1"
+    },
+    "name": "kalimba",
+    "priority": false,
+    "sitelinks": 3
+  },
+  "Q264376": {
+    "group": "Q79838",
+    "identifiers": {
+      "P1330": "ba4550e2-5bf1-4778-a3b7-1e5552d6dba9"
+    },
+    "name": "piano accordion",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q2665724": {
+    "group": "class",
+    "identifiers": {
+      "P1762": "423.121.2"
+    },
+    "name": "blowing horn",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q266675": {
+    "group": "Q11405",
+    "identifiers": {
+      "P1330": "c3fddfb8-100a-4e25-897f-9129d5a6c39f",
+      "P1762": "421.121.12",
+      "P3763": "3897"
+    },
+    "name": "bass flute",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q270200": {
+    "group": "Q270200",
+    "identifiers": {
+      "P1330": "f3bd3292-1a33-4259-974d-b7375158d95d",
+      "P1762": "211.221.1",
+      "P3763": "2529"
+    },
+    "name": "conga",
+    "priority": true,
+    "sitelinks": 39
+  },
+  "Q2709639": {
+    "group": "Q2709639",
+    "identifiers": {
+      "P1330": "68c66335-c83e-49b9-8400-831788d792ff",
+      "P1762": "321.312-6",
+      "P3763": "3435"
+    },
+    "name": "sanshin",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q2724498": {
+    "group": "Q2724498",
+    "identifiers": {
+      "P1330": "959b623e-0b32-4d08-975c-b24d6cd9d6be"
+    },
+    "name": "ravanahatha",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q272827": {
+    "group": "Q272827",
+    "identifiers": {
+      "P1762": "321.321-5",
+      "P3763": "4924"
+    },
+    "name": "çifteli",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q2744331": {
+    "group": "Q2744331",
+    "identifiers": {
+      "P1330": "fd687fde-bb99-4bcd-8676-4ae4aa2fdfac",
+      "P1762": "314.122-6",
+      "P3763": "4794"
+    },
+    "name": "langeleik",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q277670": {
+    "group": "Q277670",
+    "identifiers": {
+      "P1762": "423.121.12",
+      "P3763": "4386"
+    },
+    "name": "carnyx",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q281460": {
+    "group": "Q281460",
+    "identifiers": {
+      "P1330": "39d85868-3476-45cc-94d0-3d43e3135921",
+      "P1762": "421.222.11+421.222.3+412.1",
+      "P3763": "2266"
+    },
+    "name": "pipe organ",
+    "priority": false,
+    "sitelinks": 99
+  },
+  "Q289037": {
+    "group": "Q289037",
+    "identifiers": {
+      "P1330": "274717c1-b2d8-4a6a-8eaf-eb0c1e11b757",
+      "P1762": "312.22-6",
+      "P3763": "3668"
+    },
+    "name": "koto",
+    "priority": false,
+    "sitelinks": 49
+  },
+  "Q290688": {
+    "group": "Q290688",
+    "identifiers": {
+      "P1762": "134",
+      "P3763": "3007"
+    },
+    "name": "wind machine",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q290951": {
+    "group": "Q290951",
+    "identifiers": {
+      "P1330": "a9f76c33-1eaa-48c0-a43c-ee12754eb7bf",
+      "P1762": "321.311-7",
+      "P3763": "3169"
+    },
+    "name": "kamancheh",
+    "priority": false,
+    "sitelinks": 32
+  },
+  "Q302497": {
+    "basis": "Paired steel courses plucked over frets on a bowl or carved body. Scale length and tuning vary.",
+    "group": "Q302497",
+    "identifiers": {
+      "P1330": "37fa9bb5-d5d7-4b0f-aa4d-531339ba9c32",
+      "P1762": "321.321-6",
+      "P3763": "3510"
+    },
+    "name": "mandolin",
+    "priority": false,
+    "sitelinks": 84
+  },
+  "Q3038392": {
+    "group": "Q3038392",
+    "identifiers": {
+      "P1330": "81c58ce0-65fa-4bab-8484-f8d68ae91c63",
+      "P1762": "211.311"
+    },
+    "name": "dayereh",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q3111551": {
+    "group": "Q3111551",
+    "identifiers": {
+      "P1330": "c679782c-2d59-45b8-ab24-f19dd243fa03",
+      "P3763": "3434"
+    },
+    "name": "ruan",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q313053": {
+    "group": "Q313053",
+    "identifiers": {
+      "P1762": "422.22",
+      "P3763": "4165"
+    },
+    "name": "alboka",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q31561": {
+    "basis": "Acoustic fretted guitar, ukulele and related shapes. A fretted pluck drives a wooden bridge and hollow waisted body, including re-entrant tunings.",
+    "group": "Q6607",
+    "identifiers": {
+      "P1330": "00beaf8e-a781-431c-8130-7c2871696b7d",
+      "P1762": "321.322-5"
+    },
+    "name": "acoustic guitar",
+    "priority": false,
+    "sitelinks": 49
+  },
+  "Q319154": {
+    "group": "Q319154",
+    "identifiers": {
+      "P1330": "c1002eda-e0b7-48e4-a181-05abddb9b872",
+      "P1762": "211.261.21",
+      "P3763": "2554"
+    },
+    "name": "darbuka",
+    "priority": false,
+    "sitelinks": 37
+  },
+  "Q3193614": {
+    "group": "Q3193614",
+    "identifiers": {
+      "P1330": "f5fe9a97-6595-4d4d-9b6b-a83c646c7143",
+      "P3763": "2429"
+    },
+    "name": "Khartal",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q320002": {
+    "group": "Q320002",
+    "identifiers": {
+      "P1330": "fb6f5426-b6ec-4ffa-9bb1-d9fdf9b453ad",
+      "P3763": "2222"
+    },
+    "name": "sampler",
+    "priority": false,
+    "sitelinks": 38
+  },
+  "Q320341": {
+    "group": "Q320341",
+    "identifiers": {
+      "P1330": "a1464d63-4f9d-4aaa-9513-a15d12baa408",
+      "P1762": "111.222",
+      "P3763": "5766"
+    },
+    "name": "celesta",
+    "priority": false,
+    "sitelinks": 44
+  },
+  "Q3216262": {
+    "group": "Q208320",
+    "identifiers": {
+      "P1330": "36163737-93f2-4794-bf67-f964bf227f23",
+      "P1762": "111.241.1"
+    },
+    "name": "tam-tam",
+    "priority": false,
+    "sitelinks": 23
+  },
+  "Q322675": {
+    "basis": "Paired steel courses plucked over frets on a bowl or carved body. Scale length and tuning vary.",
+    "group": "Q302497",
+    "identifiers": {
+      "P1330": "2091cdd2-7953-453f-a29e-cfcbf5140d44",
+      "P1762": "321.321",
+      "P3763": "3329"
+    },
+    "name": "bouzouki",
+    "priority": false,
+    "sitelinks": 44
+  },
+  "Q324299": {
+    "group": "Q324299",
+    "identifiers": {
+      "P1762": "422.111.2"
+    },
+    "name": "aulos",
+    "priority": false,
+    "sitelinks": 40
+  },
+  "Q3269139": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "34787aa3-1027-498b-af38-4385665cc34c"
+    },
+    "name": "finger snapping",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q3362060": {
+    "group": "Q3362060",
+    "identifiers": {
+      "P1762": "321.321-5"
+    },
+    "name": "panduri",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q3382191": {
+    "group": "Q5994",
+    "identifiers": {
+      "P1330": "b236d895-ffc1-4be0-bdcb-8979ce50c2a5"
+    },
+    "name": "upright piano",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q339306": {
+    "group": "Q339306",
+    "identifiers": {
+      "P1762": "322.11",
+      "P3763": "3301"
+    },
+    "name": "saung",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q342244": {
+    "group": "Q342244",
+    "identifiers": {
+      "P1330": "75ef0f2e-0ca2-48ef-9a1c-56f23a900652",
+      "P3763": "3635"
+    },
+    "name": "đàn bầu",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q3424319": {
+    "group": "Q3424319",
+    "identifiers": {
+      "P1330": "16f816ec-9ecf-4236-8006-19a4b27797f1",
+      "P1762": "321.321",
+      "P3763": "3466"
+    },
+    "name": "tanbur",
+    "priority": false,
+    "sitelinks": 33
+  },
+  "Q348878": {
+    "group": "Q348878",
+    "identifiers": {
+      "P1762": "321.321-71",
+      "P3763": "3207"
+    },
+    "name": "sarinda",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q3504809": {
+    "group": "Q3504809",
+    "identifiers": {
+      "P1330": "4e32c83a-891f-4215-b005-572d28f1a419",
+      "P1762": "314.122-5"
+    },
+    "name": "kokle",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q369556": {
+    "group": "Q369556",
+    "identifiers": {
+      "P1330": "4fe225a3-6939-4fab-a416-d0cd38c96cb9",
+      "P1762": "321.321-71"
+    },
+    "name": "Cretan lyra",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q370534": {
+    "group": "Q370534",
+    "identifiers": {
+      "P1330": "e8577662-ebda-404b-8bd8-be8448a5f429",
+      "P1762": "321.321",
+      "P3763": "3322"
+    },
+    "name": "bandurria",
+    "priority": false,
+    "sitelinks": 26
+  },
+  "Q370915": {
+    "group": "Q370915",
+    "identifiers": {
+      "P1330": "dc17c2a5-a7be-4b78-a0c1-4aceee0875e1",
+      "P1762": "314.122-5",
+      "P3763": "3616"
+    },
+    "name": "autoharp",
+    "priority": false,
+    "sitelinks": 24
+  },
+  "Q379248": {
+    "group": "Q379248",
+    "identifiers": {
+      "P1330": "e79fd941-dcdf-4a07-bafb-61ef5c47d7b2",
+      "P3763": "2887"
+    },
+    "name": "timbales",
+    "priority": true,
+    "sitelinks": 23
+  },
+  "Q379269": {
+    "alternative": "Q79838",
+    "basis": "Opening and closing the bellows selects different pitches.",
+    "group": "Q379269",
+    "identifiers": {
+      "P1330": "842d3d24-f638-47e6-a239-8578723db09c",
+      "P1762": "412.132",
+      "P3763": "3736"
+    },
+    "name": "diatonic button accordion",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q382616": {
+    "group": "Q382616",
+    "identifiers": {
+      "P1330": "fd016966-658e-40db-8fe1-f2235fe1e9a3",
+      "P1762": "423.232",
+      "P3763": "3881"
+    },
+    "name": "flugelhorn",
+    "priority": false,
+    "sitelinks": 47
+  },
+  "Q390110": {
+    "group": "Q390110",
+    "identifiers": {
+      "P1330": "9c79b6a1-89bb-4603-9b52-e7b0b639d317",
+      "P1762": "112.1",
+      "P3763": "4974"
+    },
+    "name": "vibraslap",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q395212": {
+    "group": "Q395212",
+    "identifiers": {
+      "P1330": "f341241c-6a19-4ed9-acb0-0b89fe0bfdef",
+      "P1762": "111.242",
+      "P3763": "2373"
+    },
+    "name": "Agogô",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q39777": {
+    "group": "Q39777",
+    "identifiers": {
+      "P1330": "67e43590-f3c4-486c-9b86-f1dfe338c5e9",
+      "P1762": "112.13",
+      "P3763": "3031"
+    },
+    "name": "maraca",
+    "priority": true,
+    "sitelinks": 49
+  },
+  "Q40125": {
+    "group": "Q40125",
+    "identifiers": {
+      "P1330": "be34e4e5-6e77-46f5-ab56-c9641d3da213",
+      "P1762": "321.322-71",
+      "P3763": "3597"
+    },
+    "name": "viol",
+    "priority": false,
+    "sitelinks": 49
+  },
+  "Q411880": {
+    "group": "Q411880",
+    "identifiers": {
+      "P1330": "51d4054b-b13a-47bd-9ff4-cfc42009c42c",
+      "P1762": "312.22",
+      "P3763": "5140"
+    },
+    "name": "ajaeng",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q424017": {
+    "basis": "Electric guitar and electric bass. The fretted string drives magnetic pickups across different registers.",
+    "group": "Q6607",
+    "identifiers": {
+      "P1330": "15861569-249d-4b24-8ce4-d0b001b1f978",
+      "P1762": "321.322"
+    },
+    "name": "acoustic bass guitar",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q425748": {
+    "group": "Q425748",
+    "identifiers": {
+      "P1330": "b3b3d5f8-d2cd-4c98-ad19-60876a0176da",
+      "P1762": "422.111.2",
+      "P3763": "4215"
+    },
+    "name": "hichiriki",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q426035": {
+    "group": "brand",
+    "identifiers": {
+      "P1330": "c2c3a433-dc4b-4107-9d39-1f605ebedbaa"
+    },
+    "name": "Moog synthesizer",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q426948": {
+    "group": "Q426948",
+    "identifiers": {
+      "P1330": "760558ba-a02a-4692-9046-b819cf75836f",
+      "P1762": "112.112",
+      "P3763": "3042"
+    },
+    "name": "sistrum",
+    "priority": false,
+    "sitelinks": 38
+  },
+  "Q428152": {
+    "alternative": "Q6607",
+    "basis": "A slide forms a movable boundary along the string.",
+    "group": "Q428152",
+    "identifiers": {
+      "P1330": "41d2c709-81e2-415c-9456-a0a3d14f48bd"
+    },
+    "name": "slide guitar",
+    "priority": false,
+    "sitelinks": 29
+  },
+  "Q42890140": {
+    "group": "outside",
+    "identifiers": {
+      "P1762": "41"
+    },
+    "name": "reed",
+    "priority": false,
+    "sitelinks": 37
+  },
+  "Q4439": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "ff7fe5a4-6360-469e-991d-4c1b9b7fd42a"
+    },
+    "name": "hard disk drive",
+    "priority": false,
+    "sitelinks": 134
+  },
+  "Q445275": {
+    "group": "Q9798",
+    "identifiers": {
+      "P1330": "9c977091-b27a-4a0e-b54e-b5ab89420e22",
+      "P1762": "422.212-71",
+      "P3763": "4342"
+    },
+    "name": "alto saxophone",
+    "priority": false,
+    "sitelinks": 33
+  },
+  "Q46185": {
+    "basis": "Electric guitar and electric bass. The fretted string drives magnetic pickups across different registers.",
+    "group": "Q78987",
+    "identifiers": {
+      "P1330": "17f9f065-2312-4a24-8309-6f6dd63e2e33",
+      "P1762": "513",
+      "P3763": "3230"
+    },
+    "name": "bass guitar",
+    "priority": true,
+    "sitelinks": 88
+  },
+  "Q46335": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "af1799a2-1088-4243-a0d2-8f89e3fc515c"
+    },
+    "name": "typewriter",
+    "priority": false,
+    "sitelinks": 106
+  },
+  "Q468776": {
+    "group": "Q468776",
+    "identifiers": {
+      "P1330": "557e7397-5878-4fc6-9d81-26f542a9f280",
+      "P1762": "321.321-5",
+      "P3763": "3332"
+    },
+    "name": "charango",
+    "priority": true,
+    "sitelinks": 30
+  },
+  "Q47369": {
+    "group": "Q47369",
+    "identifiers": {
+      "P1330": "f0a6e89d-b828-4b73-885d-8c1560e5e49a",
+      "P1762": "322",
+      "P3763": "3285"
+    },
+    "name": "harp",
+    "priority": false,
+    "sitelinks": 104
+  },
+  "Q48230": {
+    "group": "Q48230",
+    "identifiers": {
+      "P1330": "44accbb9-f7b4-42ad-9d4b-fce69407ae11",
+      "P1762": "133.2"
+    },
+    "name": "glass harp",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q48298": {
+    "group": "Q48298",
+    "identifiers": {
+      "P1330": "7cb02b35-2fea-4d24-88d4-92413f090e3f",
+      "P1762": "423.121.2",
+      "P3763": "4131"
+    },
+    "name": "shofar",
+    "priority": false,
+    "sitelinks": 44
+  },
+  "Q483994": {
+    "group": "Q483994",
+    "identifiers": {
+      "P1330": "9ea49871-d5db-45b0-983f-f1cbae748d9a",
+      "P1762": "242",
+      "P3763": "2351"
+    },
+    "name": "kazoo",
+    "priority": false,
+    "sitelinks": 40
+  },
+  "Q493576": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "9bc6f6d5-db01-400b-8a59-ce455ca05921"
+    },
+    "name": "floppy disk drive",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q495529": {
+    "basis": "Conical low brass with valves. The bell, bore size and register change.",
+    "group": "Q131168",
+    "identifiers": {
+      "P1330": "6c73e2b6-76bc-40b1-ae7d-2768d23a9a79",
+      "P1762": "423.232",
+      "P3763": "4463"
+    },
+    "name": "euphonium",
+    "priority": false,
+    "sitelinks": 47
+  },
+  "Q499387": {
+    "basis": "Conical low brass with valves. The bell, bore size and register change.",
+    "group": "Q131168",
+    "identifiers": {
+      "P1330": "53e090c3-4376-470f-be04-09483324b668",
+      "P1762": "423.232",
+      "P3763": "4465"
+    },
+    "name": "sousaphone",
+    "priority": false,
+    "sitelinks": 44
+  },
+  "Q504847": {
+    "group": "Q504847",
+    "identifiers": {
+      "P1330": "29480d87-363a-467b-9950-058c0fe86fe6",
+      "P1762": "314.122-4",
+      "P3763": "3689"
+    },
+    "name": "santur",
+    "priority": false,
+    "sitelinks": 41
+  },
+  "Q505174": {
+    "group": "Q505174",
+    "identifiers": {
+      "P1330": "0d14d4e0-9ac9-4a96-a595-4145d7794082",
+      "P1762": "111.242.222",
+      "P3763": "2387"
+    },
+    "name": "carillon",
+    "priority": false,
+    "sitelinks": 49
+  },
+  "Q507102": {
+    "group": "Q507102",
+    "identifiers": {
+      "P1330": "38c897e8-c2ca-46e5-8e85-7aa3f826e93c",
+      "P1762": "321.322-5",
+      "P3763": "4927"
+    },
+    "name": "cuatro",
+    "priority": true,
+    "sitelinks": 16
+  },
+  "Q508113": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "bc090764-54f3-4bc4-a4eb-d9ba2bc1afd5"
+    },
+    "name": "bicycle bell",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q510487": {
+    "basis": "Bowed violin family. A bowed string, fretless board, bridge and soundpost remain the common action at different registers and playing positions.",
+    "group": "Q8355",
+    "identifiers": {
+      "P1330": "04a21d03-535a-4ace-9098-12013867b8e5",
+      "P1762": "321.322-71",
+      "P3763": "3142"
+    },
+    "name": "fiddle",
+    "priority": false,
+    "sitelinks": 23
+  },
+  "Q512191": {
+    "group": "Q512191",
+    "identifiers": {
+      "P1330": "8ab40df2-106b-4b9b-a50c-0798ee95da8f",
+      "P1762": "412.132",
+      "P3763": "4112"
+    },
+    "name": "melodica",
+    "priority": false,
+    "sitelinks": 35
+  },
+  "Q51290": {
+    "group": "Q51290",
+    "identifiers": {
+      "P1330": "63e37f1a-30b6-4746-8a49-dfb55be3cdd1",
+      "P1762": "412.132",
+      "P3763": "4110"
+    },
+    "name": "harmonica",
+    "priority": true,
+    "sitelinks": 94
+  },
+  "Q516397": {
+    "group": "Q516397",
+    "identifiers": {
+      "P1330": "fbe05c17-5b15-4f7b-88c9-e1d9e16681d8",
+      "P1762": "321.321-6",
+      "P3763": "3365"
+    },
+    "name": "gittern",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q516559": {
+    "group": "Q516559",
+    "identifiers": {
+      "P1330": "3b0b9c99-ea82-4716-8c11-c86c8dd99218"
+    },
+    "name": "cümbüş",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q521151": {
+    "group": "Q521151",
+    "identifiers": {
+      "P1330": "7b14c118-e243-459c-a18a-0c478a3ea6f4",
+      "P1762": "321.322-71",
+      "P3763": "3585"
+    },
+    "name": "baryton",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q524526": {
+    "group": "Q524526",
+    "identifiers": {
+      "P1330": "d3bdf855-7161-40f5-945b-f261f7c0d6ba",
+      "P1762": "421.111.12",
+      "P3763": "4055"
+    },
+    "name": "shakuhachi",
+    "priority": false,
+    "sitelinks": 35
+  },
+  "Q5266546": {
+    "group": "Q5266546",
+    "identifiers": {
+      "P1330": "efa5b047-95e7-4ebb-9987-b07208a1ac27"
+    },
+    "name": "rudra veena",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q52954": {
+    "group": "class",
+    "identifiers": {
+      "P3763": "2230"
+    },
+    "name": "keyboard instrument",
+    "priority": false,
+    "sitelinks": 67
+  },
+  "Q532584": {
+    "group": "brand",
+    "identifiers": {
+      "P1762": "513"
+    },
+    "name": "Moodswinger",
+    "priority": false,
+    "sitelinks": 26
+  },
+  "Q537750": {
+    "group": "Q537750",
+    "identifiers": {
+      "P1330": "f4e6ad5f-a0c2-4974-8607-df65e7e2c11b",
+      "P1762": "211.261.1",
+      "P3763": "2579"
+    },
+    "name": "djembe",
+    "priority": false,
+    "sitelinks": 43
+  },
+  "Q539942": {
+    "group": "Q539942",
+    "identifiers": {
+      "P1762": "321.2",
+      "P3763": "3505"
+    },
+    "name": "phorminx",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q540049": {
+    "group": "Q540049",
+    "identifiers": {
+      "P1330": "ebf4cb51-93b1-44ec-8e68-c92098b3e8d4",
+      "P1762": "112.122",
+      "P3763": "3013"
+    },
+    "name": "angklung",
+    "priority": false,
+    "sitelinks": 37
+  },
+  "Q540887": {
+    "group": "Q540887",
+    "identifiers": {
+      "P1330": "07ef7707-ab79-4a23-b2e3-260a46b26ec7",
+      "P1762": "422.112",
+      "P3763": "4181"
+    },
+    "name": "bombard",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q543833": {
+    "alternative": "Q8347",
+    "basis": "A bellows supplies the chanter and the player can work regulators.",
+    "group": "Q543833",
+    "identifiers": {
+      "P1330": "d307828e-e4e4-42ee-bce9-e1cd15ad3ec1",
+      "P1762": "422.122.2+422.221.1",
+      "P3763": "3779"
+    },
+    "name": "uilleann pipes",
+    "priority": false,
+    "sitelinks": 36
+  },
+  "Q544352": {
+    "group": "Q11405",
+    "identifiers": {
+      "P1330": "c6e576de-0091-48f3-8d61-b846c4b0da69",
+      "P1762": "421.121.12",
+      "P3763": "3886"
+    },
+    "name": "alto flute",
+    "priority": false,
+    "sitelinks": 27
+  },
+  "Q545271": {
+    "group": "Q545271",
+    "identifiers": {
+      "P1762": "422.22",
+      "P3763": "6778"
+    },
+    "name": "pungi",
+    "priority": false,
+    "sitelinks": 29
+  },
+  "Q546936": {
+    "group": "Q546936",
+    "identifiers": {
+      "P1330": "dabdeb41-560f-4d84-aa6a-cf22349326fe",
+      "P1762": "321.321-6",
+      "P3763": "3471"
+    },
+    "name": "tar",
+    "priority": false,
+    "sitelinks": 34
+  },
+  "Q5555619": {
+    "group": "Q101401",
+    "identifiers": {
+      "P1762": "111.242.122",
+      "P3763": "2400"
+    },
+    "name": "ghanta",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q568883": {
+    "group": "Q568883",
+    "identifiers": {
+      "P1330": "430c0de2-e2fb-4f81-8889-69a4b71f9bc2",
+      "P1762": "421.221",
+      "P3763": "3884"
+    },
+    "name": "alghoza",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q5842724": {
+    "group": "Q5842724",
+    "identifiers": {
+      "P1762": "211.242.11"
+    },
+    "name": "kalangu",
+    "priority": false,
+    "sitelinks": 3
+  },
+  "Q585289": {
+    "group": "Q585289",
+    "identifiers": {
+      "P1330": "ba4705aa-ff1d-48d5-ae80-7b2046fb451e",
+      "P1762": "321.322-5",
+      "P3763": "3249"
+    },
+    "name": "Portuguese guitar",
+    "priority": false,
+    "sitelinks": 26
+  },
+  "Q585969": {
+    "group": "Q585969",
+    "identifiers": {
+      "P1330": "32de8d17-6ea8-4c46-8c95-c02b77883c50",
+      "P1762": "323.2",
+      "P3763": "3258"
+    },
+    "name": "Kora",
+    "priority": false,
+    "sitelinks": 36
+  },
+  "Q587027": {
+    "group": "Q587027",
+    "identifiers": {
+      "P1330": "4a10b219-65ac-4b6c-950d-acc8461266c7"
+    },
+    "name": "pedal steel guitar",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q593050": {
+    "group": "Q593050",
+    "identifiers": {
+      "P1330": "b4aab04d-64b6-47c1-91bd-6a3541d7903a",
+      "P1762": "412.132",
+      "P3763": "3735"
+    },
+    "name": "concertina",
+    "priority": false,
+    "sitelinks": 36
+  },
+  "Q593995": {
+    "alternative": "Q5994",
+    "basis": "A roll and pneumatically driven action operate the hammers.",
+    "group": "Q593995",
+    "identifiers": {
+      "P3763": "4497"
+    },
+    "name": "player piano",
+    "priority": false,
+    "sitelinks": 34
+  },
+  "Q5994": {
+    "group": "Q5994",
+    "identifiers": {
+      "P1330": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "P1762": "314.122-4-8",
+      "P3763": "2299"
+    },
+    "name": "piano",
+    "priority": true,
+    "sitelinks": 173
+  },
+  "Q604538": {
+    "group": "Q604538",
+    "identifiers": {
+      "P1330": "c49f1425-946e-43d4-8890-41d226a1ec69",
+      "P1762": "111.243",
+      "P3763": "2768"
+    },
+    "name": "temple block",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q60689": {
+    "group": "Q60689",
+    "identifiers": {
+      "P1330": "7254d816-5cb5-4399-bbe9-4b7e14e67462",
+      "P1762": "321.321-71",
+      "P3763": "3115"
+    },
+    "name": "banhu",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q608650": {
+    "group": "Q608650",
+    "identifiers": {
+      "P1330": "79f5331d-d17c-4c2e-8ad0-44144432a754",
+      "P1762": "321.322-71",
+      "P3763": "3204"
+    },
+    "name": "sarangi",
+    "priority": false,
+    "sitelinks": 39
+  },
+  "Q61285": {
+    "basis": "Acoustic fretted guitar, ukulele and related shapes. A fretted pluck drives a wooden bridge and hollow waisted body, including re-entrant tunings.",
+    "group": "Q6607",
+    "identifiers": {
+      "P1330": "af1341bb-f62c-4e9b-af62-c3ea19fa54c6",
+      "P1762": "321.322-5",
+      "P3763": "3250"
+    },
+    "name": "ukulele",
+    "priority": true,
+    "sitelinks": 73
+  },
+  "Q614158": {
+    "group": "Q614158",
+    "identifiers": {
+      "P1330": "46ec6044-6c57-4ebe-8c1e-762f19b66340",
+      "P1762": "211.221.1"
+    },
+    "name": "atabaque",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q615403": {
+    "group": "Q615403",
+    "identifiers": {
+      "P1330": "c1b42be7-f713-449b-a3a4-925351b5acbc",
+      "P1762": "421.221.12",
+      "P3763": "4026"
+    },
+    "name": "tin whistle",
+    "priority": false,
+    "sitelinks": 40
+  },
+  "Q615941": {
+    "group": "Q615941",
+    "identifiers": {
+      "P1330": "984e4a24-7d34-4661-a6e4-0a28374ff89f"
+    },
+    "name": "Stroh violin",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q623509": {
+    "group": "Q623509",
+    "identifiers": {
+      "P1330": "30cb46c6-2694-4348-a7c6-3fb12666d7e5",
+      "P1762": "321.321-71"
+    },
+    "name": "rebab",
+    "priority": false,
+    "sitelinks": 37
+  },
+  "Q623941": {
+    "group": "Q81982",
+    "identifiers": {
+      "P1330": "42d9a141-2a20-4c6d-bdb9-ab7e7e4bec42",
+      "P1762": "314.122-6-8",
+      "P3763": "2256"
+    },
+    "name": "spinet",
+    "priority": false,
+    "sitelinks": 36
+  },
+  "Q626035": {
+    "group": "Q626035",
+    "identifiers": {
+      "P1330": "340b8043-e3c4-443e-afb8-7fce24fe0ce4",
+      "P1762": "111.212",
+      "P3763": "2968"
+    },
+    "name": "glockenspiel",
+    "priority": false,
+    "sitelinks": 41
+  },
+  "Q628428": {
+    "group": "Q628428",
+    "identifiers": {
+      "P1330": "1a03e9a1-f81f-40ce-9d57-65d6c1b9dcb3",
+      "P1762": "111.243",
+      "P3763": "2730"
+    },
+    "name": "slit drum",
+    "priority": false,
+    "sitelinks": 27
+  },
+  "Q638182": {
+    "group": "Q638182",
+    "identifiers": {
+      "P1330": "2db86733-2865-4053-ad8c-da93505275cc",
+      "P1762": "321.322-71",
+      "P3763": "3576"
+    },
+    "name": "arpeggione",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q639717": {
+    "group": "Q639717",
+    "identifiers": {
+      "P1330": "f10484f0-5905-4f0b-bb0b-db91653ab6e9",
+      "P1762": "531.1",
+      "P3763": "2226"
+    },
+    "name": "trautonium",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q64038": {
+    "basis": "Acoustic fretted guitar, ukulele and related shapes. A fretted pluck drives a wooden bridge and hollow waisted body, including re-entrant tunings.",
+    "group": "Q6607",
+    "identifiers": {
+      "P1330": "31c3f6cc-d49c-4d63-8b85-576a545d33f2",
+      "P1762": "321.322"
+    },
+    "name": "baritone guitar",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q64166304": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "0b9d87fa-93fa-4956-8b6a-a419566cc915",
+      "P1762": "513",
+      "P3763": "3235"
+    },
+    "name": "The peak instrument, Bass.",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q645977": {
+    "group": "Q645977",
+    "identifiers": {
+      "P1330": "822083c6-d93d-4b5e-8117-33bf763096e8",
+      "P1762": "321.321",
+      "P3763": "3384"
+    },
+    "name": "komuz",
+    "priority": false,
+    "sitelinks": 24
+  },
+  "Q656766": {
+    "group": "Q8343",
+    "identifiers": {
+      "P1330": "eaa3713d-162a-42ed-bcd8-4185a68defbf",
+      "P1762": "422.211.2",
+      "P3763": "3828"
+    },
+    "name": "alto clarinet",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q659216": {
+    "group": "class",
+    "identifiers": {
+      "P1762": "4",
+      "P3763": "4310"
+    },
+    "name": "aerophone",
+    "priority": false,
+    "sitelinks": 43
+  },
+  "Q6607": {
+    "basis": "Acoustic fretted guitar, ukulele and related shapes. A fretted pluck drives a wooden bridge and hollow waisted body, including re-entrant tunings.",
+    "group": "Q6607",
+    "identifiers": {
+      "P1330": "63021302-86cd-4aee-80df-2270d54f4978",
+      "P1762": "321.322-5-6",
+      "P3763": "3237"
+    },
+    "name": "guitar",
+    "priority": true,
+    "sitelinks": 212
+  },
+  "Q6610630": {
+    "group": "Q6610630",
+    "identifiers": {
+      "P1330": "2bf75d8e-68f0-4e58-8042-3835265034c1",
+      "P1762": "111.241.2",
+      "P3763": "2978"
+    },
+    "name": "steelpan",
+    "priority": false,
+    "sitelinks": 29
+  },
+  "Q664055": {
+    "group": "Q664055",
+    "identifiers": {
+      "P1762": "321.311",
+      "P3763": "3188"
+    },
+    "name": "masenqo",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q666971": {
+    "group": "Q666971",
+    "identifiers": {
+      "P1330": "d00cec5f-f9bc-4235-a54f-6639a02d4e4c",
+      "P1762": "412.22",
+      "P3763": "3826"
+    },
+    "name": "bullroarer",
+    "priority": false,
+    "sitelinks": 27
+  },
+  "Q667047": {
+    "group": "Q40125",
+    "identifiers": {
+      "P1330": "cb2793f8-cbab-4eec-b54c-b5ee77956caf",
+      "P1762": "321.322-71",
+      "P3763": "3609"
+    },
+    "name": "violone",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q6685124": {
+    "group": "Q6685124",
+    "identifiers": {
+      "P1330": "4ddf3737-9ef2-49c4-9de2-697a19884463",
+      "P1762": "321.321-5",
+      "P3763": "3413"
+    },
+    "name": "pipa",
+    "priority": false,
+    "sitelinks": 45
+  },
+  "Q669370": {
+    "group": "Q669370",
+    "identifiers": {
+      "P1762": "321.321-71",
+      "P3763": "3151"
+    },
+    "name": "lahuta",
+    "priority": false,
+    "sitelinks": 39
+  },
+  "Q675382": {
+    "group": "Q675382",
+    "identifiers": {
+      "P1330": "9e5409ce-4bdd-4a49-b060-a3e2cef58336",
+      "P1762": "422.111",
+      "P3763": "4206"
+    },
+    "name": "guan",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q677921": {
+    "group": "Q677921",
+    "identifiers": {
+      "P1330": "b4f112c3-d666-47f2-bb85-bae28572ca13",
+      "P1762": "422.112",
+      "P3763": "4258"
+    },
+    "name": "shawm",
+    "priority": false,
+    "sitelinks": 35
+  },
+  "Q678090": {
+    "basis": "Acoustic fretted guitar, ukulele and related shapes. A fretted pluck drives a wooden bridge and hollow waisted body, including re-entrant tunings.",
+    "group": "Q6607",
+    "identifiers": {
+      "P1330": "d5cc3c69-218e-449a-b80d-8bd7a61311a1",
+      "P1762": "321.322-5"
+    },
+    "name": "12-string guitar",
+    "priority": false,
+    "sitelinks": 27
+  },
+  "Q685206": {
+    "group": "Q685206",
+    "identifiers": {
+      "P1330": "2d8ec312-6373-4c11-acc5-18e9a9b788b0",
+      "P1762": "423.121.12",
+      "P3763": "4372"
+    },
+    "name": "alphorn",
+    "priority": false,
+    "sitelinks": 38
+  },
+  "Q685663": {
+    "alternative": "Q8355",
+    "basis": "A transducer converts bowed string motion.",
+    "group": "Q685663",
+    "identifiers": {
+      "P1330": "5f4d4cf9-40fb-494d-8266-747b0289a84d",
+      "P1762": "513",
+      "P3763": "3568"
+    },
+    "name": "electric violin",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q687406": {
+    "group": "Q687406",
+    "identifiers": {
+      "P1330": "97d2aa1e-b5e6-4930-ab0e-f2cfe508b253",
+      "P1762": "321.321-6",
+      "P3763": "3441"
+    },
+    "name": "sarod",
+    "priority": false,
+    "sitelinks": 34
+  },
+  "Q692640": {
+    "basis": "Bowed violin family. A bowed string, fretless board, bridge and soundpost remain the common action at different registers and playing positions.",
+    "group": "Q8355",
+    "identifiers": {
+      "P1330": "6afeed40-2392-43c4-87a0-44d0f58fea6d",
+      "P1762": "321.322-71",
+      "P3763": "3112"
+    },
+    "name": "octobass",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q7108425": {
+    "group": "brand",
+    "identifiers": {
+      "P1330": "cd61c818-2937-442d-a12e-a02baefa7848"
+    },
+    "name": "Otamatone",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q717407": {
+    "group": "Q717407",
+    "identifiers": {
+      "P1330": "73ab72a3-039d-422a-8ce8-a0f8211bd022",
+      "P1762": "312.22-5",
+      "P3763": "3661"
+    },
+    "name": "kayagum",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q717773": {
+    "group": "Q717773",
+    "identifiers": {
+      "P1330": "2dd967cd-104e-4696-8a70-0f6fd37779e7",
+      "P1762": "321.321-6",
+      "P3763": "3317"
+    },
+    "name": "bağlama",
+    "priority": false,
+    "sitelinks": 49
+  },
+  "Q719120": {
+    "basis": "Acoustic fretted guitar, ukulele and related shapes. A fretted pluck drives a wooden bridge and hollow waisted body, including re-entrant tunings.",
+    "group": "Q6607",
+    "identifiers": {
+      "P1330": "43f378cf-b099-46da-8ec3-a39b6f5e5258",
+      "P1762": "321.322-5"
+    },
+    "name": "classical guitar",
+    "priority": false,
+    "sitelinks": 48
+  },
+  "Q723720": {
+    "group": "Q723720",
+    "identifiers": {
+      "P1330": "6e6329ed-27c0-4ace-a6fd-bfc03ae68a40",
+      "P1762": "312.22"
+    },
+    "name": "guqin",
+    "priority": false,
+    "sitelinks": 37
+  },
+  "Q726303": {
+    "group": "Q726303",
+    "identifiers": {
+      "P1330": "2a01b8d1-7abd-466d-be5f-435263bdd76a",
+      "P1762": "312.22-5",
+      "P3763": "3724"
+    },
+    "name": "guzheng",
+    "priority": false,
+    "sitelinks": 31
+  },
+  "Q726306": {
+    "group": "Q726306",
+    "identifiers": {
+      "P1330": "988026a0-2cb7-42bb-9407-9110874fa401",
+      "P1762": "321.313",
+      "P3763": "3134"
+    },
+    "name": "erhu",
+    "priority": false,
+    "sitelinks": 45
+  },
+  "Q7315415": {
+    "group": "Q281460",
+    "identifiers": {
+      "P3763": "5769"
+    },
+    "name": "residence organ",
+    "priority": false,
+    "sitelinks": 5
+  },
+  "Q733370": {
+    "group": "Q733370",
+    "identifiers": {
+      "P1330": "a6a6d1b0-5d8a-4f8b-a89d-a6b6c5f8a1b0",
+      "P1762": "312.11",
+      "P3763": "3706"
+    },
+    "name": "valiha",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q734687": {
+    "group": "brand",
+    "identifiers": {
+      "P1330": "44b6cb78-ac8c-4caa-bde1-747802a3b130"
+    },
+    "name": "Minimoog",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q736874": {
+    "group": "Q736874",
+    "identifiers": {
+      "P1330": "018753b1-f9d2-4d14-b66e-c348aa49a89c",
+      "P1762": "422.212",
+      "P3763": "4276"
+    },
+    "name": "tárogató",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q737520": {
+    "group": "Q737520",
+    "identifiers": {
+      "P1330": "3f7302e4-f10f-4905-8d71-ef61141da383",
+      "P1762": "321.321-71",
+      "P3763": "3202"
+    },
+    "name": "rebec",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q737917": {
+    "group": "Q737917",
+    "identifiers": {
+      "P1330": "e5e6de9d-bde7-4340-a591-f1c55c658c2c",
+      "P1762": "422.111",
+      "P3763": "6292"
+    },
+    "name": "duduk",
+    "priority": false,
+    "sitelinks": 49
+  },
+  "Q74207": {
+    "basis": "Paired steel courses plucked over frets on a bowl or carved body. Scale length and tuning vary.",
+    "group": "Q302497",
+    "identifiers": {
+      "P1330": "6bfa53af-7c17-47d2-9778-f31a4ab5fb91",
+      "P1762": "321.321-6"
+    },
+    "name": "mandola",
+    "priority": false,
+    "sitelinks": 27
+  },
+  "Q742168": {
+    "group": "Q742168",
+    "identifiers": {
+      "P1330": "443c51d5-44ca-4ed5-bda8-d405e9d43270",
+      "P1762": "423.213",
+      "P3763": "4357"
+    },
+    "name": "serpent",
+    "priority": false,
+    "sitelinks": 35
+  },
+  "Q742180": {
+    "group": "Q742180",
+    "identifiers": {
+      "P1330": "b47bdb4e-59ee-42d3-96ef-a1f0fdd61148",
+      "P1762": "321.322-71",
+      "P3763": "3608"
+    },
+    "name": "viola d'amore",
+    "priority": false,
+    "sitelinks": 32
+  },
+  "Q743659": {
+    "group": "brand",
+    "identifiers": {
+      "P1330": "aa3b54ec-9cc8-409c-a2d9-f960e65bf5f5",
+      "P1762": "511"
+    },
+    "name": "Rhodes piano",
+    "priority": false,
+    "sitelinks": 29
+  },
+  "Q743836": {
+    "group": "Q743836",
+    "identifiers": {
+      "P1330": "8460bc93-953f-4a48-9106-485d5703ec6f",
+      "P1762": "421.111.1"
+    },
+    "name": "ney",
+    "priority": false,
+    "sitelinks": 36
+  },
+  "Q744831": {
+    "group": "Q744831",
+    "identifiers": {
+      "P1330": "f689271c-37bc-4c49-92a3-a14b15ee5d0e"
+    },
+    "name": "mridangam",
+    "priority": false,
+    "sitelinks": 34
+  },
+  "Q748119": {
+    "basis": "Acoustic fretted guitar, ukulele and related shapes. A fretted pluck drives a wooden bridge and hollow waisted body, including re-entrant tunings.",
+    "group": "Q6607",
+    "identifiers": {
+      "P1330": "08450be5-f6d2-46d6-8be0-67087c02162c",
+      "P1762": "321.322-5"
+    },
+    "name": "Baroque guitar",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q748187": {
+    "group": "Q748187",
+    "identifiers": {
+      "P1330": "c7651f8a-ce7e-494a-9764-cbdd2d9817c3",
+      "P1762": "311.121.221",
+      "P3763": "3525"
+    },
+    "name": "berimbau",
+    "priority": false,
+    "sitelinks": 31
+  },
+  "Q748455": {
+    "group": "Q748455",
+    "identifiers": {
+      "P1330": "537a8fb2-a92e-420f-b0a8-22a6ed2f038e",
+      "P1762": "111.221",
+      "P3763": "2520"
+    },
+    "name": "cajón",
+    "priority": true,
+    "sitelinks": 37
+  },
+  "Q749247": {
+    "group": "Q749247",
+    "identifiers": {
+      "P1330": "18043a39-9b83-4d83-b9a7-76fc9c6dab3f",
+      "P1762": "423.233.2",
+      "P3763": "4354"
+    },
+    "name": "cimbasso",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q751884": {
+    "group": "Q751884",
+    "identifiers": {
+      "P1330": "298ee599-e2b1-4cc1-b579-5e1c90153004",
+      "P1762": "321.322-5",
+      "P3763": "3252"
+    },
+    "name": "vihuela",
+    "priority": false,
+    "sitelinks": 30
+  },
+  "Q752638": {
+    "group": "Q752638",
+    "identifiers": {
+      "P1330": "e6fa08fe-bcc3-4715-9486-9d642ec38726",
+      "P1762": "421.222.11-9",
+      "P3763": "4485"
+    },
+    "name": "barrel organ",
+    "priority": false,
+    "sitelinks": 43
+  },
+  "Q754186": {
+    "alternative": "Q5994",
+    "basis": "Insertions alter the mechanical boundary conditions of the struck strings.",
+    "group": "Q754186",
+    "identifiers": {
+      "P1330": "4d256d61-4f35-49c4-a054-9cb78b417583"
+    },
+    "name": "prepared piano",
+    "priority": false,
+    "sitelinks": 29
+  },
+  "Q754518": {
+    "group": "brand",
+    "identifiers": {
+      "P1330": "f5f66443-cb91-4845-a02e-207b33bf67f2"
+    },
+    "name": "Chapman Stick",
+    "priority": false,
+    "sitelinks": 27
+  },
+  "Q76239": {
+    "group": "Q76239",
+    "identifiers": {
+      "P1330": "c6a133d5-c1e0-47d6-bc30-30d102a78893",
+      "P1762": "314.122-4",
+      "P3763": "3729"
+    },
+    "name": "zither",
+    "priority": false,
+    "sitelinks": 53
+  },
+  "Q766461": {
+    "group": "Q766461",
+    "identifiers": {
+      "P1330": "f12c315c-317c-45d3-9dc0-c703d6486e40",
+      "P1762": "321.22",
+      "P3763": "3495"
+    },
+    "name": "crwth",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q775570": {
+    "group": "Q775570",
+    "identifiers": {
+      "P1330": "2b75a5bc-f9ce-49e8-ace8-35e5925fff4a",
+      "P1762": "111.242.11",
+      "P3763": "2389"
+    },
+    "name": "cowbell",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q778999": {
+    "group": "Q778999",
+    "identifiers": {
+      "P1762": "423.121.22",
+      "P3763": "4411"
+    },
+    "name": "lur",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q779650": {
+    "basis": "Conical low brass with valves. The bell, bore size and register change.",
+    "group": "Q131168",
+    "identifiers": {
+      "P1330": "0d19007b-a5b9-4121-8717-291ba0ecd9b2",
+      "P1762": "423.232"
+    },
+    "name": "helicon",
+    "priority": false,
+    "sitelinks": 30
+  },
+  "Q787557": {
+    "group": "class",
+    "identifiers": {
+      "P1762": "423.232.2",
+      "P3763": "4318"
+    },
+    "name": "saxhorn",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q789141": {
+    "group": "Q789141",
+    "identifiers": {
+      "P1330": "a48d42b3-0fa9-45f2-933d-2770f4ca273f",
+      "P1762": "111.212",
+      "P3763": "3063"
+    },
+    "name": "balafon",
+    "priority": false,
+    "sitelinks": 35
+  },
+  "Q78987": {
+    "basis": "Electric guitar and electric bass. The fretted string drives magnetic pickups across different registers.",
+    "group": "Q78987",
+    "identifiers": {
+      "P1330": "7ee8ebf5-3aed-4fc8-8004-49f4a8c45a87",
+      "P1762": "513",
+      "P3763": "3236"
+    },
+    "name": "electric guitar",
+    "priority": true,
+    "sitelinks": 88
+  },
+  "Q790312": {
+    "group": "Q790312",
+    "identifiers": {
+      "P1762": "321.2",
+      "P3763": "3487"
+    },
+    "name": "barbiton",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q790468": {
+    "basis": "Conical low brass with valves. The bell, bore size and register change.",
+    "group": "Q131168",
+    "identifiers": {
+      "P1330": "f28d6657-bc51-494f-84d0-553ef1ad0376",
+      "P1762": "423.232",
+      "P3763": "5715"
+    },
+    "name": "baritone horn",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q79838": {
+    "group": "Q79838",
+    "identifiers": {
+      "P1330": "bdf08ac2-b9c2-4391-85e5-9a7716bdd690",
+      "P1762": "412.132",
+      "P3763": "3732"
+    },
+    "name": "accordion",
+    "priority": true,
+    "sitelinks": 113
+  },
+  "Q7997355": {
+    "group": "Q7997355",
+    "identifiers": {
+      "P1330": "f7306552-f9fc-44f0-8d62-0b48f4c4c278",
+      "P3763": "2649"
+    },
+    "name": "kanjira",
+    "priority": false,
+    "sitelinks": 23
+  },
+  "Q80019": {
+    "basis": "Bowed violin family. A bowed string, fretless board, bridge and soundpost remain the common action at different registers and playing positions.",
+    "group": "Q8355",
+    "identifiers": {
+      "P1330": "7bd32b95-416f-4244-a98b-1311ec69c7db",
+      "P1762": "321.322-71",
+      "P3763": "3111"
+    },
+    "name": "double bass",
+    "priority": false,
+    "sitelinks": 87
+  },
+  "Q80284": {
+    "basis": "Bowed violin family. A bowed string, fretless board, bridge and soundpost remain the common action at different registers and playing positions.",
+    "group": "Q8355",
+    "identifiers": {
+      "P1330": "377e007a-33fe-4825-9bef-136cf5cf581a",
+      "P1762": "321.322-71",
+      "P3763": "3561"
+    },
+    "name": "viola",
+    "priority": false,
+    "sitelinks": 93
+  },
+  "Q804099": {
+    "group": "Q79838",
+    "identifiers": {
+      "P1330": "087fd82c-cbf6-4e46-8f7c-11ef3a63cbd9",
+      "P1762": "421.221-12",
+      "P3763": "6795"
+    },
+    "name": "bayan",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q804161": {
+    "group": "Q804161",
+    "identifiers": {
+      "P1330": "41e8a9c1-f860-40c7-a066-ed1b71f35b68",
+      "P1762": "321.322-5"
+    },
+    "name": "bajo sexto",
+    "priority": true,
+    "sitelinks": 11
+  },
+  "Q8076": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "ab2edb77-e1ff-406b-bdf4-7c4d659a554e"
+    },
+    "name": "video game console",
+    "priority": false,
+    "sitelinks": 83
+  },
+  "Q808218": {
+    "group": "Q9798",
+    "identifiers": {
+      "P1330": "d3a04358-70f8-4c43-b722-c3cf6cc218ae",
+      "P1762": "422.212-71",
+      "P3763": "4343"
+    },
+    "name": "baritone saxophone",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q808573": {
+    "group": "Q8350",
+    "identifiers": {
+      "P1330": "0d012882-abbf-4c93-8fa8-494a192dcca0",
+      "P1762": "423.22",
+      "P3763": "2221"
+    },
+    "name": "sackbut",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q808578": {
+    "basis": "Bowed violin family. A bowed string, fretless board, bridge and soundpost remain the common action at different registers and playing positions.",
+    "group": "Q8355",
+    "identifiers": {
+      "P1762": "321.322-71"
+    },
+    "name": "Baroque violin",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q810447": {
+    "group": "class",
+    "identifiers": {
+      "P1330": "6505f98c-f698-4406-8bf4-8ca43d05c36f"
+    },
+    "name": "bass instrument",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q810515": {
+    "group": "Q8343",
+    "identifiers": {
+      "P1330": "f93d6f87-6447-4d10-8bfd-08500dfcdb33",
+      "P1762": "422.211.2",
+      "P3763": "3834"
+    },
+    "name": "basset horn",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q810551": {
+    "group": "Q9798",
+    "identifiers": {
+      "P1330": "9447c0af-5569-48f2-b4c5-241105d58c91",
+      "P1762": "422.212-71",
+      "P3763": "4344"
+    },
+    "name": "bass saxophone",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q816793": {
+    "group": "Q816793",
+    "identifiers": {
+      "P1330": "e9bb7775-e8a7-4daa-8c0f-6ef364f105ee",
+      "P1762": "211.3"
+    },
+    "name": "bendir",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q8192099": {
+    "group": "Q8192099",
+    "identifiers": {
+      "P1762": "111.242.121"
+    },
+    "name": "bonshō",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q81982": {
+    "group": "Q81982",
+    "identifiers": {
+      "P1330": "bfe379dc-1d65-4862-acd8-60d53bb963a2",
+      "P1762": "314.122-6-8",
+      "P3763": "2251"
+    },
+    "name": "harpsichord",
+    "priority": false,
+    "sitelinks": 93
+  },
+  "Q829729": {
+    "group": "Q829729",
+    "identifiers": {
+      "P1330": "1b165fa4-8510-4a3e-a2b5-2d38baf55176",
+      "P1762": "321.321",
+      "P3763": "3325"
+    },
+    "name": "biwa",
+    "priority": false,
+    "sitelinks": 33
+  },
+  "Q831698": {
+    "group": "Q831698",
+    "identifiers": {
+      "P1330": "ce0eed13-58d8-4744-8ad0-b7d6182a2d0f"
+    },
+    "name": "drum machine",
+    "priority": false,
+    "sitelinks": 36
+  },
+  "Q83266": {
+    "group": "Q83266",
+    "identifiers": {
+      "P1330": "81b96fc2-932b-4eb7-a17d-b0c4238988e1",
+      "P1762": "423.121.12",
+      "P3763": "5857"
+    },
+    "name": "vuvuzela",
+    "priority": false,
+    "sitelinks": 65
+  },
+  "Q8338": {
+    "group": "Q8338",
+    "identifiers": {
+      "P1330": "1c8f9780-2f16-4891-b66d-bb7aa0820dbd",
+      "P1762": "423.233",
+      "P3763": "4446"
+    },
+    "name": "trumpet",
+    "priority": true,
+    "sitelinks": 143
+  },
+  "Q8343": {
+    "group": "Q8343",
+    "identifiers": {
+      "P1330": "08028095-6dae-4fe0-9f34-284fde19f29b",
+      "P1762": "422.211.2-71",
+      "P3763": "3827"
+    },
+    "name": "clarinet",
+    "priority": true,
+    "sitelinks": 107
+  },
+  "Q8345": {
+    "group": "Q8343",
+    "identifiers": {
+      "P1330": "b7d71e02-e76c-4483-b394-b29057888131",
+      "P1762": "422.211.2-71",
+      "P3763": "3832"
+    },
+    "name": "bass clarinet",
+    "priority": false,
+    "sitelinks": 30
+  },
+  "Q8347": {
+    "group": "Q8347",
+    "identifiers": {
+      "P1330": "1d865ced-d86a-4277-8914-009740e37887",
+      "P1762": "422.112+422.22-62",
+      "P3763": "3746"
+    },
+    "name": "bagpipe",
+    "priority": false,
+    "sitelinks": 81
+  },
+  "Q8350": {
+    "group": "Q8350",
+    "identifiers": {
+      "P1330": "f6100277-c7b8-4c8d-aa26-d8cd014b6761",
+      "P1762": "423.22",
+      "P3763": "4369"
+    },
+    "name": "trombone",
+    "priority": true,
+    "sitelinks": 90
+  },
+  "Q83509": {
+    "group": "Q11405",
+    "identifiers": {
+      "P1330": "d01ae816-0567-4520-8fcb-8d3b71ef4bdf",
+      "P1762": "421.121.12-71",
+      "P3763": "4029"
+    },
+    "name": "piccolo",
+    "priority": false,
+    "sitelinks": 58
+  },
+  "Q83513": {
+    "group": "Q159998",
+    "identifiers": {
+      "P1330": "5c14a2d9-0906-4a09-b5ab-0020293e430e",
+      "P1762": "422.112-71",
+      "P3763": "3804"
+    },
+    "name": "contrabassoon",
+    "priority": false,
+    "sitelinks": 41
+  },
+  "Q8355": {
+    "basis": "Bowed violin family. A bowed string, fretless board, bridge and soundpost remain the common action at different registers and playing positions.",
+    "group": "Q8355",
+    "identifiers": {
+      "P1330": "089f123c-0f7d-4105-a64e-49de81ca8fa4",
+      "P1762": "321.322-71",
+      "P3763": "3573"
+    },
+    "name": "violin",
+    "priority": true,
+    "sitelinks": 171
+  },
+  "Q835877": {
+    "group": "brand",
+    "identifiers": {
+      "P1330": "d5b46baa-37fc-46cc-b99f-c455ce6e6a9c",
+      "P1762": "111.24"
+    },
+    "name": "Hang",
+    "priority": false,
+    "sitelinks": 35
+  },
+  "Q8371": {
+    "basis": "Bowed violin family. A bowed string, fretless board, bridge and soundpost remain the common action at different registers and playing positions.",
+    "group": "Q8355",
+    "identifiers": {
+      "P1330": "0db03a60-1142-4b25-ab1b-72027d0dc357",
+      "P1762": "321.322-71",
+      "P3763": "3582"
+    },
+    "name": "cello",
+    "priority": true,
+    "sitelinks": 106
+  },
+  "Q8374": {
+    "group": "Q8374",
+    "identifiers": {
+      "P1330": "65194192-8cc9-48c2-ae47-7da3bb934e30",
+      "P1762": "314.122-4",
+      "P3763": "3633"
+    },
+    "name": "cimbalom",
+    "priority": false,
+    "sitelinks": 43
+  },
+  "Q8377": {
+    "group": "Q8377",
+    "identifiers": {
+      "P1330": "1b97909a-6db7-4829-91fd-414338ce28cf",
+      "P1762": "422.112-71",
+      "P3763": "4232"
+    },
+    "name": "oboe",
+    "priority": false,
+    "sitelinks": 89
+  },
+  "Q8380": {
+    "group": "Q8377",
+    "identifiers": {
+      "P1330": "d43cf2e2-cc1f-4448-97f6-7d291c8ebc87",
+      "P1762": "422.112-71",
+      "P3763": "4236"
+    },
+    "name": "oboe d'amore",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q839767": {
+    "group": "Q839767",
+    "identifiers": {
+      "P1330": "f9b9fdfb-24fb-4d28-a6c0-9663a6e76faf",
+      "P1762": "421.221.42",
+      "P3763": "4107"
+    },
+    "name": "xun",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q840920": {
+    "group": "Q840920",
+    "identifiers": {
+      "P1330": "1a9bc5e0-b9f4-46df-8b64-4000b2253211",
+      "P1762": "321.321-5",
+      "P3763": "3473"
+    },
+    "name": "theorbo",
+    "priority": false,
+    "sitelinks": 37
+  },
+  "Q841005": {
+    "group": "Q841005",
+    "identifiers": {
+      "P1330": "52009a6c-156b-40d4-abf5-c46084a7a69b",
+      "P1762": "421.111.12",
+      "P3763": "3984"
+    },
+    "name": "quena",
+    "priority": false,
+    "sitelinks": 29
+  },
+  "Q843679": {
+    "group": "Q843679",
+    "identifiers": {
+      "P1330": "69de43e4-1d92-4b65-8c63-2f9daf485f81",
+      "P1762": "321.322-71",
+      "P3763": "3113"
+    },
+    "name": "vielle",
+    "priority": false,
+    "sitelinks": 26
+  },
+  "Q847911": {
+    "group": "Q847911",
+    "identifiers": {
+      "P1330": "5e17d5f8-65b1-464d-9f90-47259d832507",
+      "P1762": "422.112",
+      "P3763": "4245"
+    },
+    "name": "shehnai",
+    "priority": false,
+    "sitelinks": 37
+  },
+  "Q849052": {
+    "group": "Q849052",
+    "identifiers": {
+      "P1330": "e9f3db08-5360-4dfc-a5f4-0951f39d2be0",
+      "P1762": "412.132",
+      "P3763": "4157"
+    },
+    "name": "sheng",
+    "priority": false,
+    "sitelinks": 38
+  },
+  "Q849349": {
+    "alternative": "Q128309",
+    "basis": "Drums played by hand or stick with no snare or foot mechanism.",
+    "group": "Q849349",
+    "identifiers": {
+      "P1330": "80eb5b78-b3eb-401a-b774-6a922cfee238",
+      "P3763": "6540"
+    },
+    "name": "tom-tom drum",
+    "priority": false,
+    "sitelinks": 27
+  },
+  "Q850118": {
+    "group": "Q850118",
+    "identifiers": {
+      "P1330": "4846eef6-2901-41cf-bae1-a27ff708fc54",
+      "P1762": "111.11",
+      "P3763": "2989"
+    },
+    "name": "claves",
+    "priority": false,
+    "sitelinks": 30
+  },
+  "Q850613": {
+    "group": "Q850613",
+    "identifiers": {
+      "P1762": "423.1",
+      "P3763": "4379"
+    },
+    "name": "buccina",
+    "priority": false,
+    "sitelinks": 22
+  },
+  "Q854664": {
+    "group": "Q854664",
+    "identifiers": {
+      "P1330": "0bcc6b50-1f8b-4c6b-86f3-f2cd61ae5f85",
+      "P3763": "6859"
+    },
+    "name": "gudok",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q859091": {
+    "group": "Q859091",
+    "identifiers": {
+      "P1330": "c5aa7d98-c14d-4ff1-8afb-f8743c62496c"
+    },
+    "name": "ghatam",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q862501": {
+    "group": "Q862501",
+    "identifiers": {
+      "P1330": "51b6b587-43bb-4944-8b98-7fb04404b28a",
+      "P1762": "531.1",
+      "P3763": "2217"
+    },
+    "name": "Ondes Martenot",
+    "priority": false,
+    "sitelinks": 25
+  },
+  "Q862880": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "2706e403-bdef-47d8-9492-6f3ff4f78a0b"
+    },
+    "name": "audio effects unit",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q864778": {
+    "group": "Q864778",
+    "identifiers": {
+      "P1762": "421.111.12",
+      "P3763": "4721"
+    },
+    "name": "quray",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q871633": {
+    "alternative": "Q101401",
+    "basis": "Hand and clapper motion couple at a swinging bell.",
+    "group": "Q871633",
+    "identifiers": {
+      "P1330": "ee376c6e-128d-45be-b060-35e9655a612f",
+      "P1762": "111.242.222",
+      "P3763": "2404"
+    },
+    "name": "handbell",
+    "priority": false,
+    "sitelinks": 23
+  },
+  "Q873588": {
+    "group": "Q873588",
+    "identifiers": {
+      "P1330": "89e4a2ef-172f-4f50-a507-316917a9b98a",
+      "P3763": "3162"
+    },
+    "name": "jinghu",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q877239": {
+    "group": "Q877239",
+    "identifiers": {
+      "P1330": "154ef6da-72e7-4c28-bf98-cf260f145a43",
+      "P1762": "314.122-4",
+      "P3763": "3713"
+    },
+    "name": "yangqin",
+    "priority": false,
+    "sitelinks": 26
+  },
+  "Q891935": {
+    "group": "Q891935",
+    "identifiers": {
+      "P1330": "091ecfa0-a0b7-405c-b14c-82806cccc465",
+      "P1762": "211",
+      "P3763": "4577"
+    },
+    "name": "bombo legűero",
+    "priority": false,
+    "sitelinks": 18
+  },
+  "Q893187": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "ae8e7fca-0be6-4cbc-9f53-7b2263e910ef",
+      "P3763": "3906"
+    },
+    "name": "boatswain's call",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q901239": {
+    "group": "Q901239",
+    "identifiers": {
+      "P1330": "0a9f3342-e58a-4317-bc9b-cd09a7b9df78",
+      "P1762": "422.112",
+      "P3763": "3808"
+    },
+    "name": "sarrusophone",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q902984": {
+    "group": "Q902984",
+    "identifiers": {
+      "P1330": "5dd9c3cb-f206-4248-8c35-35314b739652",
+      "P1762": "423.231-12",
+      "P3763": "4468"
+    },
+    "name": "Wagner tuba",
+    "priority": false,
+    "sitelinks": 24
+  },
+  "Q904646": {
+    "group": "Q904646",
+    "identifiers": {
+      "P1330": "896a4fc8-d9c2-4e02-9c34-9b6fb135c739",
+      "P1762": "314.122-6",
+      "P3763": "3678"
+    },
+    "name": "qanun",
+    "priority": false,
+    "sitelinks": 38
+  },
+  "Q905244": {
+    "group": "Q218802",
+    "identifiers": {
+      "P1330": "448eeddf-37a3-49f3-9e46-d46ccd821aaf",
+      "P1762": "421.112.11"
+    },
+    "name": "sikus",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q908562": {
+    "group": "outside",
+    "identifiers": {
+      "P1330": "1d04494c-a06b-409e-9a95-bde7a94860dd",
+      "P3763": "4977"
+    },
+    "name": "vocoder",
+    "priority": false,
+    "sitelinks": 29
+  },
+  "Q911038": {
+    "group": "Q911038",
+    "identifiers": {
+      "P1330": "a0b1ba6b-6ea7-4489-a4af-c9e23d6e24da",
+      "P1762": "422.112",
+      "P3763": "3806"
+    },
+    "name": "dulcian",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q917571": {
+    "group": "Q917571",
+    "identifiers": {
+      "P1330": "10ee2ae4-d9b6-46af-9250-6d853af7051e",
+      "P1762": "133.2",
+      "P3763": "2364"
+    },
+    "name": "glass harmonica",
+    "priority": false,
+    "sitelinks": 35
+  },
+  "Q918236": {
+    "group": "Q918236",
+    "identifiers": {
+      "P3763": "5770"
+    },
+    "name": "water organ",
+    "priority": false,
+    "sitelinks": 26
+  },
+  "Q922337": {
+    "group": "Q81982",
+    "identifiers": {
+      "P1330": "635db582-10ba-4488-8574-0a616090b599",
+      "P1762": "314.122-6-8",
+      "P3763": "2257"
+    },
+    "name": "virginal",
+    "priority": false,
+    "sitelinks": 32
+  },
+  "Q930342": {
+    "group": "Q930342",
+    "identifiers": {
+      "P1330": "2b2fa61b-2eae-4bf1-a0c0-37c5638b0660",
+      "P1762": "112.13+133.1",
+      "P3763": "6827"
+    },
+    "name": "rainstick",
+    "priority": false,
+    "sitelinks": 23
+  },
+  "Q930367": {
+    "group": "Q930367",
+    "identifiers": {
+      "P1330": "e1b9fc01-a349-444f-b798-9893b5af83f4",
+      "P1762": "422.111.2",
+      "P3763": "4189"
+    },
+    "name": "crumhorn",
+    "priority": false,
+    "sitelinks": 19
+  },
+  "Q930531": {
+    "basis": "Acoustic fretted guitar, ukulele and related shapes. A fretted pluck drives a wooden bridge and hollow waisted body, including re-entrant tunings.",
+    "group": "Q6607",
+    "identifiers": {
+      "P1330": "9483eb06-fd5a-4792-844f-72bc4cb1c0a1",
+      "P1762": "321.322-5"
+    },
+    "name": "flamenco guitar",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q930827": {
+    "alternative": "Q12460259",
+    "basis": "Short resonators and beating reeds use a different excitation from a free reed.",
+    "group": "Q930827",
+    "identifiers": {
+      "P1330": "fc02e955-db77-4854-908e-efb04b1ab6a3",
+      "P3763": "2237"
+    },
+    "name": "regal",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q936590": {
+    "group": "Q936590",
+    "identifiers": {
+      "P1330": "96c87e0e-4a33-4abe-b6fb-e7a3a3f67229",
+      "P1762": "211.2",
+      "P3763": "2573"
+    },
+    "name": "dholak",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q93985": {
+    "alternative": "Q128309",
+    "basis": "A crash plate is a cymbal.",
+    "group": "Q190172",
+    "identifiers": {
+      "P1762": "111.24",
+      "P3763": "2469"
+    },
+    "name": "crash cymbal",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q940274": {
+    "group": "Q940274",
+    "identifiers": {
+      "P1330": "a7e6594b-d952-4732-9410-3eb41a60605c",
+      "P1762": "211.212.11"
+    },
+    "name": "surdo",
+    "priority": false,
+    "sitelinks": 15
+  },
+  "Q941492": {
+    "group": "Q941492",
+    "identifiers": {
+      "P1330": "961a2c0d-5ca6-476f-85d2-af19e0559f89",
+      "P1762": "321.321-6",
+      "P3763": "6715"
+    },
+    "name": "domra",
+    "priority": false,
+    "sitelinks": 24
+  },
+  "Q943438": {
+    "group": "Q943438",
+    "identifiers": {
+      "P1330": "3e439f48-e677-4aea-b064-b1436476d7b3",
+      "P1762": "111.222",
+      "P3763": "3006"
+    },
+    "name": "txalaparta",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q944412": {
+    "group": "Q944412",
+    "identifiers": {
+      "P1330": "c0727528-4b67-4e8f-9494-22ecf9816fd7",
+      "P1762": "321.22"
+    },
+    "name": "Kinnor",
+    "priority": false,
+    "sitelinks": 17
+  },
+  "Q954753": {
+    "group": "Q954753",
+    "identifiers": {
+      "P1330": "a140a41d-16eb-487d-ba31-d82fd16e14b3",
+      "P1762": "112.24",
+      "P3763": "3011"
+    },
+    "name": "ratchet",
+    "priority": false,
+    "sitelinks": 33
+  },
+  "Q956406": {
+    "group": "Q956406",
+    "identifiers": {
+      "P1762": "112.1"
+    },
+    "name": "jingle bell",
+    "priority": false,
+    "sitelinks": 34
+  },
+  "Q957212": {
+    "group": "Q957212",
+    "identifiers": {
+      "P1330": "ec7a5fbf-f374-4bdb-8c1d-fabc7a8424c0",
+      "P1762": "111.243",
+      "P3763": "5700"
+    },
+    "name": "wood block",
+    "priority": false,
+    "sitelinks": 20
+  },
+  "Q959769": {
+    "group": "Q959769",
+    "identifiers": {
+      "P1330": "a4711cb9-800f-4b6b-b7fc-23fd1d494d9b",
+      "P1762": "312.322",
+      "P3763": "3708"
+    },
+    "name": "veena",
+    "priority": false,
+    "sitelinks": 41
+  },
+  "Q960389": {
+    "group": "Q960389",
+    "identifiers": {
+      "P1330": "1ebfe130-b68c-452a-8ee3-81b430d13ca3",
+      "P1762": "421.121.32",
+      "P3763": "3900"
+    },
+    "name": "bansuri",
+    "priority": false,
+    "sitelinks": 35
+  },
+  "Q963334": {
+    "alternative": "Q128309",
+    "basis": "A foot pedal closes opposed cymbals while a stick can strike the upper plate.",
+    "group": "Q963334",
+    "identifiers": {
+      "P1330": "6d328aab-3bee-4d9d-b400-e1e71ff96f37"
+    },
+    "name": "hi-hat",
+    "priority": false,
+    "sitelinks": 28
+  },
+  "Q977922": {
+    "group": "Q977922",
+    "identifiers": {
+      "P3763": "4495"
+    },
+    "name": "Orchestrion",
+    "priority": false,
+    "sitelinks": 21
+  },
+  "Q9798": {
+    "group": "Q9798",
+    "identifiers": {
+      "P1330": "a9ed16cd-b8cb-4256-9c41-93f5f0458c49",
+      "P1762": "422.212-71",
+      "P3763": "4346"
+    },
+    "name": "saxophone",
+    "priority": true,
+    "sitelinks": 112
+  },
+  "Q980383": {
+    "group": "Q229205",
+    "identifiers": {
+      "P1330": "1ed558ad-1628-4e5f-8d14-e18e54375cd5",
+      "P1762": "321.321-5",
+      "P3763": "3460"
+    },
+    "name": "surbahar",
+    "priority": false,
+    "sitelinks": 16
+  },
+  "Q996531": {
+    "group": "Q996531",
+    "identifiers": {
+      "P1330": "e4f188db-5bb8-4d22-ac90-a76877fb4ea6",
+      "P1762": "423.1",
+      "P3763": "4129"
+    },
+    "name": "post horn",
+    "priority": false,
+    "sitelinks": 25
+  }
+}
