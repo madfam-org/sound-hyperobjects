@@ -1,0 +1,209 @@
+// SPDX-License-Identifier: MIT
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+import { Renderer, render, wav } from "./audio.mjs";
+import { observer, pitchColour, trace } from "./motion.mjs";
+import { prepare } from "./perform.mjs";
+import { excursion, frequency, intensity, phrasing } from "./phrasing.mjs";
+
+function load(slug) {
+	const tmp = mkdtempSync(join(tmpdir(), "instrument-"));
+	try {
+		const path = join(tmp, "program.json");
+		const root =
+			process.env.SOUND_COMMONS_ROOT ??
+			fileURLToPath(new URL("../../../", import.meta.url));
+		execFileSync(process.env.PYTHON ?? "python", [
+			"-m",
+			"hyperobjects_sound.cli",
+			"program",
+			join(root, slug, "sound.graph.json"),
+			"--out",
+			path,
+		]);
+		return JSON.parse(readFileSync(path, "utf8"));
+	} finally {
+		rmSync(tmp, { recursive: true });
+	}
+}
+
+const program = load("classical-guitar");
+const pluck = (options = {}, i = 100) =>
+	prepare(program, i, { seconds: 0.342, seed: 2103, ...options });
+const maximum = (arr) => arr.reduce((n, x) => Math.max(n, Math.abs(x)), 0);
+const diff = (a, b) => maximum(a.map((x, i) => x - b[i]));
+
+test("a fretted contact changes the active span, resonance and stereo pressure", () => {
+	const a = pluck({}, 100),
+		b = pluck({}, 112);
+	assert.equal(a.port.label.en.split(" ")[0], "E2");
+	assert.ok(Math.abs(b.f0 / a.f0 - 2) < 0.07);
+	const open = observer(a)(0.04).span[0],
+		stopped = observer(b)(0.04).span[0];
+	assert.ok(Math.abs(stopped.mm / open.mm - 0.5) < 0.01);
+	assert.equal(open.kind, "wire");
+	assert.equal(open.points[0], 0);
+	assert.equal(open.points.at(-1), 0);
+	const [left, right] = render(a);
+	assert.ok(diff(left, right) > 0.00001);
+	assert.ok(diff(left, render(b)[0]) > 0.01);
+});
+
+test("release, gesture, contact, calibration and bridge admittance change the result", () => {
+	const baseline = render(pluck())[0];
+	for (const options of [
+		{ velocity: 0.24 },
+		{ contact: 0.23 },
+		{ hardness: 0.92 },
+		{ calibration: 0 },
+		{ gate: 0.04 },
+		{ sympathy: 0 },
+	]) {
+		const y = render(pluck(options))[0];
+		assert.ok(diff(y, baseline) > 0.000001, JSON.stringify(options));
+	}
+	const changed = structuredClone(program);
+	for (const m of changed.instrument.radiation) m[0] *= 1.12;
+	const y = render(prepare(changed, 100, { seconds: 0.342, seed: 2103 }))[0];
+	assert.ok(diff(y, baseline) > 0.0001);
+	const silent = render(pluck({ velocity: 0 }));
+	assert.ok(silent.every((ch) => ch.every((x) => x === 0)));
+	const stopped = render(pluck({ gate: 0.02, release: 0.046 }))[0];
+	assert.equal(maximum(stopped.subarray(48000 * 0.14)), 0);
+});
+
+test("whole and streamed renders are sample-identical at arbitrary boundaries", () => {
+	for (const rate of [44100, 48000, 96000]) {
+		const voice = pluck({ rate });
+		const reference = render(voice);
+		const { fit, ...transport } = voice;
+		assert.ok(fit);
+		const r = new Renderer(structuredClone(transport));
+		let previous = 0;
+		for (const n of [1, 127, 257, 222, 4096, 0, 2, 371, 111, 60000]) {
+			const out = r.read(n);
+			for (let i = 0; i < out.length; i++)
+				assert.deepEqual(out[i], reference[i].slice(previous, previous + n));
+			previous += out[0].length;
+		}
+		assert.equal(r.remaining, 0);
+		assert.equal(r.read(2)[0].length, 0);
+		assert.throws(() => r.read(-1));
+		assert.ok(
+			reference.every((ch) => maximum(ch) < 1 && ch.every(Number.isFinite)),
+		);
+	}
+});
+
+test("wire and spatial soundboard survive forward and reverse seeks on the same sample clock", () => {
+	const v = pluck({ live: true });
+	const see = observer(v);
+	const t = 1159 / v.c.rate;
+	const attack = structuredClone(see(t));
+	assert.equal(attack.frame, 1159);
+	const { surface, points } = attack.board;
+	assert.equal(points.length, surface.solid.length);
+	assert.ok(maximum(points) > 0);
+	assert.ok(points.every((x, j) => surface.solid[j] || x === 0));
+	const later = see(t + 0.0005);
+	assert.ok(diff(attack.span[0].points, later.span[0].points) > 0.00001);
+	assert.ok(diff(points, later.board.points) > 0.00001);
+	const after = see(v.c.seconds + 0.5);
+	assert.equal(after.energy, 0);
+	assert.equal(maximum(after.board.points), 0);
+	assert.deepEqual(see(t), attack);
+});
+
+test("pressure trace preserves peaks and identifies uncaptured intervals", () => {
+	const a = Float32Array.of(0, 0, -0.25, 1, 0, 0, 0.25, 0, 0);
+	const b = trace(a, 4, 8, 3);
+	assert.equal(b.count, 9);
+	assert.equal(b.peak, 1);
+	assert.equal(b.low[0], -0.25);
+	assert.equal(b.high[0], 1);
+	assert.ok(Math.abs(b.rms - Math.sqrt(1.125 / 9)) < 1e-10);
+	const start = trace(a, 0, 4, 5);
+	assert.deepEqual([...start.valid], [0, 0, 1, 1, 1]);
+	assert.equal(start.peak, 0.25);
+	assert.equal(Math.max(...start.high), 0);
+	assert.equal(start.high.at(-1), -0.25);
+	assert.throws(() => trace(a, 0, 1, 1));
+	assert.throws(() => trace(a, 0, Number.NaN));
+});
+
+test("pitch hue wraps at the octave and reports tuning offsets separately", () => {
+	assert.equal(pitchColour(440).hue, pitchColour(880).hue);
+	assert.equal(pitchColour(440).note, 69);
+	assert.ok(
+		Math.abs(pitchColour(440 * 2 ** (0.25 / 12)).deviation - 25) < 0.00001,
+	);
+	assert.throws(() => pitchColour(0));
+});
+
+test("24-bit stereo PCM has exact chunk lengths, signed endpoints and bounded dither", () => {
+	const v = pluck();
+	const channels = render(v);
+	const data = wav(channels, v.c.rate);
+	const file = Buffer.from(data);
+	assert.equal(file.toString("ascii", 0, 4), "RIFF");
+	assert.equal(file.readUInt32LE(24), 48000);
+	assert.equal(file.readUInt16LE(34), 24);
+	assert.equal(file.readUInt32LE(40), 6 * v.c.frames);
+	assert.equal(file.length, 44 + 6 * v.c.frames);
+	for (let i = 0; i < v.c.frames; i++)
+		for (let k = 0; k < 2; k++) {
+			const x = file.readIntLE(44 + 6 * i + 3 * k, 3) / 8388608;
+			assert.ok(Math.abs(x - channels[k][i]) < 1.51 / 8388608);
+		}
+	const edge = Buffer.from(wav([[-2, 0, 2]], 48000));
+	assert.equal(edge.readIntLE(44, 3), -8388608);
+	assert.equal(edge.readIntLE(47, 3), 0);
+	assert.equal(edge.readIntLE(50, 3), 8388607);
+	assert.throws(() => wav([[Infinity]], 48000));
+});
+
+test("reject invalid requests before allocating", () => {
+	for (const bad of [
+		{ rate: 8000 },
+		{ seconds: 1000 },
+		{ velocity: -1 },
+		{ cents: 1201 },
+		{ contact: Infinity },
+	]) {
+		assert.throws(() => pluck(bad));
+	}
+	assert.throws(() => pluck({}, 120));
+});
+
+test("sustained modes share the same repeatable pitch trajectory", () => {
+	const net = { origin: { slug: "violin" }, family: "bowed" };
+	const settings = {
+		expression: 0.72,
+		vibrato: 18,
+		speed: 5.4,
+		seed: 101,
+		sustain: true,
+		seconds: 2,
+	};
+	const p = phrasing(net, settings);
+	const c = { ...settings, phase: null, phrase: p };
+	const m = { hz: 440, harmonic: 1, delay: 0, vibrato: 1 };
+	assert.deepEqual(p, phrasing(net, settings));
+	assert.equal(phrasing(net, { ...settings, expression: 0, vibrato: 0 }), null);
+	assert.notDeepEqual(p, phrasing(net, { ...settings, seed: 212 }));
+	const h = 0.0000005;
+	for (const t of [0.0053, 0.359, 0.6612, 1.93371]) {
+		const f = frequency(m, t, c);
+		const measured =
+			440 * (1 + (excursion(p, t + h) - excursion(p, t - h)) / (2 * h));
+		assert.ok(Math.abs(f - measured) < 0.0001);
+		assert.equal(f * 2, frequency({ ...m, hz: 880, harmonic: 2 }, t, c));
+		assert.ok(intensity(m, t, c) > 0);
+		assert.ok(Math.abs(f / 440 - 1) <= 0.03);
+	}
+});
