@@ -138,7 +138,9 @@ See the [grouped development tests](bench/transfer/README.md) for all
 44 fits. Separate studies test [mallet decay](bench/mallets/README.md) and
 [air rise time](bench/observations/README.md).
 [146 additional strikes](bench/strikes/README.md) test the published
-decay settings on other recordings. These numbers describe
+decay settings on other recordings. A further [38 positions](bench/notes/README.md)
+compare bağlama, mandolin and synthesizer graphs with CC0 recordings,
+including the saw and pulse oscillators separately. These numbers describe
 digital signals. No build has been checked against a physical specimen.
 
 Los cincuenta diseños seleccionados permiten 2.716 posiciones de ejecución.
@@ -154,6 +156,9 @@ Los estudios de [percusión](bench/mallets/README.md)
 y [entrada de aire](bench/observations/README.md) se presentan por separado.
 En otra [prueba con 146 golpes](bench/strikes/README.md) comparamos las dos
 versiones publicadas con grabaciones ajenas al ajuste.
+En [otras 38 posiciones](bench/notes/README.md) se comparan el bağlama,
+la mandolina y el sintetizador con grabaciones CC0. En este último se
+pueden examinar los dos osciladores por separado.
 Falta contrastar los modelos con mediciones de instrumentos físicos concretos.
 
 ## Inspect the source

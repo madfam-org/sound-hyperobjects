@@ -10,7 +10,7 @@ vas a tocar con sus nodos, etiquetas y frecuencias. Conserva una toma por
 archivo y anota la configuración. El informe permite revisar las diferencias
 sin modificar el grafo ni certificar una medición física.
 
-[Four additional instrument comparisons](observations/README.md) · [Reserved set](../evaluation/README.md) · [Model limits](../METHODS.md)
+[Four attack comparisons](observations/README.md) · [Bağlama, mandolin and synthesizer](notes/README.md) · [Reserved set](../evaluation/README.md) · [Model limits](../METHODS.md)
 
 ## Start at one playing position
 

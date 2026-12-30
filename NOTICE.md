@@ -73,4 +73,14 @@ adds our note assignments, checksums and comparisons. Join on Freesound ID
 (`sound`) for the individual page, creator, title and archive coordinates.
 No recordings are included.
 
+The [three-instrument comparison](docs/instruments/bench/notes/README.md)
+uses 30 single-note MP3 previews by fcerim, eight attacks from one MP3
+preview by Taku19810729 and 11 AIFFs by Richard Taylor (Modular Samples).
+The [source ledger](docs/instruments/bench/notes/sources.jsonl) credits
+each [CC0](docs/licences/CC0-1.0.txt) entry, including the Freesound page,
+title, file digest and exact selection. The AIFFs also carry the author's
+[public-domain dedication](https://github.com/publicsamples/Moog-Minitaur/blob/5f3d3371ce477560402dc34a0644638586fed2e1/PD%20License.txt).
+The repository includes our assignments, exclusions and measurements.
+The recordings remain with their publishers.
+
 Boundary — [public repository policy](docs/PUBLIC_REPO_BOUNDARY.md).
