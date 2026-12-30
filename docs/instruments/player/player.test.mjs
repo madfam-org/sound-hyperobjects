@@ -11,6 +11,7 @@ import { observer, pitchColour, trace } from "./motion.mjs";
 import { noiseBands, populate } from "./noise.mjs";
 import { envelope, prepare } from "./perform.mjs";
 import { excursion, frequency, intensity, phrasing } from "./phrasing.mjs";
+import { response } from "./response.mjs";
 
 function load(slug) {
 	const tmp = mkdtempSync(join(tmpdir(), "instrument-"));
@@ -405,5 +406,51 @@ test("a calibrated pluck keeps the same modal motion and uncalibrated sound", ()
 	for (const extra of [{ texture: 0 }, { calibration: 0 }]) {
 		const [a, b] = pair(extra);
 		assert.deepEqual(render(a), render(b));
+	}
+});
+
+test("direct and clean fit the same electric string without changing its controls", () => {
+	const guitar = load("electric-guitar");
+	const pluck = (technique, calibration = 1, velocity = 0.3) =>
+		prepare(guitar, 48, { technique, calibration, velocity, seconds: 0.23, seed: 34 });
+	for (const strength of [0.3, 0.45, 0.6]) {
+		const direct = pluck("main", 1, strength);
+		const clean = pluck("clean", 1, strength);
+		assert.equal(direct.f0, clean.f0);
+		assert.deepEqual(direct.ids, clean.ids);
+		const raw = render(direct);
+		assert.deepEqual(raw, render(pluck(undefined, 1, strength)));
+		const processed = render(clean);
+		for (const side of [0, 1]) {
+			assert.ok(diff(raw[side], processed[side]) > 1e-5);
+			assert.ok(processed[side].every(Number.isFinite));
+		}
+	}
+	const a = pluck("main", 0), b = pluck("clean", 0);
+	assert.deepEqual(a.waves, b.waves);
+	assert.deepEqual(render(a), render(b));
+});
+
+test("paired efforts vary the supported response and stop at its measured boundaries", () => {
+	for (const slug of ["electric-guitar", "bassoon", "harmonica", "saxophone"]) {
+		const { response: data } = load(slug).instrument;
+		const tags = slug === "electric-guitar" ? ["clean", "main"] : ["main"];
+		for (const tag of tags) {
+			const g = data.gestures.find((v) => v.name === tag);
+			assert.equal(g.touch.length, 2);
+			const [low, high] = g.touch;
+			const mid = (low + high) / 2;
+			const note = g.notes[Math.floor(g.notes.length / 2)];
+			const at = (effort) => {
+				const fit = response(data, tag, note, effort, 1);
+				assert.equal(fit.tag, tag);
+				return fit.at(0.04).band;
+			};
+			assert.deepEqual(at(0.01), at(low));
+			assert.deepEqual(at(1), at(high));
+			assert.ok(diff(at(low), at(mid)) > 1e-5);
+			assert.ok(diff(at(high), at(mid)) > 1e-5);
+			assert.ok(diff(at(mid - 1e-7), at(mid + 1e-7)) < 1e-4);
+		}
 	}
 });
