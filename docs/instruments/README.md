@@ -1,6 +1,6 @@
 # Physical instruments · Instrumentos físicos
 
-[Playable graphs](../../README.md#play-a-physical-instrument) · [Selection](selection/README.md) · [Measurements](references/README.md) · [Methods](METHODS.md) · [Held-out results](evaluation/README.md)
+[Playable graphs](../../README.md#play-a-physical-instrument) · [Selection](selection/README.md) · [Measurements](references/README.md) · [Methods](METHODS.md) · [Held-out results](evaluation/README.md) · [Record a specimen](bench/README.md) · [Additional notes](bench/observations/README.md)
 
 A gesture names a part of the solid instrument and the sources it excites. A
 hammer can set three piano strings in motion. Two frets can excite the same
@@ -45,6 +45,15 @@ along a string or bar, along a shell profile, or radially across a membrane.
 A fixed support bounds the effective contact. A flute uses its sounding length
 and fingering. Technique labels are instrument-specific, e.g. `pizzicato` for
 bowed strings, `nail` for a brighter pluck or `short` for a short gate.
+
+For a wind or free reed, add `--airRiseMs 400` to bring up the air supply
+over 400 ms. The option accepts 0–2,000 ms. The default of zero keeps the
+original attack. Use `airRiseMs` in the JavaScript settings. The motion and
+audio use the same rising drive. A bellows uses an exponential fill over
+four time constants. The other air gestures use a half cosine. Jet noise can
+precede the sustained tone. Releasing during the rise stops the increase.
+This is a controllable approximation. Read the [isolated comparisons](bench/observations/README.md)
+for timing, spectral tradeoffs and alternative gestures on two instruments.
 
 ## Read the sound and the field together
 

@@ -13,6 +13,7 @@ const names = [
 	"gate",
 	"contact",
 	"hardness",
+	"airRiseMs",
 	"calibration",
 	"cents",
 	"seed",
@@ -66,6 +67,7 @@ if (values.list) {
 			samples: voice.c.frames,
 			components: voice.waves.length,
 			reference_hz: voice.f0,
+			...(opts.airRiseMs ? { air_rise_ms: opts.airRiseMs } : {}),
 		}),
 	);
 }

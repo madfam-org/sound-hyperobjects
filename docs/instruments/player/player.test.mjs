@@ -8,7 +8,7 @@ import test from "node:test";
 import { fileURLToPath } from "node:url";
 import { Renderer, render, wav } from "./audio.mjs";
 import { observer, pitchColour, trace } from "./motion.mjs";
-import { prepare } from "./perform.mjs";
+import { envelope, prepare } from "./perform.mjs";
 import { excursion, frequency, intensity, phrasing } from "./phrasing.mjs";
 
 function load(slug) {
@@ -206,4 +206,80 @@ test("sustained modes share the same repeatable pitch trajectory", () => {
 		assert.ok(intensity(m, t, c) > 0);
 		assert.ok(Math.abs(f / 440 - 1) <= 0.03);
 	}
+});
+
+test("air rise preserves the original strike and moves both sound and bore pressure", () => {
+	const pipes = load("pan-flute");
+	const cfg = { seconds: 0.7, rate: 48000, seed: 512 };
+	const natural = prepare(pipes, 0, cfg);
+	const zero = prepare(pipes, 0, { ...cfg, airRiseMs: 0 });
+	const soft = prepare(pipes, 0, { ...cfg, airRiseMs: 400 });
+	assert.equal(soft.f0, natural.f0);
+	assert.deepEqual(soft.ids, natural.ids);
+	const a = render(natural),
+		b = render(soft);
+	assert.deepEqual(render(zero), a);
+	for (const ch of [0, 1]) {
+		assert.ok(
+			maximum(b[ch].subarray(0, 960)) < maximum(a[ch].subarray(0, 960)) * 0.2,
+		);
+		assert.ok(maximum(b[ch].subarray(24000)) > 1e-5);
+	}
+	const at = observer(soft),
+		original = observer(natural);
+	const t = 0.2;
+	const motion = structuredClone(at(t));
+	const basis = original(t);
+	assert.equal(motion.span[0].quantity, "pressure");
+	const q = basis.span[0].points;
+	assert.ok(maximum(q) > 1e-5);
+	assert.ok(
+		diff(
+			motion.span[0].points,
+			q.map((x) => x * 0.5),
+		) < 1e-5,
+	);
+	at(0.51);
+	assert.deepEqual(at(t), motion);
+	const output = new Renderer(soft);
+	for (let offset = 0; output.remaining; ) {
+		const block = output.read(677);
+		for (const ch of [0, 1])
+			assert.deepEqual(
+				block[ch],
+				b[ch].subarray(offset, offset + block[ch].length),
+			);
+		offset += block[0].length;
+	}
+	assert.throws(() => pluck({ airRiseMs: 50 }), /wind/);
+	for (const airRiseMs of [-1, Infinity, "10", NaN, 2001]) {
+		assert.throws(() => prepare(pipes, 0, { ...cfg, airRiseMs }), /airRiseMs/);
+	}
+});
+
+test("bellows drive both ranks and stop building after an early release", () => {
+	const organ = load("reed-organ");
+	const cfg = {
+		seconds: 0.54,
+		gate: 0.086,
+		release: 0.085,
+		rate: 44100,
+		seed: 55,
+	};
+	const natural = prepare(organ, 12, cfg);
+	const swell = prepare(organ, 12, { ...cfg, airRiseMs: 1400 });
+	assert.equal(swell.ids.length, 2);
+	for (const id of swell.ids) {
+		const mode = swell.waves.find((w) => w.source === id && w.harmonic === 1);
+		assert.ok(mode);
+		const pressure = (t) =>
+			Math.expm1((-4 * Math.min(t, cfg.gate)) / 1.4) / Math.expm1(-4);
+		for (const t of [0.02, 0.04, 0.086, 0.17]) {
+			const ratio = envelope(mode, t, swell) / envelope(mode, t, natural);
+			assert.ok(Math.abs(ratio - pressure(t)) < 1e-10);
+		}
+	}
+	const a = render(swell);
+	assert.ok(a.every((ch) => ch.every(Number.isFinite) && maximum(ch) > 1e-6));
+	assert.equal(maximum(a[0].subarray(Math.ceil(cfg.rate * 0.35))), 0);
 });

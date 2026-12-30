@@ -51,4 +51,12 @@ The [comparison rows](docs/instruments/evaluation/pairs.csv) refer to the
 same credits by observation ID. The evaluation provides derived measurements
 and uses a separate population of sounds withheld from fitting.
 
+A [separate comparison](docs/instruments/bench/observations/README.md) uses
+76 additional isolated CC0 sounds from stamperadam, hammondman,
+pattingthestar and Donya Quick, including edits by cabled_mess.
+The [ledger](docs/instruments/bench/observations/sources.jsonl) records
+each source, format, original page and file digest. Only references and
+derived measurements are included. These sounds are excluded from fitting
+and from the reserved set above.
+
 Boundary — [public repository policy](docs/PUBLIC_REPO_BOUNDARY.md).
