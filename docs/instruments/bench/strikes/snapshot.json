@@ -1,0 +1,724 @@
+{
+  "all": {
+    "disagreements": 17,
+    "early": {
+      "bands_db": {
+        "current": 11.41881,
+        "improved": 88,
+        "median_change": -0.53928,
+        "previous": 12.29388,
+        "ties": 0
+      },
+      "disagreements": 1,
+      "level_db": {
+        "current": 3.74022,
+        "improved": 50,
+        "median_change": 0.00552,
+        "previous": 3.75086,
+        "ties": 0
+      },
+      "overlap": {
+        "current": 0.89217,
+        "improved": 85,
+        "median_change": 0.00072,
+        "previous": 0.89569,
+        "ties": 0
+      },
+      "pairs": 121,
+      "positions": 63
+    },
+    "full": {
+      "bands_db": {
+        "current": 10.91029,
+        "improved": 102,
+        "median_change": -1.22958,
+        "previous": 12.25219,
+        "ties": 0
+      },
+      "disagreements": 1,
+      "level_db": {
+        "current": 4.38956,
+        "improved": 45,
+        "median_change": 0.00955,
+        "previous": 4.28117,
+        "ties": 0
+      },
+      "overlap": {
+        "current": 0.91154,
+        "improved": 85,
+        "median_change": 0.00078,
+        "previous": 0.90532,
+        "ties": 0
+      },
+      "pairs": 112,
+      "positions": 59
+    },
+    "status": {
+      "ambiguous-register": 16,
+      "matched": 121,
+      "outside": 9
+    },
+    "total": 146
+  },
+  "code": {
+    "bench/mallets.py": "1a8bc084a8cd67f84b52e02b218ac798c10061f65c4a50e33af5abf7db413ea0",
+    "bench/meter.py": "46db554de3961c6771134773a17be79d49bedc7e70c06bb573a3d59fc32ef546",
+    "bench/period.py": "8d9550f315b00da57f7d881f55cd40052b9ad1bcebcb43a7faaf5e1f67239503",
+    "bench/plan.py": "c74f9a56dec9ce9212a4ac8664a54e928481e80ad01a01f4b073e5fb5fe55a76",
+    "bench/session.py": "d549316cb84657a98f459f703c85e0430512b8a204444dc30ce4e5432ab38c1d",
+    "bench/strikes.py": "dd48feb079f3b69971aa719b49ec1ff156cd0cf13a81bde13881e42e7eabb177",
+    "design/compare.py": "31c743f1d45c85fd03e94e6841a050e0aa35b51ab88748665fac2092d543f13b",
+    "player/audio.mjs": "35ec396fa8032e3b5a3bb1e7c26b1af28b9e2beca91965b4510c646b68892191",
+    "player/batch.mjs": "4299b985120275a0018006e2f53f87be60124527dcb9eed481ca5a46c36fa6f6",
+    "player/math.mjs": "ec1d5d3c048d1960eded28114417835f41fd6b62beb89f9c3cc8edb718827813",
+    "player/motion.mjs": "0fa1725dd43707a3b60beac22b315a96523b6f359b5ba07e92d9e8592b99b840",
+    "player/noise.mjs": "3f7ebe7b2510226d5f44f5a89cf7041f5c546682ef518b2e12c20fa8fb1b4d51",
+    "player/perform.mjs": "a3468bab7d4bbbe95ed5c5dc6f072f1e02740cee44766e01b56c36475f0103b6",
+    "player/phrasing.mjs": "39446202de42736250b30dcb237749af79625999076d18d4affc9e3ed7ac9b61",
+    "player/play.mjs": "06a5c264b5217d17ffaada8f793b46992e38d50bb2d63dcce5bdc2c612a6cbd9",
+    "player/probe.mjs": "a09e055be8fcd78eb8d113e1afdde5904b11563f3231f025b7a724f6603770ef",
+    "player/response.mjs": "66a4d26fefcde7ffb4b9ec7367703cd9761aefb6b24bc2832f3a4db2b1f7a357",
+    "player/sources.mjs": "7382f6c1026fa919dc60fd9ffbc42a95229d93de8c92079d64437cb2a926e152",
+    "player/strings.mjs": "a4f235799ea5e95886a0cfb44f97e202d76820219a0930dd48a8ba56b7506450",
+    "references/clip.py": "566c11ffccbcd218632ef6d4fd79ae6bc6fc83ef98012cecdf262a87645e1909",
+    "references/groups.py": "d8c1a0f1bf856d9e6299523e2c3f4a31dcff17f8587123fe8691bcb8e74a8670",
+    "references/measure.py": "63316072ee6f4ba08dc76b4af53e4bf40a21455c85ebc131a867720165941150",
+    "references/pitch.py": "771ca89e1223a785e07f368954b2bc2ddd6cefd1bbd0b704deac7c72cb0e7eba"
+  },
+  "contributors": {
+    "Komponist": {
+      "disagreements": 0,
+      "early": {
+        "bands_db": {
+          "current": 7.78654,
+          "improved": 2,
+          "median_change": -1.21398,
+          "previous": 9.00052,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 1.81857,
+          "improved": 2,
+          "median_change": -0.03101,
+          "previous": 1.84958,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.8788,
+          "improved": 2,
+          "median_change": 0.00204,
+          "previous": 0.87676,
+          "ties": 0
+        },
+        "pairs": 2,
+        "positions": 2
+      },
+      "full": {
+        "bands_db": {
+          "current": 7.40438,
+          "improved": 2,
+          "median_change": -1.93165,
+          "previous": 9.33604,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 1.91538,
+          "improved": 1,
+          "median_change": -0.01201,
+          "previous": 1.9274,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.90707,
+          "improved": 2,
+          "median_change": 0.00165,
+          "previous": 0.90542,
+          "ties": 0
+        },
+        "pairs": 2,
+        "positions": 2
+      },
+      "status": {
+        "matched": 2
+      },
+      "total": 2
+    },
+    "atonia": {
+      "disagreements": 1,
+      "early": {
+        "bands_db": {
+          "current": 9.75866,
+          "improved": 36,
+          "median_change": -1.08949,
+          "previous": 11.026,
+          "ties": 0
+        },
+        "disagreements": 1,
+        "level_db": {
+          "current": 1.69704,
+          "improved": 28,
+          "median_change": -0.05147,
+          "previous": 1.72105,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.9664,
+          "improved": 35,
+          "median_change": 0.00129,
+          "previous": 0.9657,
+          "ties": 0
+        },
+        "pairs": 37,
+        "positions": 37
+      },
+      "full": {
+        "bands_db": {
+          "current": 8.83187,
+          "improved": 37,
+          "median_change": -1.63982,
+          "previous": 10.71842,
+          "ties": 0
+        },
+        "disagreements": 1,
+        "level_db": {
+          "current": 1.70154,
+          "improved": 27,
+          "median_change": -0.03985,
+          "previous": 1.86091,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.97495,
+          "improved": 36,
+          "median_change": 0.00127,
+          "previous": 0.9744,
+          "ties": 0
+        },
+        "pairs": 37,
+        "positions": 37
+      },
+      "status": {
+        "matched": 37
+      },
+      "total": 37
+    },
+    "cabled_mess": {
+      "disagreements": 0,
+      "early": {
+        "bands_db": {
+          "current": 12.88125,
+          "improved": 26,
+          "median_change": -0.07812,
+          "previous": 12.97403,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 3.92432,
+          "improved": 11,
+          "median_change": 0.01829,
+          "previous": 3.85535,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.84545,
+          "improved": 21,
+          "median_change": -0.00015,
+          "previous": 0.84446,
+          "ties": 0
+        },
+        "pairs": 46,
+        "positions": 12
+      },
+      "full": {
+        "bands_db": {
+          "current": 11.64394,
+          "improved": 41,
+          "median_change": -0.75848,
+          "previous": 12.56776,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 4.17015,
+          "improved": 7,
+          "median_change": 0.02496,
+          "previous": 4.07542,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.88381,
+          "improved": 24,
+          "median_change": 3e-05,
+          "previous": 0.88299,
+          "ties": 0
+        },
+        "pairs": 46,
+        "positions": 12
+      },
+      "status": {
+        "matched": 46
+      },
+      "total": 46
+    },
+    "juancamiloorjuela": {
+      "disagreements": 16,
+      "early": {
+        "disagreements": 0,
+        "pairs": 0,
+        "positions": 0
+      },
+      "full": {
+        "disagreements": 0,
+        "pairs": 0,
+        "positions": 0
+      },
+      "status": {
+        "ambiguous-register": 16
+      },
+      "total": 16
+    },
+    "stamperadam": {
+      "disagreements": 0,
+      "early": {
+        "bands_db": {
+          "current": 9.99479,
+          "improved": 24,
+          "median_change": -1.81303,
+          "previous": 12.34353,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 6.16735,
+          "improved": 9,
+          "median_change": 0.02082,
+          "previous": 6.1491,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.90866,
+          "improved": 24,
+          "median_change": 0.00165,
+          "previous": 0.90028,
+          "ties": 0
+        },
+        "pairs": 24,
+        "positions": 8
+      },
+      "full": {
+        "bands_db": {
+          "current": 11.21843,
+          "improved": 22,
+          "median_change": -1.49195,
+          "previous": 12.88471,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 8.02774,
+          "improved": 10,
+          "median_change": 0.01817,
+          "previous": 7.82338,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.91238,
+          "improved": 23,
+          "median_change": 0.00165,
+          "previous": 0.90509,
+          "ties": 0
+        },
+        "pairs": 24,
+        "positions": 8
+      },
+      "status": {
+        "matched": 24,
+        "outside": 9
+      },
+      "total": 33
+    },
+    "stomachache": {
+      "disagreements": 0,
+      "early": {
+        "bands_db": {
+          "current": 12.61364,
+          "improved": 0,
+          "median_change": 1.99689,
+          "previous": 10.55763,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 10.33351,
+          "improved": 0,
+          "median_change": 0.09794,
+          "previous": 10.22801,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.89361,
+          "improved": 3,
+          "median_change": -0.00385,
+          "previous": 0.89884,
+          "ties": 0
+        },
+        "pairs": 12,
+        "positions": 6
+      },
+      "full": {
+        "bands_db": {
+          "current": 14.78048,
+          "improved": 0,
+          "median_change": 2.15824,
+          "previous": 12.50975,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 20.73222,
+          "improved": 0,
+          "median_change": 0.06218,
+          "previous": 20.67954,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.79531,
+          "improved": 0,
+          "median_change": -0.01101,
+          "previous": 0.80745,
+          "ties": 0
+        },
+        "pairs": 3,
+        "positions": 2
+      },
+      "status": {
+        "matched": 12
+      },
+      "total": 12
+    }
+  },
+  "current": "ce2be81b60acb97ae90bb04c00e8508532a0cf8a",
+  "current_player_tree_sha256": "7f90e84aca8aabf3447e71490078b7c7e8be9293062829dabc4baacefe6df6f1",
+  "instruments": {
+    "glockenspiel": {
+      "disagreements": 0,
+      "early": {
+        "bands_db": {
+          "current": 12.88125,
+          "improved": 26,
+          "median_change": -0.07812,
+          "previous": 12.97403,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 3.92432,
+          "improved": 11,
+          "median_change": 0.01829,
+          "previous": 3.85535,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.84545,
+          "improved": 21,
+          "median_change": -0.00015,
+          "previous": 0.84446,
+          "ties": 0
+        },
+        "pairs": 46,
+        "positions": 12
+      },
+      "full": {
+        "bands_db": {
+          "current": 11.64394,
+          "improved": 41,
+          "median_change": -0.75848,
+          "previous": 12.56776,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 4.17015,
+          "improved": 7,
+          "median_change": 0.02496,
+          "previous": 4.07542,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.88381,
+          "improved": 24,
+          "median_change": 3e-05,
+          "previous": 0.88299,
+          "ties": 0
+        },
+        "pairs": 46,
+        "positions": 12
+      },
+      "status": {
+        "matched": 46
+      },
+      "total": 46
+    },
+    "marimba": {
+      "disagreements": 0,
+      "early": {
+        "bands_db": {
+          "current": 12.61364,
+          "improved": 0,
+          "median_change": 1.99689,
+          "previous": 10.55763,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 10.33351,
+          "improved": 0,
+          "median_change": 0.09794,
+          "previous": 10.22801,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.89361,
+          "improved": 3,
+          "median_change": -0.00385,
+          "previous": 0.89884,
+          "ties": 0
+        },
+        "pairs": 12,
+        "positions": 6
+      },
+      "full": {
+        "bands_db": {
+          "current": 14.78048,
+          "improved": 0,
+          "median_change": 2.15824,
+          "previous": 12.50975,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 20.73222,
+          "improved": 0,
+          "median_change": 0.06218,
+          "previous": 20.67954,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.79531,
+          "improved": 0,
+          "median_change": -0.01101,
+          "previous": 0.80745,
+          "ties": 0
+        },
+        "pairs": 3,
+        "positions": 2
+      },
+      "status": {
+        "matched": 12
+      },
+      "total": 12
+    },
+    "vibraphone": {
+      "disagreements": 1,
+      "early": {
+        "bands_db": {
+          "current": 9.73681,
+          "improved": 38,
+          "median_change": -1.08949,
+          "previous": 10.87831,
+          "ties": 0
+        },
+        "disagreements": 1,
+        "level_db": {
+          "current": 1.69704,
+          "improved": 30,
+          "median_change": -0.0496,
+          "previous": 1.72105,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.9664,
+          "improved": 37,
+          "median_change": 0.00129,
+          "previous": 0.9657,
+          "ties": 0
+        },
+        "pairs": 39,
+        "positions": 37
+      },
+      "full": {
+        "bands_db": {
+          "current": 8.74297,
+          "improved": 39,
+          "median_change": -1.80432,
+          "previous": 10.69538,
+          "ties": 0
+        },
+        "disagreements": 1,
+        "level_db": {
+          "current": 1.70154,
+          "improved": 28,
+          "median_change": -0.03947,
+          "previous": 1.86091,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.97495,
+          "improved": 38,
+          "median_change": 0.00127,
+          "previous": 0.9744,
+          "ties": 0
+        },
+        "pairs": 39,
+        "positions": 37
+      },
+      "status": {
+        "matched": 39
+      },
+      "total": 39
+    },
+    "xylophone": {
+      "disagreements": 16,
+      "early": {
+        "bands_db": {
+          "current": 9.99479,
+          "improved": 24,
+          "median_change": -1.81303,
+          "previous": 12.34353,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 6.16735,
+          "improved": 9,
+          "median_change": 0.02082,
+          "previous": 6.1491,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.90866,
+          "improved": 24,
+          "median_change": 0.00165,
+          "previous": 0.90028,
+          "ties": 0
+        },
+        "pairs": 24,
+        "positions": 8
+      },
+      "full": {
+        "bands_db": {
+          "current": 11.21843,
+          "improved": 22,
+          "median_change": -1.49195,
+          "previous": 12.88471,
+          "ties": 0
+        },
+        "disagreements": 0,
+        "level_db": {
+          "current": 8.02774,
+          "improved": 10,
+          "median_change": 0.01817,
+          "previous": 7.82338,
+          "ties": 0
+        },
+        "overlap": {
+          "current": 0.91238,
+          "improved": 23,
+          "median_change": 0.00165,
+          "previous": 0.90509,
+          "ties": 0
+        },
+        "pairs": 24,
+        "positions": 8
+      },
+      "status": {
+        "ambiguous-register": 16,
+        "matched": 24,
+        "outside": 9
+      },
+      "total": 49
+    }
+  },
+  "measurements_sha256": "2e3dcfdc5138d87c816f620ccdbc86b8bd707a74ff02729cc27ca4750e8fde4a",
+  "metadata_sha256": "9a738e032546f9a2c6e3d04566928d04a65fb79b422cc9d78bb781723537bd19",
+  "original_ledger_sha256": "481d0ef9038a839df89971b5cb6701c67e6a16560e5d6b55879739c8cd8fb77e",
+  "plan_sha256": "346629a1972335d9082a3b449f43aaeb2541928e8a69da0df0be082089f0a77e",
+  "previous": "7da66de750e0444b64b50a3b1108647abb55ac7f",
+  "previous_player_sha256": "1a39e080442b43d0857ae02ed0a8f691168e0f0f7c4db5754d4cfd858787aa08",
+  "programs": {
+    "glockenspiel": {
+      "assembly_commit": "da1730bee4dc17ac5fee09f3004f8b953a8e2601",
+      "graph_sha256": "35dd1696cd993f9b140ef8c03605aebdd5f478f7b41f340eeac0d5064e1d135e",
+      "model_sha256": "8739a7fad5448ac6b42b494fb76628b3ff8d03404cce3f482c57ee0802caa7b4",
+      "positions": 32,
+      "program_sha256": "fcf6232197d4db9393dfd3a5a0dcbad9968d5725199c59883b0401f2c638558b",
+      "status": "unmeasured",
+      "twin_sha256": "4f7f1e7c8da6cc6e02ea58e034ab2cd769ab0a80f608e6d00758982bcfebb051"
+    },
+    "marimba": {
+      "assembly_commit": "da1730bee4dc17ac5fee09f3004f8b953a8e2601",
+      "graph_sha256": "7051ce9deaea5ec692dae241c79d749e81f813891a73cb7064ebaa5993af5eed",
+      "model_sha256": "8235f4558bdabebb47a671e4708bf77950c6f86ec6a643276e1725e3dde7f251",
+      "positions": 61,
+      "program_sha256": "0a239b36d63365189d599bf2e0cc64f686dd535443bf4497d36345709f5db419",
+      "status": "unmeasured",
+      "twin_sha256": "275cf154b3069c774348fe8dbe008a8e509f0f12750760fed86e13871c572af9"
+    },
+    "vibraphone": {
+      "assembly_commit": "da1730bee4dc17ac5fee09f3004f8b953a8e2601",
+      "graph_sha256": "f47fe891973c25a7571376b8c09cc58dee37bd13877284b6a6adc9c20e934c2b",
+      "model_sha256": "f0e1297eb4165d2d8015de7f26bdd8fe4a17570bc43c47dafb92fde248a296e8",
+      "positions": 37,
+      "program_sha256": "34300d9a4f04b9d071910c5b0dda290d083d5df6ed90c525d0e9142ca8c07bc1",
+      "status": "unmeasured",
+      "twin_sha256": "f4eae29ad26a0544feeb6f997e4c99ab02c61ad79468116d218d72f1350080ca"
+    },
+    "xylophone": {
+      "assembly_commit": "da1730bee4dc17ac5fee09f3004f8b953a8e2601",
+      "graph_sha256": "8fd2257fb4a091d4921b870c9fd1d1ff4896eff9e7b65e11629baf31ac73a0e1",
+      "model_sha256": "2d46ee62a1709fe8231c6285987e34ee5fa5aa9d46cc1a1d8a812a70193df8c2",
+      "positions": 44,
+      "program_sha256": "83bf77b011b0ed2844f7957d43cbc9e305bd80bdf35d8deb30a08c33bbeb673f",
+      "status": "unmeasured",
+      "twin_sha256": "855f547389f7b65c615445774b8b4d75974b2140acff0ce6e5bc62edd1ec7c8e"
+    }
+  },
+  "receipts_sha256": "cf31327b5ee0a43b097dd6c5e590682ebf7e19894068762657d03b29c58eaf99",
+  "registers": {
+    "Komponist": {
+      "octaves": 0,
+      "usable": true,
+      "within_two": 2
+    },
+    "atonia": {
+      "octaves": 0,
+      "usable": true,
+      "within_two": 36
+    },
+    "cabled_mess": {
+      "octaves": 3,
+      "usable": true,
+      "within_two": 46
+    },
+    "juancamiloorjuela": {
+      "octaves": -1,
+      "usable": false,
+      "within_two": 0
+    },
+    "stamperadam": {
+      "octaves": 2,
+      "usable": true,
+      "within_two": 33
+    },
+    "stomachache": {
+      "octaves": 1,
+      "usable": true,
+      "within_two": 12
+    }
+  },
+  "selection_sha256": "6bc037e4ef1fafecfd344023c521a3b9d0075d91cfa183c43c2f0872ebe9fa3b",
+  "separate_study_sha256": "111d61289058e33f6e43fcc78e0d71036f8c5561989314f126fbc5e6110c9e40"
+}

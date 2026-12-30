@@ -107,7 +107,9 @@ fell from 13.45 to 9.60 dB with calibration. Six xylophone comparisons
 revisit a known issue in the original player. Treat them as regression
 checks. The other 15 designs have no reserved comparison. Separate
 studies test [mallet decay](bench/mallets/README.md) and
-[air rise time](bench/observations/README.md). These numbers describe
+[air rise time](bench/observations/README.md). A further
+[146 independent strikes](bench/strikes/README.md) test the published
+decay settings on other recordings. These numbers describe
 digital signals. No build has been checked against a physical specimen.
 
 Los cincuenta diseños seleccionados permiten 2.716 posiciones de ejecución.
@@ -117,6 +119,8 @@ diferencias que aumentaron tras la calibración. Seis comparaciones del
 xilófono vuelven a evaluar un problema conocido. En los otros quince
 diseños faltan tomas reservadas. Los estudios de [percusión](bench/mallets/README.md)
 y [entrada de aire](bench/observations/README.md) se presentan por separado.
+En otra [prueba con 146 golpes](bench/strikes/README.md) comparamos las dos
+versiones publicadas con grabaciones ajenas al ajuste.
 Falta contrastar los modelos con mediciones de instrumentos físicos concretos.
 
 ## Inspect the source

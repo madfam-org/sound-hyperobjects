@@ -1,6 +1,6 @@
 # What rings after the mallet leaves the bar?
 
-[Pitch omissions](folds.csv) · [Results and hashes](folds.json) · [Reproduction code](../mallets.py) · [Reserved replay](../../evaluation/README.md)
+[Pitch omissions](folds.csv) · [Results and hashes](folds.json) · [Reproduction code](../mallets.py) · [Reserved replay](../../evaluation/README.md) · [Separate strikes](../strikes/README.md)
 
 In the [previous player](https://github.com/madfam-org/sound-hyperobjects/tree/7da66de750e0444b64b50a3b1108647abb55ac7f/docs/instruments/player),
 a xylophone G5 had a strong line at 784 Hz, yet the blind pitch estimate
