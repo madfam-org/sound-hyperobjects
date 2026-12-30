@@ -143,6 +143,10 @@ compare bağlama, mandolin and synthesizer graphs with CC0 recordings,
 including the saw and pulse oscillators separately. These numbers describe
 digital signals. No build has been checked against a physical specimen.
 
+[Moving the theremin hand](bench/aerial/README.md) follows the pitch rod’s
+field between positions. A separate study reports pitch ranges from
+28 moving tones across six CC0 effects.
+
 Los cincuenta diseños seleccionados permiten 2.716 posiciones de ejecución.
 El [informe de evaluación](evaluation/README.md) incluye las 478 comparaciones
 de 35 diseños con muestras reservadas, los casos sin correspondencia y las
@@ -160,6 +164,10 @@ En [otras 38 posiciones](bench/notes/README.md) se comparan el bağlama,
 la mandolina y el sintetizador con grabaciones CC0. En este último se
 pueden examinar los dos osciladores por separado.
 Falta contrastar los modelos con mediciones de instrumentos físicos concretos.
+
+[El recorrido de la mano en el theremín](bench/aerial/README.md) sigue el
+campo de la antena entre posiciones. Otro estudio describe el registro de
+28 pasajes móviles en seis efectos CC0.
 
 ## Inspect the source
 
