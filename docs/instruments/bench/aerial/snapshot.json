@@ -1,0 +1,31 @@
+{
+  "limits_hz": [
+    65.4063913,
+    2093.0045224
+  ],
+  "method_sha256": {
+    "aerial.py": "4d29b652fd4d371329409124834d4907e44963185c7a43839421b9e794133a77",
+    "measure.py": "63316072ee6f4ba08dc76b4af53e4bf40a21455c85ebc131a867720165941150",
+    "pitch.py": "771ca89e1223a785e07f368954b2bc2ddd6cefd1bbd0b704deac7c72cb0e7eba"
+  },
+  "program": {
+    "assembly_commit": "b9de1066bbb9efb47a64efd757245656fbe75f76",
+    "graph_sha256": "d7ad60a00421c219ff883e601d445ab555240b3a9291a18b8b38bec5ff873b53",
+    "model_sha256": "311e427980f9018c2131e98814c565600d2fcc3e53938a5ef843b66389ba1026",
+    "positions": 61,
+    "program_sha256": "48cff635a717f1f2bb9fc5716b52309f65253af5e938319c0ae87cb2e214e3ec",
+    "status": "unmeasured",
+    "twin_sha256": "549dd3b87a1fb1554907a9c64a366f9c78237ee464064b516a763bd581c2a3d7"
+  },
+  "regions_sha256": "81628a179cfb8b6efd86bd1b45f4900e0baf388153f2cfe9efa6d93cba1cf4b7",
+  "sources_sha256": "d9b76e547830f8dd98ace0204c7f5edad139392f6e8bc2d33f2cc9a12ebc54e0",
+  "summary": {
+    "above": 122,
+    "below": 170,
+    "files": 6,
+    "in_range": 4703,
+    "regions": 28,
+    "windows": 4995,
+    "within_50c_of_peak": 3820
+  }
+}

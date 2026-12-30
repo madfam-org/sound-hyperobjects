@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 import { Renderer, render, wav } from "./audio.mjs";
 import { observer, pitchColour, trace } from "./motion.mjs";
 import { noiseBands, populate } from "./noise.mjs";
-import { envelope, prepare } from "./perform.mjs";
+import { envelope, phase, prepare, sweepAt } from "./perform.mjs";
 import { excursion, frequency, intensity, phrasing } from "./phrasing.mjs";
 import { response } from "./response.mjs";
 
@@ -210,6 +210,112 @@ test("sustained modes share the same repeatable pitch trajectory", () => {
 		assert.ok(intensity(m, t, c) > 0);
 		assert.ok(Math.abs(f / 440 - 1) <= 0.03);
 	}
+});
+
+test("a swept antenna follows distance, resolves the mixer and can seek in either direction", () => {
+	const data = load("theremin");
+	const sweep = { to: 45, ms: 1000 };
+	const v = prepare(data, 33, { sweep, seconds: 2 });
+	const at = observer(v);
+	const rows = v.net.systems;
+	const fixed = prepare(data, 33, { seconds: 2 });
+	assert.equal(sweepAt(fixed, 0.6), null);
+	assert.equal(at(0).sweep.hz, 440);
+	const mid = structuredClone(at(0.5));
+	// The moving sphere and 77-segment rod solve gives 605.459 Hz here.
+	assert.ok(Math.abs(mid.sweep.distanceMm - 104.322204) < 1e-5);
+	assert.ok(Math.abs(mid.sweep.hz - 605.45925) < 0.001);
+	assert.equal(mid.frame, 24000);
+	assert.equal(mid.sweep.to, 45);
+	assert.ok(Math.abs(at(1).sweep.hz - 880) < 1e-5);
+	assert.deepEqual(at(1.45).sweep, at(1).sweep);
+	assert.equal(v.waves.length, 6);
+	for (const [i, w] of v.waves.entries()) {
+		assert.deepEqual(mid.colours[i], pitchColour(mid.sweep.hz * w.harmonic));
+		assert.ok(
+			Math.abs(frequency(w, 0.5, v.c) - mid.sweep.hz * w.harmonic) < 1e-5,
+		);
+		const next = rows[45].modes[w.path];
+		const base = rows[33].modes[w.path];
+		assert.ok(Math.abs(intensity(w, 1, v.c) - next[2] / base[2]) < 1e-8);
+		const pure = 2 * Math.PI * w.hz * (1 + excursion(v.c.phrase, 1));
+		assert.ok(
+			Math.abs(phase(w, 1, v.c) - w.phase - pure - (next[6] - base[6])) < 1e-8,
+		);
+	}
+	assert.deepEqual(at(0.5), mid);
+	const down = prepare(data, 45, { sweep: { to: 33, ms: 1000 } });
+	for (const t of [0, 0.09, 0.571125, 0.9, 1]) {
+		const a = sweepAt(v, t),
+			b = sweepAt(down, 1 - t);
+		assert.ok(Math.abs(a.distanceMm - b.distanceMm) < 1e-9);
+		assert.ok(Math.abs(a.hz - b.hz) < 1e-7);
+	}
+	const raised = prepare(data, 33, { sweep, cents: 1200 });
+	assert.equal(sweepAt(raised, 0.5).hz, mid.sweep.hz * 2);
+	assert.throws(() => pluck({ sweep }), RangeError);
+	for (const overrides of [
+		{ to: 33 },
+		{ to: -1 },
+		{ to: 61 },
+		{ to: 1.5 },
+		{ ms: 99 },
+		{ ms: 2401 },
+		{ ms: 500.2 },
+		{ ms: "500" },
+	])
+		assert.throws(
+			() => prepare(data, 33, { sweep: { ...sweep, ...overrides } }),
+			RangeError,
+		);
+	assert.throws(
+		() => prepare(data, 33, { sweep, technique: "pizzicato" }),
+		RangeError,
+	);
+	const broken = structuredClone(data);
+	broken.instrument.systems[1].attributes.gradient_hz_mm = 0;
+	assert.throws(() => prepare(broken, 33, { sweep }), RangeError);
+});
+
+test("full-range theremin sweeps stream the same samples as a fresh take at all three export rates", () => {
+	const data = load("theremin");
+	for (const [from, to, ms] of [
+		[0, 60, 100],
+		[60, 0, 2400],
+	]) {
+		for (const rate of [48000, 96000, 192000]) {
+			const settings = { rate, sweep: { to, ms }, seconds: ms / 1000 + 0.1 };
+			const v = prepare(data, from, settings);
+			const reference = render(v);
+			assert.ok(maximum(reference[0]) > 0.01);
+			assert.ok(
+				reference.every((ch) => ch.every(Number.isFinite) && maximum(ch) < 1),
+			);
+			const streaming = new Renderer(
+				structuredClone(prepare(data, from, settings)),
+			);
+			let offset = 0;
+			for (const n of [
+				7,
+				134,
+				Math.floor((rate * ms) / 1000) - 142,
+				2,
+				401,
+				rate,
+			]) {
+				const block = streaming.read(n);
+				for (let i = 0; i < block.length; i++)
+					assert.deepEqual(block[i], reference[i].slice(offset, offset + n));
+				offset += block[0].length;
+			}
+			assert.equal(streaming.remaining, 0);
+			const held = sweepAt(v, v.c.seconds);
+			assert.ok(Math.abs(held.hz - v.net.systems[to].hz) < 1e-5);
+		}
+	}
+	const short = prepare(data, 0, { seconds: 0.2, sweep: { to: 60, ms: 2400 } });
+	assert.equal(sweepAt(short, 3).progress, sweepAt(short, 0.2).progress);
+	assert.ok(sweepAt(short, 3).progress < 1);
 });
 
 test("air rise preserves the original strike and moves both sound and bore pressure", () => {
