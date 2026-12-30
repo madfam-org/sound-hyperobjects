@@ -7,6 +7,12 @@ The paired experiment changes one input, the strength of the fitted
 response. Both settings use the same graph, geometry, playing instruction,
 random seed and stereo player. The player receives no recording.
 
+After the [initial run](https://github.com/madfam-org/sound-hyperobjects/blob/a1231129f0fd4460326e57551295d2ba4cad3a0b/docs/instruments/evaluation/snapshot.json),
+we repeated all 685 observations with the optional air rise at zero.
+The pairs and summary reproduced byte for byte. Only the player and CLI
+fingerprints changed. [Additional single notes](../bench/observations/README.md)
+and their exploratory gestures stay outside this set.
+
 ## What changed
 
 Across **35 of the 50 selected instruments**, 478 matched comparisons

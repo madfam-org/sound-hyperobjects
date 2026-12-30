@@ -1,0 +1,147 @@
+{
+  "measurements_sha256": "c7d20364434f6ec1209a70af826a228060fd3d76fac0974f301e63a0279fe6c6",
+  "method_sha256": {
+    "bench/meter.py": "e5ad2ba629765626744d4d0a6e6620b66264b5ff33c7e4cc39e12346b597ea2b",
+    "bench/plan.py": "92a626255060c656a267ef303a03884913636bbf4b0e1e8850e936a97a917317",
+    "bench/session.py": "d549316cb84657a98f459f703c85e0430512b8a204444dc30ce4e5432ab38c1d",
+    "bench/study.py": "cf800b2d630f41e8f3b7ca68f95aff59607fe3e4c04bc7738d509c87f243c286",
+    "design/compare.py": "06cebc27f8bf1e18b111575b2320a37986a50cab9659d7f890de02df591adcac",
+    "player/audio.mjs": "35ec396fa8032e3b5a3bb1e7c26b1af28b9e2beca91965b4510c646b68892191",
+    "player/batch.mjs": "4299b985120275a0018006e2f53f87be60124527dcb9eed481ca5a46c36fa6f6",
+    "player/math.mjs": "ec1d5d3c048d1960eded28114417835f41fd6b62beb89f9c3cc8edb718827813",
+    "player/motion.mjs": "0fa1725dd43707a3b60beac22b315a96523b6f359b5ba07e92d9e8592b99b840",
+    "player/noise.mjs": "4dd47dacdeaf899c9b88ba3e432b37ff12a46b0f58dab419f5f8f86cdf370526",
+    "player/perform.mjs": "242783de0506f1837ec865e9418a1ba508548d2af0cd20af2328fc064ee17b02",
+    "player/phrasing.mjs": "39446202de42736250b30dcb237749af79625999076d18d4affc9e3ed7ac9b61",
+    "player/play.mjs": "06a5c264b5217d17ffaada8f793b46992e38d50bb2d63dcce5bdc2c612a6cbd9",
+    "player/probe.mjs": "a09e055be8fcd78eb8d113e1afdde5904b11563f3231f025b7a724f6603770ef",
+    "player/response.mjs": "66a4d26fefcde7ffb4b9ec7367703cd9761aefb6b24bc2832f3a4db2b1f7a357",
+    "player/sources.mjs": "7382f6c1026fa919dc60fd9ffbc42a95229d93de8c92079d64437cb2a926e152",
+    "player/strings.mjs": "a4f235799ea5e95886a0cfb44f97e202d76820219a0930dd48a8ba56b7506450",
+    "references/groups.py": "d8c1a0f1bf856d9e6299523e2c3f4a31dcff17f8587123fe8691bcb8e74a8670",
+    "references/measure.py": "63316072ee6f4ba08dc76b4af53e4bf40a21455c85ebc131a867720165941150",
+    "references/pitch.py": "771ca89e1223a785e07f368954b2bc2ddd6cefd1bbd0b704deac7c72cb0e7eba"
+  },
+  "original_ledger": "481d0ef9038a839df89971b5cb6701c67e6a16560e5d6b55879739c8cd8fb77e",
+  "programs": {
+    "celesta": {
+      "assembly_commit": "da1730bee4dc17ac5fee09f3004f8b953a8e2601",
+      "graph_sha256": "5bb189c4ccf54c7abd955fd5aa06c1d5705b31d767a1553a6d4a9de583e99b2e",
+      "model_sha256": "ccc29b69c7439d9fb1d91a5ee45af3ebfab270d288d191fcd746af4b2cb00e08",
+      "positions": 56,
+      "program_sha256": "d656f612ddeed3902471cda15a171e97083e6f34c2559de31ca729ced1dda9ae",
+      "status": "unmeasured",
+      "twin_sha256": "be0f02346bbc406590785adef3adffe780e823954b4c0598c11d761fb729f029"
+    },
+    "oud": {
+      "assembly_commit": "2cf8d3262754aec4502839d67c4ab1077b9bb8ef",
+      "graph_sha256": "3c8a8b630ad36e89badcb2f7e45422c46eec05f9b89b716f7f2e2084de51a176",
+      "model_sha256": "3af44170713f18f3ff09e4237ef30ce40cf97a4e3d87ac174863c1caf6939a65",
+      "positions": 150,
+      "program_sha256": "e4610054f0a8deb8f662e461fac00bc3379b285be5b41411f60c8f082692bf46",
+      "status": "unmeasured",
+      "twin_sha256": "6e02b5fd056289cc97f4165e20dd2b163cddf83689a6b3c89877e8ff549ba079"
+    },
+    "pan-flute": {
+      "assembly_commit": "3ef59a7426a005a3020952ef8b05e68642d111e4",
+      "graph_sha256": "9c4caf82fc49e568cb6219e89d137c5860123f25b478d8a08a5a59bc0a54983b",
+      "model_sha256": "18e4fc60291c29fa24127ccc2729a8d4ba3b05846df274b2fc9abfd848bec95e",
+      "positions": 22,
+      "program_sha256": "acaed9ac8a6bafd0623599556a303877efe7e55e791e1605fc37a9e689f24a47",
+      "status": "unmeasured",
+      "twin_sha256": "0bad03e098ac2f4fb31ddfec8c5f245431e6948f2f8c5c83ce4e6f6303fdc67f"
+    },
+    "reed-organ": {
+      "assembly_commit": "b9de1066bbb9efb47a64efd757245656fbe75f76",
+      "graph_sha256": "889b081caf4c37fbed91dd75948afa63e2cdf14ea1a98c9096edf96083879d8e",
+      "model_sha256": "e704f09154b3c2b5496bef5bce0df516474e2d065c1b0edd878e44b2d015b2c2",
+      "positions": 49,
+      "program_sha256": "f34ad3add3e6362cd375d07d18f259c3b50a971d026a1109c777861e5aade1c3",
+      "status": "unmeasured",
+      "twin_sha256": "1b5968bd0efcc58d86fab405689278c0c07ef4b0e12d5a4fd119d5643620acef"
+    }
+  },
+  "source_lock": "111d61289058e33f6e43fcc78e0d71036f8c5561989314f126fbc5e6110c9e40",
+  "summary": {
+    "celesta": {
+      "comparisons": 24,
+      "median": {
+        "bands_db": 16.41893,
+        "level_db": 4.70082,
+        "model_t90_ms": 7.5,
+        "overlap": 0.93325,
+        "source_t90_ms": 12.5
+      },
+      "observations": 24,
+      "pitch_review": 3,
+      "positions": 12
+    },
+    "oud": {
+      "comparisons": 3,
+      "median": {
+        "bands_db": 9.42512,
+        "level_db": 15.34441,
+        "model_t90_ms": 17.5,
+        "overlap": 0.74931,
+        "source_t90_ms": 42.5
+      },
+      "observations": 3,
+      "pitch_review": 0,
+      "positions": 3
+    },
+    "pan-flute": {
+      "alternate": {
+        "lower_level_error": 6,
+        "median": {
+          "bands_db": 13.55198,
+          "level_db": 3.65947,
+          "model_t90_ms": 347.5,
+          "overlap": 0.77311
+        },
+        "rise_ms": 400
+      },
+      "comparisons": 6,
+      "median": {
+        "bands_db": 13.31107,
+        "level_db": 19.8691,
+        "model_t90_ms": 7.5,
+        "overlap": 0.74091,
+        "source_t90_ms": 327.5
+      },
+      "observations": 10,
+      "pitch_review": 0,
+      "positions": 6
+    },
+    "reed-organ": {
+      "alternate": {
+        "lower_level_error": 39,
+        "median": {
+          "bands_db": 11.52871,
+          "level_db": 3.98973,
+          "model_t90_ms": 787.5,
+          "overlap": 0.75263
+        },
+        "rise_ms": 1400
+      },
+      "comparisons": 39,
+      "median": {
+        "bands_db": 11.72099,
+        "level_db": 14.61208,
+        "model_t90_ms": 12.5,
+        "overlap": 0.75755,
+        "source_t90_ms": 777.5
+      },
+      "observations": 39,
+      "pitch_review": 9,
+      "positions": 39
+    }
+  },
+  "versions": {
+    "libsndfile": "1.2.2",
+    "node": "v22.19.0",
+    "numpy": "1.26.4",
+    "python": "3.13.7",
+    "scipy": "1.17.0",
+    "soundfile": "0.13.1"
+  }
+}
