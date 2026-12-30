@@ -10,4 +10,12 @@ the checkout. Run `python docs/importer/audit.py` before submitting.
 Use the pinned public validator in CI. Run `ho-sound check .` and
 `graph-census . --list --gate graph-waiting.json` before review.
 
+For an instrument, start with the [physical modelling guide](docs/instruments/README.md).
+Link its geometry to an exact public revision. Supply a clean export, retain
+the geometry licences and mark the build's measurement status. Exercise all
+ports and compare their spatial fields before publishing. From `docs/instruments`,
+run `python -m design.index` to list new models, then `python -m design.audit`.
+A calibrated graph must match the reviewed fit partition and identify every
+source. Keep evaluation recordings apart from fitting.
+
 Boundary — [public repository policy](docs/PUBLIC_REPO_BOUNDARY.md).

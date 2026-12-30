@@ -22,13 +22,29 @@ jobs:
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          package-manager-cache: false
       - name: Install the shared validator
-        run: python -m pip install "hyperobjects-spec @ git+https://github.com/madfam-org/hyperobjects-spec.git@0144399f9c464252ab25a39deb36693c28b5e7ca"
+        run: python -m pip install "hyperobjects-spec @ git+https://github.com/madfam-org/hyperobjects-spec.git@e13c4e7f87bc246eda9b32d32227d8ffb1f41d58"
       - name: Audit the source lock and test the importer without downloading recordings
         run: |
           python -m pip install numpy==1.26.4
           python docs/importer/audit.py
           python docs/importer/test_import.py
+      - name: Check calibration partitions, physical models and streaming playback
+        working-directory: docs/instruments
+        env:
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 1
+        run: |
+          python -m pip install scipy==1.17.0
+          python -m unittest discover -t . -s references
+          python -m unittest discover -t . -s design
+          python -m design.audit
+          python -m design.index --check
+          node --test player/player.test.mjs
       - name: Compile all cartridges and check every voice
         env:
           BASE: ${{ github.event.pull_request.base.sha }}

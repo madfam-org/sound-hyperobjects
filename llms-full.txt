@@ -9,6 +9,12 @@ Keep [upstream terms](NOTICE.md) with each model. Each cartridge includes a
 `sound.graph.json` graph and bilingual listening notes under `docs/`.
 Keep recordings, scores, geometry and generated banks outside the cartridges.
 
+The [physical instruments](README.md#play-a-physical-instrument) extend the
+collection with assembly-linked performance graphs. Read the [player and
+rebuild guide](docs/instruments/README.md) and [assumptions](docs/instruments/METHODS.md).
+Compile the full program for performance. Keep the measured calibration
+sources, the solid licence and original graph licence distinct.
+
 The two plucks can be paired with a fretted neck. Struck tine requires a
 pitched tine for a bank. The independent studies take a frequency in Hz
 through `excite` and carry browser preview settings under `meta.study`.

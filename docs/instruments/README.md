@@ -1,0 +1,168 @@
+# Physical instruments · Instrumentos físicos
+
+[Playable graphs](../../README.md#play-a-physical-instrument) · [Selection](selection/README.md) · [Measurements](references/README.md) · [Methods](METHODS.md)
+
+A gesture names a part of the solid instrument and the sources it excites. A
+hammer can set three piano strings in motion. Two frets can excite the same
+wire over different lengths. This distinction survives compilation. The graph
+contains everything a player needs for a new gesture, including relative spatial
+motion. It requires no recording, network connection, CAD kernel or audio plugin.
+
+Cada gesto conecta un control del instrumento con uno o más elementos que
+vibran. Un martillo puede golpear tres cuerdas a la vez. El grafo conserva la
+geometría necesaria para calcular una ejecución nueva sin reproducir muestras.
+La onda describe la señal digital estéreo. El movimiento relativo representa
+una predicción del modelo, sin unidades de presión ni de desplazamiento reales.
+
+## Play one contact
+
+Use Python 3.11 or later and Node.js 22. The shared compiler only needs its
+base dependencies. From the root of this repository, with a clean output
+directory outside the source tree, run the following commands.
+
+```sh
+python -m pip install "hyperobjects-spec @ git+https://github.com/madfam-org/hyperobjects-spec.git@e13c4e7f87bc246eda9b32d32227d8ffb1f41d58"
+out=$(mktemp -d)
+ho-sound program classical-guitar/sound.graph.json --out "$out/guitar.json"
+player=docs/instruments/player/play.mjs
+node "$player" "$out/guitar.json" --list
+node "$player" "$out/guitar.json" 100 --velocity 0.65 --seconds 4 \
+  --rate 48000 --out "$out/open-E2.wav"
+node "$player" "$out/guitar.json" 112 --velocity 0.65 --seconds 4 \
+  --calibration 0 --out "$out/fret-12.wav"
+```
+
+Each result is a stereo signed 24-bit PCM WAV. Ports start at zero. The list
+gives the two names, the target and the responding nodes. Hold the port and
+effort fixed when comparing two settings. A lower string's open E and twelfth
+fret differ in length, stiffness effects and bridge coupling. A 12-semitone
+transposition alone cannot reproduce all three changes.
+
+The CLI accepts `--rate` (24000–192000), `--seconds` (0.015–60), `--gate` (seconds
+until release), `--velocity`, `--hardness`, `--contact` and `--calibration`
+(unit interval), `--cents` (±1200), `--seed` and `--technique`. Contact moves
+along a string or bar, along a shell profile, or radially across a membrane.
+A fixed support bounds the effective contact. A flute uses its sounding length
+and fingering. Technique labels are instrument-specific, e.g. `pizzicato` for
+bowed strings, `nail` for a brighter pluck or `short` for a short gate.
+
+## Read the sound and the field together
+
+The file produced by `ho-sound program` is a lowered graph. Every player uses
+the same pure ECMAScript modules. No native bindings or package manager are
+required to play it. In the following code `program` is the parsed JSON.
+
+```js
+import { prepare } from "./player/perform.mjs"
+import { Renderer } from "./player/audio.mjs"
+import { observer, trace } from "./player/motion.mjs"
+
+const voice = prepare(program, 100, { rate: 48000, seconds: 4, velocity: 0.65 })
+const audio = new Renderer(voice)
+const [left, right] = audio.read(12000)
+const at = observer(voice)
+const sample = 1920
+const frame = at(sample / voice.c.rate)
+const pressure = trace(left, sample, 480, 320)
+const snapshot = structuredClone(frame)
+const earlier = at((sample - 1) / voice.c.rate)
+```
+
+- `Renderer.read(n)` returns the next frames on both channels. The upper
+  bound is `remaining`. The same seed and rate produce identical samples
+  across different chunk sizes on the same runtime. Keep the actual rendered
+  frames for the waveform, including noise, release and any output processing.
+- `observer` evaluates any time independently. It reuses its arrays. Each
+  span specifies the emitting part, field kind and local coordinates. Use
+  `radial` only for angular expansions. An asymmetric loaded head supplies
+  a ray. A circuit has a voltage trace. A vessel can have a scalar pressure.
+  The plate field includes its mask. Holes are outside the vibrating material.
+- `trace` gives the min, max and interpolated value in each column and marks
+  gaps outside the capture. Its levels are digital full scale. A generated
+  signal cannot establish sound pressure in pascals at the listener.
+- `pitchColour` assigns each semitone 30° of hue, repeating by octave with
+  C at 32°. This is an optional perceptual convention. The strongest partial,
+  nominal note and estimated fundamental can differ.
+- For responsive preview, `live: true` keeps up to 144 energetic modes per
+  gesture. Offline playback retains up to 2,048. The solver stores modes to
+  21.8 kHz, with a guard band at lower sample rates. A higher output rate
+  changes the time grid and leaves the model's acoustic bandwidth unchanged.
+
+## Inspect the source
+
+The final `perform` node binds both the conventional probe and the full
+performance network. Each vibrating element has a typed graph node. Surface
+grids, relative phases and radiation paths are data. A graph carries no
+executable mappings. `meta.study` supplies the small frequency preview.
+It is a single calibration-free contact with at most 32 spectral lines.
+The existing fixed guitar bank and recording-study player remain separate.
+
+The [per-instrument notes](../../README.md#play-a-physical-instrument) name the
+assembly commit, contacts and calibration IDs. The [MIT licence](../../LICENSE)
+covers this repository's original graphs and player. Meshes, cartridge source
+and drawings keep [their own terms](https://github.com/madfam-org/solid-hyperobjects).
+The records in the fit have separate [credits and terms](../../NOTICE.md).
+Vibes provides frequency exploration and measurement. Nuit One owns musical
+performance and practice. The same graph can serve both without exporting a
+recording of a composition.
+
+
+## Rebuild from a solid
+
+Reproduction involves two checkouts of the [specification](https://github.com/madfam-org/hyperobjects-spec).
+The assembly validator and analysis exporter use the geometry revision printed below.
+The sound compiler includes the later performance nodes. A different CAD kernel
+or tessellation may give a different mesh. Keep the certificate from the run.
+The recorded exports used Python 3.13.7, CadQuery 2.7.0 and OCP 7.8.1.1.post1.
+
+1. Check out the [solid commons](https://github.com/madfam-org/solid-hyperobjects)
+   at the revision linked in the instrument notes. Use a clean tree for each
+   export. Set `SOLIDS` to its absolute path and `TWINS` to an empty scratch directory.
+2. Use a clean checkout of [the export revision](https://github.com/madfam-org/hyperobjects-spec/tree/e303c166107fe08136845d23d86d35a264b841c8)
+   with the `geometry` extra installed. From the solid root, run the example below.
+   Other instruments use defaults without `--preset`. The euphonium uses 0.009 mm
+   and 0.06 radians. The rest use 0.018 mm and 0.09 radians. The analysis profile
+   uses absolute deflection in millimetres and float positions.
+
+```sh
+y4d-spec twin build assemblies/classical-guitar/assembly.json \
+  --commons . --preset assemblies/classical-guitar/classical-650.preset.json \
+  --analysis --tolerance 0.018 --angular-tolerance 0.09 \
+  --out "$TWINS/classical-guitar"
+```
+
+3. Return to this directory with the [sound compiler](https://github.com/madfam-org/hyperobjects-spec/tree/e13c4e7f87bc246eda9b32d32227d8ffb1f41d58),
+   Node.js 22, NumPy 1.26.4 and SciPy 1.17.0. The solver checks the assembly
+   digest, local transforms, named components and actual mesh. It writes a
+   fresh directory per instrument. `--physics-only` works without source
+   material. To reproduce a published calibration, use `--cache "$MEASUREMENTS"`
+   instead, following the [measurement protocol](references/README.md). Keep
+   the cache outside the repository. Its checksums are mandatory.
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+out=$(mktemp -d)
+python -m design.solve "$TWINS/classical-guitar" --commons "$SOLIDS" \
+  --out "$out" --physics-only
+ho-sound program "$out/classical-guitar/sound.graph.json" \
+  --twin "$TWINS/classical-guitar" --out "$out/check.json"
+```
+
+4. Audit the published checkout offline. The optional `--packs "$TWINS"`
+   on `design.audit` verifies every graph against its own exported pack.
+   `--cache "$MEASUREMENTS"` repeats the fit. A deliberately uncalibrated
+   local variant of a calibrated graph will differ from the publication.
+
+```sh
+python -m references.catalog
+python -m unittest discover -t . -s references
+python -m unittest discover -t . -s design
+python -m design.audit
+python -m design.index --check
+node --test player/player.test.mjs
+```
+
+Read [how the approximations work](METHODS.md) before comparing different
+builds. Small changes in a mesh, linear algebra library or eigenvector basis
+can alter the last digits or the ordering of nearly degenerate modes. Verify
+the new hashes and inspect the response before accepting a regenerated graph.

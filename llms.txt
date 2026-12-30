@@ -7,6 +7,9 @@ The [collection index](README.md#browse-the-collection) links to English and
 Spanish listening notes. [Vibes](https://vibes.madfam.io/) introduces the
 collection. The [lab](https://vibes-lab.madfam.io/) serves simulations.
 
+[Play a physical graph](docs/instruments/README.md) or review the
+[instrument selection](docs/instruments/selection/README.md).
+
 ## Read first
 
 - `AGENTS.md` — canonical agent operating instructions.
