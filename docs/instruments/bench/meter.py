@@ -17,6 +17,7 @@ from design.compare import metrics
 from design.field import cents
 from references import measure, pitch
 
+from .period import periodicity
 from .plan import EVENTS, digest, points
 
 MAX_BYTES = 40 * 1024 * 1024
@@ -167,8 +168,17 @@ def tone(mid, targets, law):
     fit = pitch.refine(
         hz, amp, prior, stiff=law in ("wire", "friction", "magnetic", "curved")
     )
+    period = periodicity(mid)
     out = {
         "strongest_hz": hz[0],
+        "period_hz": period.hz,
+        "period_clarity": period.clarity,
+        "period_windows": period.windows,
+        "period_spread_cents": period.spread_cents,
+        "period_delta_cents": None,
+        "period_vs_blind_cents": (
+            cents(period.hz, fit.f0) if period.hz and fit.f0 else None
+        ),
         "blind_hz": fit.f0 or None,
         "blind_confidence": fit.confidence,
         "blind_delta_cents": None,
@@ -176,6 +186,8 @@ def tone(mid, targets, law):
         "near_delta_cents": None,
         "near_level_db": None,
     }
+    if targets and period.hz:
+        out["period_delta_cents"] = min((cents(period.hz, f) for f in targets), key=abs)
     if targets and fit.f0 > 0:
         out["blind_delta_cents"] = min((cents(fit.f0, f) for f in targets), key=abs)
     if targets:

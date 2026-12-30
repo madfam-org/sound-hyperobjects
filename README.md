@@ -55,8 +55,10 @@ A dash marks a companion model. The last column gives the source of the
 optional calibration and its number of observations. All builds are unmeasured.
 The [player guide](docs/instruments/README.md) explains how to play each contact,
 see its motion and compare the spectrum with and without calibration.
-Read the [held-out comparisons](docs/instruments/evaluation/README.md)
+Read the [reserved-set replay](docs/instruments/evaluation/README.md)
 for the coverage, errors and limitations of each instrument.
+Explore [mallet decay](docs/instruments/bench/mallets/README.md)
+and [air rise time](docs/instruments/bench/observations/README.md).
 
 | Rank | Instrument · Instrumento | Gestures | Calibration |
 | ---: | --- | ---: | --- |

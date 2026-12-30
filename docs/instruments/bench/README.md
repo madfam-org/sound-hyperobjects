@@ -99,8 +99,27 @@ No report changes a graph, fits a response or verifies a specimen.
   deviations above 50 cents and a source guide peak over 35 dB below the
   strongest peak. A nearby harmonic can mislead either check. Event
   controls such as cymbal impacts have no pitch guide.
+- `period_hz` checks repetition in the waveform without using a guide or
+  the spectral estimate. [period.py](period.py) uses the Type II normalised
+  square difference function from McLeod and Wyvill,
+  [A Smarter Way to Find Pitch](https://quod.lib.umich.edu/cgi/p/pod/dod-idx/smarter-way-to-find-pitch.pdf?c=icmc%3Bidno%3Dbbp2372.2005.107%3Bformat%3Dpdf)
+  (ICMC 2005). The following settings belong to this study. Five 96 ms
+  windows start 56 ms apart. Skip those more than 40 dB below the loudest
+  window. After the zero-lag lobe, take the first positive peak reaching
+  0.65 and 90% of the strongest candidate. Interpolate the lag, then
+  reject estimates outside 24–6,200 Hz. Choose the observed frequency
+  with the smallest clarity-weighted distance to all others in cents.
+- `period_clarity` is the selected peak height. `period_windows` counts
+  accepted windows. `period_spread_cents` is the largest distance from
+  that candidate, blank with fewer than two readings. Compare signed
+  `period_delta_cents` against the nearest guide and
+  `period_vs_blind_cents` against the spectral estimate. Missing readings
+  stay blank. Multiple partials can share a period. Strong harmonics can
+  also suggest an octave error. These columns supplement the existing
+  review flags without changing them.
 
 The [additional study](observations/README.md) illustrates common failures.
+The [mallet study](mallets/README.md) separates development by pitch.
 Keep the measurements, listening notes and evidence about the object
 separate. Review a new specimen against its own geometry before making
 claims about physical accuracy.

@@ -28,8 +28,8 @@ intérpretes, instrumentos y registros.
 These four models had no fitted response. We compared 72 of 76 isolated
 sounds at 60 distinct positions. The four outside the published ranges
 remain visible. The second gesture uses the same source and counts once.
-No fit, geometry, default setting or [reserved result](../../evaluation/README.md)
-changes. The sound graphs remain independent of the comparison data.
+This study changes no fit, geometry, default setting or
+[reserved result](../../evaluation/README.md). The sound graphs remain independent of the comparison data.
 
 | Instrument | Sources | Matched | Positions | Review pitch | Median band error, dB | Level error, dB | Overlap |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -37,6 +37,13 @@ changes. The sound graphs remain independent of the comparison data.
 | Oud | 3 | 3 | 3 | 0 | 9.43 | 15.34 | 0.749 |
 | Pan flute | 10 | 6 | 6 | 0 | 13.31 | 19.87 | 0.741 |
 | Reed organ | 39 | 39 | 39 | 9 | 11.72 | 14.61 | 0.758 |
+
+The supplementary time-domain estimate differs from the label by more
+than 50 cents on two celesta recordings. The independent spectral
+estimate crosses that threshold on three. Both estimates are within
+50 cents of a declared element on all 72 corresponding renders. The
+guided peak also checks the level of a specific rank. A strong upper
+rank can mask a weak or absent bass component.
 
 Read the [definitions](../README.md#read-the-report) before comparing
 columns. The groups differ in room, register, instrument, performer,

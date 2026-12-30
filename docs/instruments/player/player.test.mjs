@@ -8,6 +8,7 @@ import test from "node:test";
 import { fileURLToPath } from "node:url";
 import { Renderer, render, wav } from "./audio.mjs";
 import { observer, pitchColour, trace } from "./motion.mjs";
+import { noiseBands, populate } from "./noise.mjs";
 import { envelope, prepare } from "./perform.mjs";
 import { excursion, frequency, intensity, phrasing } from "./phrasing.mjs";
 
@@ -282,4 +283,64 @@ test("bellows drive both ranks and stop building after an early release", () => 
 	const a = render(swell);
 	assert.ok(a.every((ch) => ch.every(Number.isFinite) && maximum(ch) > 1e-6));
 	assert.equal(maximum(a[0].subarray(Math.ceil(cfg.rate * 0.35))), 0);
+});
+
+test("bar residual follows the retuned bar and the duration of the contact", () => {
+	// With the native contact muted and equal residuals in each band,
+	// isolate the transfer from calibration to the noise filters.
+	const centres = [400, 800, 1600, 3200];
+	const info = {
+		level: 1,
+		target: { band: centres.map(() => 0.02), coherent: 0.6, contour: 1 },
+		bands: centres.map(() => 0),
+	};
+	function measurement(t, attack, ratio = 1) {
+		const bands = noiseBands(centres, 48000, 20000, 1, 42);
+		populate(
+			bands,
+			t,
+			0,
+			info,
+			{
+				kind: "bar",
+				system: { hz: 400 },
+				c: { ratio, hardness: 0.5, velocity: 0.7, texture: 1, limit: 20000 },
+				net: { actuator: { texture: 0 } },
+				fit: { event: false, amount: 1 },
+			},
+			attack,
+		);
+		const top = bands.at(-1).levels[0];
+		assert.ok(top > 0);
+		return bands.map((b) => b.levels[0] / top);
+	}
+	assert.deepEqual(measurement(0, 0.002), [1, 1, 1, 1]);
+	const late = measurement(0.5, 0.001);
+	assert.ok(diff(late, [0.1, 0.55, 1, 1]) < 1e-6);
+	const raised = measurement(0.5, 0.001, 2);
+	assert.ok(diff(raised.slice(1), [0.1, 0.55, 1]) < 1e-6);
+	assert.ok(measurement(0.01, 0.002)[0] > measurement(0.01, 0.0005)[0]);
+});
+
+test("a tuned bar rings in the same modes with or without diffuse sound", () => {
+	const bars = load("xylophone");
+	const settings = { seconds: 0.42, rate: 48000, velocity: 0.7, seed: 61 };
+	const note = prepare(bars, 26, settings);
+	const quiet = prepare(bars, 26, { ...settings, texture: 0 });
+	assert.ok(note.texture.length > 0);
+	assert.equal(quiet.texture.length, 0);
+	assert.deepEqual(note.waves, quiet.waves);
+	assert.deepEqual(observer(note)(0.071), observer(quiet)(0.071));
+	const full = render(note);
+	assert.ok(diff(full[0], render(quiet)[0]) > 1e-6);
+	const streaming = new Renderer(note);
+	let start = 0;
+	for (const width of [19, 231, 973, 4147, note.c.frames - 5370]) {
+		const next = streaming.read(width);
+		for (const ch of [0, 1]) {
+			assert.deepEqual(next[ch], full[ch].slice(start, start + width));
+		}
+		start += width;
+	}
+	assert.equal(start, note.c.frames);
 });

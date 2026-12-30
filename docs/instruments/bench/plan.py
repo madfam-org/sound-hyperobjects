@@ -64,7 +64,9 @@ def external(path):
 def versions():
     """Invalidate a stale schedule after a change to the renderer or analysis."""
     here = Path(__file__).parent
-    sources = [here / file for file in ("plan.py", "meter.py", "session.py")]
+    sources = [
+        here / file for file in ("plan.py", "meter.py", "period.py", "session.py")
+    ]
     sources += [
         HERE / k
         for k in (
@@ -112,10 +114,13 @@ def points(net, index):
     return [net["systems"][i] for i in port["sources"]]
 
 
-def contact(net, i):
+def contact(net, i, air_rise_ms=0):
     slug = net["origin"]["slug"]
     port = net["ports"][i]
     elements = points(net, i)
+    # Both published controls have 10 ms steps. For finer bench timings
+    # preserve the exact input in the schedule and never send a rounded value.
+    air = f"&air={air_rise_ms}" if air_rise_ms and air_rise_ms % 10 == 0 else ""
     return {
         "instrument": slug,
         "port": i,
@@ -132,8 +137,8 @@ def contact(net, i):
         "element_hz": " | ".join(str(e["hz"]) for e in elements),
         "mode": "event" if slug in EVENTS else "pitched",
         "studio": f"https://app.yantra4d.com/projects?instrument={slug}&port={i}",
-        "lab": f"https://vibes-lab.madfam.io/?port={i}#{slug}",
-        "practice": f"https://nuit.one/practice/synesthesia?instrument={slug}&port={i}&view=inspect",
+        "lab": f"https://vibes-lab.madfam.io/?port={i}{air}#{slug}",
+        "practice": f"https://nuit.one/practice/synesthesia?instrument={slug}&port={i}&view=inspect{air}",
     }
 
 
@@ -174,7 +179,7 @@ def schedule(slugs, ports, efforts, repeats, air_rise_ms=0):
             f"{slug} needs distinct ports from 0 to {n - 1}",
         )
         for i in range(n) if ports is None else ports:
-            fields = contact(net, i)
+            fields = contact(net, i, air_rise_ms)
             if air_rise_ms:
                 require(
                     fields["gesture"]
