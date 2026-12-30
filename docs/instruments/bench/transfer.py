@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+import gzip
 import io
 import json
 import math
@@ -28,8 +29,29 @@ HOME = Path(__file__).parent / "transfer"
 METRICS = ("bands_db", "level_db", "overlap")
 SCORES = (*METRICS, "pitch_cents", "local_cents")
 TAGS = ("base", "previous", "current")
-PLAYER = "ce2be81b60acb97ae90bb04c00e8508532a0cf8a"
-PLAYER_HASH = "7f90e84aca8aabf3447e71490078b7c7e8be9293062829dabc4baacefe6df6f1"
+PLAYER = "9caa4603f9c54b9b26a21ffc6d746a04cd26e9cd"
+PLAYER_HASH = "78d7c73a8252740b1e756761193a2ace9f02cf4f882a1d08badbe636ffa047c3"
+
+
+def published(filename, fingerprint):
+    """Read one public result table from the preceding release, never its audio."""
+    raw = gzip.decompress((HOME / "prior" / filename).read_bytes())
+    require(digest(raw) == fingerprint, f"Expected {filename} from {PLAYER}")
+    return raw
+
+
+def previous_folds():
+    return published(
+        "folds.csv.gz",
+        "30b38602523ba9b7c7b757f98e107c35b2ab64d301bdced34a30cee2db34503e",
+    )
+
+
+def previous_pairs():
+    return published(
+        "pairs.csv.gz",
+        "550e3dd273009c38e15c08a1374e5af0826625cebbfd0e0cee6d7fbb6fe3043e",
+    )
 
 
 def stamps():
@@ -118,16 +140,24 @@ def precompute(folder, selected, slug, sustained):
     return samples
 
 
-def reduce(slug, training, dataset, template):
+def reduce(slug, training, dataset, template, *, previous=False):
     """Reuse only the fixed time, frequency and gesture grids and local measurements."""
     series = defaultdict(list)
     for rec in training:
-        series[voicing.gesture(slug, rec)].append(dataset[rec["id"]])
+        name = voicing.gesture(slug, rec)
+        if previous and slug == "electric-guitar" and name == "clean":
+            name = "main"
+        series[name].append(dataset[rec["id"]])
     ids = sorted(r["id"] for r in training)
     return {
         **template,
         "ids": ids,
-        "gestures": [voicing.surface(k, r) for k, r in sorted(series.items())],
+        "gestures": [
+            voicing.surface(
+                k, r, paired=not previous and k in voicing.PAIRED_EFFORT.get(slug, ())
+            )
+            for k, r in sorted(series.items())
+        ],
     }
 
 
@@ -180,7 +210,12 @@ def replay(features, previous):
                         "Wrong inputs",
                     )
                     model = {**program, "instrument": {**net, "response": reduced}}
-                    old = measured(before, model, test, path, (1,))
+                    prior = reduce(slug, training, samples, grid, previous=True)
+                    require(
+                        prior["ids"] == reduced["ids"], "Previous selection changed"
+                    )
+                    original = {**program, "instrument": {**net, "response": prior}}
+                    old = measured(before, original, test, path, (1,))
                     new = measured(after, model, test, path, (0, 1))
                 for row in labels:
                     for tag, source, mix in (
@@ -290,7 +325,21 @@ def verify(data):
         for _, _, labels in assignments(slug, program["instrument"], selected):
             tests.extend(labels)
     require(len(rows) == len(tests), "Incomplete table")
-    for row, expected in zip(rows, tests, strict=True):
+    published_rows = csv.DictReader(io.StringIO(previous_folds().decode("utf-8-sig")))
+    for row, expected, earlier in zip(rows, tests, published_rows, strict=True):
+        require(
+            all(
+                earlier[k] == row[k]
+                for k in ("model", "id", "port", "group", "touch", "fit_ids_sha256")
+            ),
+            "Different pitch omission or training material",
+        )
+        for key in SCORES:
+            require(
+                earlier["current_" + key] == row["previous_" + key]
+                and earlier["base_" + key] == row["base_" + key],
+                "Previous release or uncalibrated score changed",
+            )
         require(
             all(row[k] == ("" if v is None else str(v)) for k, v in expected.items()),
             "Changed assignment",

@@ -10,7 +10,7 @@
     "bench/plan.py": "c74f9a56dec9ce9212a4ac8664a54e928481e80ad01a01f4b073e5fb5fe55a76",
     "bench/session.py": "d549316cb84657a98f459f703c85e0430512b8a204444dc30ce4e5432ab38c1d",
     "design/compare.py": "31c743f1d45c85fd03e94e6841a050e0aa35b51ab88748665fac2092d543f13b",
-    "design/voicing.py": "02314f8d5064a8c3b3c9d4cb01799f5368e47b8ba69fd71627ecfa200de25564",
+    "design/voicing.py": "148ab8964856a352ffebbe761455d1dbbbbe042e8c43b022dbfbca52921ad811",
     "player/audio.mjs": "35ec396fa8032e3b5a3bb1e7c26b1af28b9e2beca91965b4510c646b68892191",
     "player/batch.mjs": "4299b985120275a0018006e2f53f87be60124527dcb9eed481ca5a46c36fa6f6",
     "player/math.mjs": "ec1d5d3c048d1960eded28114417835f41fd6b62beb89f9c3cc8edb718827813",

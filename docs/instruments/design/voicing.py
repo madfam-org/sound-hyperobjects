@@ -15,10 +15,11 @@ from dataclasses import dataclass
 from pathlib import Path
 
 import numpy as np
+from scipy.ndimage import gaussian_filter1d
+
 from references import catalog, groups
 from references.cache import read_features
 from references.measure import BANDS, TIMES
-from scipy.ndimage import gaussian_filter1d
 
 from .field import hz
 
@@ -27,6 +28,14 @@ from .field import hz
 RELATIVES = {"banjo": "ganjo"}
 DRUMS = {"kick", "snare", "hi-hat", "tom", "ride", "cymbal"}
 DIRECT = {"classical-guitar": "guitar", "bell": "bell-hand"}
+# Already represented by two observed effort levels. Keep both interpolation
+# knots where pitch-omission checks supported them (bench/transfer/effort).
+PAIRED_EFFORT = {
+    "bassoon": {"main"},
+    "electric-guitar": {"main", "clean"},
+    "harmonica": {"main"},
+    "saxophone": {"main"},
+}
 HARMONICS = 72
 TRACKS = (2, 5, 7, 9, 11, 13, 15, 17, 19, 21)
 N_BANDS = len(BANDS)
@@ -54,6 +63,13 @@ def eligible(slug, rec):
 
 
 def gesture(slug, rec):
+    # The same playing position is present both directly and through a clean
+    # amplifier. Keep those paths apart, including when the pitch is omitted.
+    if (
+        slug == "electric-guitar"
+        and rec.get("library") == "FreePats/electric-guitar-FSBS-clean"
+    ):
+        return "clean"
     i = rec["instrument"]
     term = ("/" + rec["member"]).lower()
     if slug == "drum-kit":
@@ -220,16 +236,22 @@ def locations(xs, step, limit):
     )
 
 
-def surface(name, rows):
+def surface(name, rows, *, paired=False):
     pitch = np.array([d.pitch for d in rows])
     pressure = np.array([d.touch for d in rows])
     reliable = np.array([d.reliability for d in rows])
     notes = locations(pitch, 3.0, 24)
-    touches = (
-        locations(pressure, 0.31, 3)
-        if len(rows) >= 15
-        else [float(np.median(pressure))]
-    )
+    if paired:
+        # Keep the original pitch/pressure smoothing and retain support at
+        # each observed effort. Never create a third synthetic measurement.
+        levels, counts = np.unique(pressure, return_counts=True)
+        if len(levels) != 2 or min(counts) < 5:
+            raise ValueError("Expected two supported efforts")
+        touches = levels.tolist()
+    elif len(rows) >= 15:
+        touches = locations(pressure, 0.31, 3)
+    else:
+        touches = [float(np.median(pressure))]
     trace = np.array([d.trajectory for d in rows])
     bands = np.array([d.power for d in rows])
     partial = np.array([d.partials for d in rows])
@@ -305,5 +327,8 @@ class Library:
             "time_ms": np.round(TIMES * 1000, 3).tolist(),
             "bands_hz": np.round(BANDS, 4).tolist(),
             "track_index": list(TRACKS),
-            "gestures": [surface(k, r) for k, r in sorted(series.items())],
+            "gestures": [
+                surface(k, r, paired=k in PAIRED_EFFORT.get(slug, ()))
+                for k, r in sorted(series.items())
+            ],
         }

@@ -15,6 +15,7 @@ from pathlib import Path
 import numpy as np
 import scipy
 from hyperobjects_schemas.generator_output import canonical_json
+
 from references import catalog, groups
 
 from .audit import programs
@@ -67,7 +68,9 @@ def snapshot(program):
 
 
 def software():
-    paths = list(PLAYER.parent.glob("*.mjs")) + [Path(__file__).with_name("compare.py")]
+    paths = list(PLAYER.parent.glob("*.mjs")) + [
+        Path(__file__).with_name(k) for k in ("compare.py", "voicing.py")
+    ]
     paths += [Path(mod.__file__) for mod in (groups,)]
     paths += [
         HOME / "references" / f"{name}.py" for name in ("measure", "pitch", "cache")

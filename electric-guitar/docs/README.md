@@ -21,6 +21,18 @@ Este diseño no se ha medido. La calibración usa observaciones CC0 de este tipo
 
 [MIT](../../LICENSE) covers the graph. The assembly retains its licence. La licencia MIT cubre el grafo. El ensamble conserva su licencia (CERN-OHL-W-2.0).
 
+## Playing strength · Intensidad
+
+Set `velocity` to `0.3` and then `0.6` at the same position. The graph interpolates between the two observed effort levels. Each estimate pools nearby pitches and efforts. The settings are relative.
+
+Prueba `velocity` en `0.3` y después en `0.6` en la misma posición. El grafo interpola entre dos intensidades relativas. Para estimar cada respuesta se combinan alturas e intensidades cercanas.
+
+Use `technique: "main"` for the direct pickup and `technique: "clean"` for the clean amplifier response. The graph estimates the effect on the sound from paired recordings. It does not simulate a specific circuit.
+
+Usa `technique: "main"` para la señal directa de la pastilla y `technique: "clean"` para la respuesta del amplificador en limpio. El grafo estima el efecto a partir de grabaciones emparejadas. No simula un circuito específico.
+
+[Omitted pitches and limitations · Pruebas y límites](../../docs/instruments/bench/transfer/effort/README.md)
+
 ## Sources · Fuentes
 
 Each ID identifies the immutable revision, member and SHA-256 in the [source ledger](../../docs/instruments/references/sources.jsonl.gz). Only relative level, band and harmonic statistics enter the fit. See [licence evidence](../../docs/instruments/references/libraries.json), [CC0](../../docs/licences/CC0-1.0.txt) and [dataset credits](../../NOTICE.md).
