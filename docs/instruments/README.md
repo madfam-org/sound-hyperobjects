@@ -116,6 +116,10 @@ const earlier = at((sample - 1) / voice.c.rate)
   gesture. Offline playback retains up to 2,048. The solver stores modes to
   21.8 kHz, with a guard band at lower sample rates. A higher output rate
   changes the time grid and leaves the model's acoustic bandwidth unchanged.
+  Above 48 kHz the diffuse excitation shares a 48 kHz timebase, so air, friction
+  and contact noise keep their timing across exports. The [207-position
+  comparison](bench/rates/) includes both channels and checks streaming
+  against complete renders at 48, 96 and 192 kHz.
 
 ## What the comparisons tell us
 

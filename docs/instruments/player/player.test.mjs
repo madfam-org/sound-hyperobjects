@@ -80,14 +80,16 @@ test("release, gesture, contact, calibration and bridge admittance change the re
 });
 
 test("whole and streamed renders are sample-identical at arbitrary boundaries", () => {
-	for (const rate of [44100, 48000, 96000]) {
+	for (const rate of [
+		44100, 48000, 48001, 88200, 96000, 176400, 191999, 192000,
+	]) {
 		const voice = pluck({ rate });
 		const reference = render(voice);
 		const { fit, ...transport } = voice;
 		assert.ok(fit);
 		const r = new Renderer(structuredClone(transport));
 		let previous = 0;
-		for (const n of [1, 127, 257, 222, 4096, 0, 2, 371, 111, 60000]) {
+		for (const n of [1, 127, 257, 222, 4096, 0, 2, 371, 111, 72000]) {
 			const out = r.read(n);
 			for (let i = 0; i < out.length; i++)
 				assert.deepEqual(out[i], reference[i].slice(previous, previous + n));
@@ -412,7 +414,13 @@ test("a calibrated pluck keeps the same modal motion and uncalibrated sound", ()
 test("direct and clean fit the same electric string without changing its controls", () => {
 	const guitar = load("electric-guitar");
 	const pluck = (technique, calibration = 1, velocity = 0.3) =>
-		prepare(guitar, 48, { technique, calibration, velocity, seconds: 0.23, seed: 34 });
+		prepare(guitar, 48, {
+			technique,
+			calibration,
+			velocity,
+			seconds: 0.23,
+			seed: 34,
+		});
 	for (const strength of [0.3, 0.45, 0.6]) {
 		const direct = pluck("main", 1, strength);
 		const clean = pluck("clean", 1, strength);
@@ -426,7 +434,8 @@ test("direct and clean fit the same electric string without changing its control
 			assert.ok(processed[side].every(Number.isFinite));
 		}
 	}
-	const a = pluck("main", 0), b = pluck("clean", 0);
+	const a = pluck("main", 0),
+		b = pluck("clean", 0);
 	assert.deepEqual(a.waves, b.waves);
 	assert.deepEqual(render(a), render(b));
 });
@@ -452,5 +461,42 @@ test("paired efforts vary the supported response and stop at its measured bounda
 			assert.ok(diff(at(high), at(mid)) > 1e-5);
 			assert.ok(diff(at(mid - 1e-7), at(mid + 1e-7)) < 1e-4);
 		}
+	}
+});
+
+test("one bow stroke retains its diffuse field across oversampled exports", () => {
+	const cello = load("cello");
+	// Removing the tones makes this sensitive even if they carry most of
+	// the energy. Only compare physical times shared by both sample grids.
+	const bow = (rate, seed = 964) => {
+		const voice = prepare(cello, 5, { rate, seed, seconds: 0.375 });
+		assert.ok(voice.texture.length);
+		return render({ ...voice, waves: [] });
+	};
+	const ref = bow(48000);
+	const twice = bow(96000);
+	const four = bow(192000);
+	for (const out of [bow(88200), twice, bow(176400), four]) {
+		for (const [side, samples] of out.entries()) {
+			const source = ref[side];
+			let count = 0,
+				energy = 0,
+				error = 0;
+			for (let i = 0; i < source.length; i++) {
+				const position = (i * samples.length) / source.length;
+				if (!Number.isInteger(position)) continue;
+				count++;
+				energy += source[i] ** 2;
+				error += (source[i] - samples[position]) ** 2;
+			}
+			assert.ok(count >= 220 && energy > 1e-5);
+			assert.ok(error < energy * 1e-5, "less than 50 dB of agreement");
+		}
+	}
+	const changed = bow(192000, 965);
+	for (const [side, samples] of twice.entries()) {
+		const down = four[side].filter((_, i) => i % 2 === 0);
+		assert.ok(diff(samples, down) < 1e-7);
+		assert.ok(diff(four[side], changed[side]) > 0.001);
 	}
 });
