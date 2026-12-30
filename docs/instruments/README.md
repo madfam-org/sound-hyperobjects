@@ -108,7 +108,7 @@ revisit a known issue in the original player. Treat them as regression
 checks. The other 15 designs have no reserved comparison. Separate
 studies test [mallet decay](bench/mallets/README.md) and
 [air rise time](bench/observations/README.md). A further
-[146 independent strikes](bench/strikes/README.md) test the published
+[146 additional strikes](bench/strikes/README.md) test the published
 decay settings on other recordings. These numbers describe
 digital signals. No build has been checked against a physical specimen.
 
