@@ -1,0 +1,130 @@
+{
+  "measurements_sha256": "94c9f0969f381f7504c462cf80a5d68ee06c4fafedbc5d8eb82c00817f545c5d",
+  "method_sha256": {
+    "bench/meter.py": "46db554de3961c6771134773a17be79d49bedc7e70c06bb573a3d59fc32ef546",
+    "bench/notes.py": "6938f0a19043ca90820b53a1b6df7b9b6cb777679892a956cb1eaaf1954dfe32",
+    "bench/period.py": "8d9550f315b00da57f7d881f55cd40052b9ad1bcebcb43a7faaf5e1f67239503",
+    "bench/plan.py": "c74f9a56dec9ce9212a4ac8664a54e928481e80ad01a01f4b073e5fb5fe55a76",
+    "bench/session.py": "d549316cb84657a98f459f703c85e0430512b8a204444dc30ce4e5432ab38c1d",
+    "design/compare.py": "31c743f1d45c85fd03e94e6841a050e0aa35b51ab88748665fac2092d543f13b",
+    "player/audio.mjs": "5ca4ebcf4fdfb987ead6ffcf5a34a6d5f0a9a6ad86854b6db852e90aba59f846",
+    "player/batch.mjs": "4299b985120275a0018006e2f53f87be60124527dcb9eed481ca5a46c36fa6f6",
+    "player/math.mjs": "ec1d5d3c048d1960eded28114417835f41fd6b62beb89f9c3cc8edb718827813",
+    "player/motion.mjs": "0fa1725dd43707a3b60beac22b315a96523b6f359b5ba07e92d9e8592b99b840",
+    "player/noise.mjs": "5a17fc34c8f2bb3104e8d438c5cd30b693275b6d75fc01ec83670b2b9f639217",
+    "player/perform.mjs": "106b388821465cdfdbc91915736f750adab121a1196159a05a525858765e8bd2",
+    "player/phrasing.mjs": "39446202de42736250b30dcb237749af79625999076d18d4affc9e3ed7ac9b61",
+    "player/play.mjs": "06a5c264b5217d17ffaada8f793b46992e38d50bb2d63dcce5bdc2c612a6cbd9",
+    "player/probe.mjs": "a09e055be8fcd78eb8d113e1afdde5904b11563f3231f025b7a724f6603770ef",
+    "player/response.mjs": "66a4d26fefcde7ffb4b9ec7367703cd9761aefb6b24bc2832f3a4db2b1f7a357",
+    "player/sources.mjs": "7382f6c1026fa919dc60fd9ffbc42a95229d93de8c92079d64437cb2a926e152",
+    "player/strings.mjs": "a4f235799ea5e95886a0cfb44f97e202d76820219a0930dd48a8ba56b7506450",
+    "references/groups.py": "d8c1a0f1bf856d9e6299523e2c3f4a31dcff17f8587123fe8691bcb8e74a8670",
+    "references/measure.py": "63316072ee6f4ba08dc76b4af53e4bf40a21455c85ebc131a867720165941150",
+    "references/pitch.py": "771ca89e1223a785e07f368954b2bc2ddd6cefd1bbd0b704deac7c72cb0e7eba"
+  },
+  "programs": {
+    "baglama": {
+      "assembly_commit": "2cf8d3262754aec4502839d67c4ab1077b9bb8ef",
+      "graph_sha256": "21a881f8b5f6e10a5cc9688fca6ecf53e00e1f2274f0c8d9867410b3b6cc2cf8",
+      "model_sha256": "4f838545bca5225a2a41e5db1ebbb7a4cce2ba39a78ec3da97362ba035bb4306",
+      "positions": 60,
+      "program_sha256": "a62de0e6bba967ce751026b62c09ce33eed39083bc38c68332c75f8704e2f19f",
+      "status": "unmeasured",
+      "twin_sha256": "7f03921dc3fee8d7b29e2211a926c6b377aa2fe9906da72e8124f4a181c2cda2"
+    },
+    "mandolin": {
+      "assembly_commit": "2cf8d3262754aec4502839d67c4ab1077b9bb8ef",
+      "graph_sha256": "2ec2f8ee17b143e2fd72b798db70898b368d285b4fc44d95f43e25c09430e03e",
+      "model_sha256": "58e14d7e06235bc1a87ac34f44cb053095a05c7b205414d79f75d79934f346b6",
+      "positions": 80,
+      "program_sha256": "3a9622b61a588b3c5aa36a9f59bdb6a309b8ecb80a0b0af03446b8947db1fc72",
+      "status": "unmeasured",
+      "twin_sha256": "fb52ca8afafc645f3750f816b7be26edcb2a59473110d45a3d9cacbc528f2c7f"
+    },
+    "synthesizer": {
+      "assembly_commit": "b9de1066bbb9efb47a64efd757245656fbe75f76",
+      "graph_sha256": "1741d195e5e9dcb478fb73a31c54af465e33ed4ac7493d1e6ed36f7849c63dcf",
+      "model_sha256": "1dbb794581d3d9e2dfba6e863f65d2615fcf1cbebd2fd04799b3a891b63bb956",
+      "positions": 37,
+      "program_sha256": "14b13b7e63507f4830d04d10cad5d73f82e54e4987eb438378e48d15b34d05fc",
+      "status": "unmeasured",
+      "twin_sha256": "300cb8240b27cbd7f747076007948beaff811fe2c48003179bcac8d4b98b09b5"
+    }
+  },
+  "source_lock": "61ea773dcd46ce636c363806bd07a5664145d1bc6080adc7f0bba8074a871b97",
+  "summary": {
+    "baglama": {
+      "clipped": 0,
+      "comparisons": 26,
+      "lossy": true,
+      "median": {
+        "bands_db": 12.97269,
+        "level_db": 4.96101,
+        "model_t90_ms": 7.5,
+        "overlap": 0.71977,
+        "source_t90_ms": 22.5
+      },
+      "observations": 30,
+      "paths": {},
+      "pitch_review": 5,
+      "positions": 26,
+      "sources": 30,
+      "unmatched": 4,
+      "window_ms": 740
+    },
+    "mandolin": {
+      "clipped": 0,
+      "comparisons": 8,
+      "lossy": true,
+      "median": {
+        "bands_db": 15.93217,
+        "level_db": 12.96918,
+        "model_t90_ms": 5.0,
+        "overlap": 0.60661,
+        "source_t90_ms": 37.5
+      },
+      "observations": 8,
+      "paths": {},
+      "pitch_review": 0,
+      "positions": 8,
+      "sources": 1,
+      "unmatched": 0,
+      "window_ms": 210
+    },
+    "synthesizer": {
+      "clipped": 2,
+      "comparisons": 4,
+      "lossy": false,
+      "median": {
+        "bands_db": 9.07889,
+        "level_db": 4.40684,
+        "model_t90_ms": 480.0,
+        "overlap": 0.9209,
+        "source_t90_ms": 7.5
+      },
+      "observations": 11,
+      "paths": {
+        "pulse": {
+          "bands_db": 10.16137,
+          "level_db": 2.98948,
+          "model_t90_ms": 7.5,
+          "overlap": 0.97216,
+          "source_t90_ms": 7.5
+        },
+        "saw": {
+          "bands_db": 10.0284,
+          "level_db": 3.13162,
+          "model_t90_ms": 10.0,
+          "overlap": 0.98328,
+          "source_t90_ms": 7.5
+        }
+      },
+      "pitch_review": 0,
+      "positions": 4,
+      "sources": 11,
+      "unmatched": 5,
+      "window_ms": 740
+    }
+  }
+}
