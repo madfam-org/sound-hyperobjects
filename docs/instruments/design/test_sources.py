@@ -3,7 +3,8 @@ import unittest
 import numpy as np
 from numpy.testing import assert_allclose
 
-from .electronics import Aerial, beat, ladder, mixer
+from .electronics import DIALS, Aerial, beat, ladder, mixer
+from .field import hz
 from .mouth import DENSITY, tongue
 
 
@@ -49,3 +50,22 @@ class ControlTests(unittest.TestCase):
         self.assertEqual(u[0, 1, 0], 0)
         short = tongue(length, width, stock, 0.005)[0]
         self.assertLess(f[0], short[0])
+
+    def test_ladder_omits_zero_slopes_after_normalisation(self):
+        d = DIALS
+        for note in range(48, 85):
+            for side in ("a", "b"):
+                f = hz(note + d["pitch_" + side] + d["fine_" + side + "_cents"] / 100)
+                modes = ladder(
+                    f,
+                    d["cutoff_hz"] * (f / 440) ** 0.46,
+                    d["emphasis"],
+                    d["shape_" + side],
+                    d["width_" + side],
+                    d["drive"],
+                )
+                with self.subTest(note=note, side=side):
+                    self.assertEqual(modes[0][2:4], [1, 1])
+                    self.assertEqual(len(modes[0]), 7)
+                    self.assertTrue(any(len(m) == 8 for m in modes[1:]))
+                    self.assertTrue(all(len(m) < 8 or m[7] != 0 for m in modes))

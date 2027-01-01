@@ -192,6 +192,13 @@ recording of a composition.
 
 ## Rebuild from a solid
 
+When rebuilding the synthesizer, the ladder solver rounds its effort
+slope to six decimal places before it writes the optional field. The
+original graph includes an explicit zero on 49 of the 74 fundamentals.
+A fresh solve now omits all of those zeros. Both forms decode to the
+same modes. A new export therefore has different bytes. Use the stored
+graph for a release that requires its exact digest.
+
 Reproduction involves two checkouts of the [specification](https://github.com/madfam-org/hyperobjects-spec).
 The assembly validator and analysis exporter use the geometry revision printed below.
 The sound compiler includes the later performance nodes. A different CAD kernel

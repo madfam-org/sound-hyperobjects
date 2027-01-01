@@ -44,9 +44,9 @@ class Aerial:
         centre = self.aim + self.direction * (gap + hand + self.radius)
         v = self.point - centre
         a = v @ v.T
-        l = a.diagonal()
+        radius_sq = a.diagonal()
         # Kelvin image of a point charge exterior to the conducting sphere.
-        q = hand / np.sqrt(l[:, None] * l + hand**4 - 2 * hand**2 * a)
+        q = hand / np.sqrt(radius_sq[:, None] * radius_sq + hand**4 - 2 * hand**2 * a)
         charges = np.linalg.solve(self.direct - q, np.ones(len(v)))
         return 1.0e12 * 4 * np.pi * EPS0 * float(np.sum(charges))
 
@@ -211,8 +211,11 @@ def ladder(f, cutoff, emphasis, shape, width, drive):
     slope = np.clip(
         np.log((abs(loud) + 0.00004) / (abs(soft) + 0.00004)) / math.log(4), -0.6, 2.7
     )
+    # The two normalised fundamentals have unit magnitude. Round at the
+    # stored precision before path() decides whether to include a slope.
+    # An FFT rounding residual must not add an optional zero to the graph.
     return [
-        path(i * f, 1.7, abs(y), i, phase=np.angle(y), response=z)
+        path(i * f, 1.7, abs(y), i, phase=np.angle(y), response=round(float(z), 6))
         for i, y, z in zip(harmonic, loud, slope, strict=True)
         if abs(y) > 0.000019
     ]
