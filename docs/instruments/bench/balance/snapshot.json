@@ -1,0 +1,2710 @@
+{
+  "active": {
+    "bands_db": {
+      "better": 387,
+      "equal": 0,
+      "mean_after": 8.975046,
+      "mean_before": 9.557552,
+      "median_after": 8.4569,
+      "median_before": 9.0414,
+      "worse": 69
+    },
+    "instruments": 32,
+    "level_db": {
+      "better": 298,
+      "equal": 0,
+      "mean_after": 5.603513,
+      "mean_before": 5.870756,
+      "median_after": 4.2293,
+      "median_before": 4.58,
+      "worse": 158
+    },
+    "observations": 456,
+    "overlap": {
+      "better": 309,
+      "equal": 0,
+      "mean_after": 0.847153,
+      "mean_before": 0.834757,
+      "median_after": 0.8694,
+      "median_before": 0.8549,
+      "worse": 147
+    },
+    "pairs": 456,
+    "pitch": {
+      "median_after": 0.9941,
+      "median_before": 0.9897,
+      "newly_inside": 0,
+      "newly_outside": 0,
+      "outside_after": 1,
+      "outside_before": 1,
+      "pairs": 358
+    }
+  },
+  "all": {
+    "bands_db": {
+      "better": 387,
+      "equal": 91,
+      "mean_after": 9.262025,
+      "mean_before": 9.747624,
+      "median_after": 8.6428,
+      "median_before": 9.0988,
+      "worse": 69
+    },
+    "instruments": 43,
+    "level_db": {
+      "better": 298,
+      "equal": 91,
+      "mean_after": 5.75825,
+      "mean_before": 5.981034,
+      "median_after": 4.3873,
+      "median_before": 4.6315,
+      "worse": 158
+    },
+    "observations": 540,
+    "overlap": {
+      "better": 309,
+      "equal": 91,
+      "mean_after": 0.836239,
+      "mean_before": 0.825905,
+      "median_after": 0.8608,
+      "median_before": 0.847,
+      "worse": 147
+    },
+    "pairs": 547,
+    "pitch": {
+      "median_after": 0.9774,
+      "median_before": 0.9856,
+      "newly_inside": 0,
+      "newly_outside": 0,
+      "outside_after": 4,
+      "outside_before": 4,
+      "pairs": 409
+    }
+  },
+  "candidates_sha256": "fce85b9ce116b1f5dd5b530829d2068a224645d8f006bd4bb927085b19a62b0a",
+  "development": {
+    "candidates": 56,
+    "matched": 2193,
+    "models": 32,
+    "retained": 55,
+    "rows": 2392,
+    "top_50_models": 25
+  },
+  "development_sha256": "2ea1e091e099be702d155bb070c1f676749efd0d0885070a109fba95b36e8c99",
+  "features_sha256": "1d974babe210d8af5b83a9efc1d98a72527ff3b871b4bdd113d2b78d6b505da6",
+  "ledger_sha256": "481d0ef9038a839df89971b5cb6701c67e6a16560e5d6b55879739c8cd8fb77e",
+  "method_sha256": {
+    "bench/balance.mjs": "a786e36b18c176804536e770dec743f82a7f774bf8f623b1dbd45d97b8beafb1",
+    "bench/balance.py": "13328d0c69d6101f5f48790c118ce25dfe6a207b75e891c0f420df87c522adc5",
+    "bench/balance_fit.py": "729de653b98a84412b2af9a7a975fe99b6a84c800480e7af2ce69e30e4c92232",
+    "bench/mallets.py": "1a8bc084a8cd67f84b52e02b218ac798c10061f65c4a50e33af5abf7db413ea0",
+    "bench/meter.py": "46db554de3961c6771134773a17be79d49bedc7e70c06bb573a3d59fc32ef546",
+    "bench/period.py": "8d9550f315b00da57f7d881f55cd40052b9ad1bcebcb43a7faaf5e1f67239503",
+    "bench/plan.py": "c74f9a56dec9ce9212a4ac8664a54e928481e80ad01a01f4b073e5fb5fe55a76",
+    "bench/session.py": "d549316cb84657a98f459f703c85e0430512b8a204444dc30ce4e5432ab38c1d",
+    "bench/transfer.py": "927c9bac40e360bb9644b8eeaf4b061a4015398012b54cf593d36a1cfabc44ae",
+    "design/compare.py": "31c743f1d45c85fd03e94e6841a050e0aa35b51ab88748665fac2092d543f13b",
+    "design/evaluate.py": "1e2ca3f6fef06b0ab93444f0ad8dd42e42b6cb79e0e1364b361ab31811c82d74",
+    "design/voicing.py": "148ab8964856a352ffebbe761455d1dbbbbe042e8c43b022dbfbca52921ad811",
+    "evaluation/pairs.csv": "4a354f81024516d76775346416b626f5b59d34df105eafadc51e93b1fe21c5d7",
+    "player/audio.mjs": "cb2c19076a9c71ac6acb144f0efbaf326c4b7599f1f7e575b19d260bdb2e53f5",
+    "player/batch.mjs": "4299b985120275a0018006e2f53f87be60124527dcb9eed481ca5a46c36fa6f6",
+    "player/math.mjs": "ec1d5d3c048d1960eded28114417835f41fd6b62beb89f9c3cc8edb718827813",
+    "player/motion.mjs": "d1c6230fa04a90af3944778f039f7aa07669c9278e6dffe856d9409a77721105",
+    "player/noise.mjs": "5a17fc34c8f2bb3104e8d438c5cd30b693275b6d75fc01ec83670b2b9f639217",
+    "player/perform.mjs": "ccf2a100f4311af796291a0ae2242173c2626f1469bff3613fa4a17b36e3db62",
+    "player/phrasing.mjs": "9b4fd3140bbf0ae4250ae094d9661c3d56ab4219ab8e620e6f125ff479ff60d8",
+    "player/play.mjs": "06a5c264b5217d17ffaada8f793b46992e38d50bb2d63dcce5bdc2c612a6cbd9",
+    "player/probe.mjs": "a09e055be8fcd78eb8d113e1afdde5904b11563f3231f025b7a724f6603770ef",
+    "player/response.mjs": "66a4d26fefcde7ffb4b9ec7367703cd9761aefb6b24bc2832f3a4db2b1f7a357",
+    "player/sources.mjs": "7382f6c1026fa919dc60fd9ffbc42a95229d93de8c92079d64437cb2a926e152",
+    "player/strings.mjs": "a4f235799ea5e95886a0cfb44f97e202d76820219a0930dd48a8ba56b7506450",
+    "playing/balance.mjs": "ae7a7bcc7f14815743c89a3d153b759f958413e6cbe74991304a02de4e87cf51",
+    "playing/gesture.mjs": "e62cbd286645236e412e2c8f3ae531a0368e622ebcfc655d3171e79cc3a64cc6",
+    "playing/profiles.mjs": "9e1eb032db30dde4d75db9fd4cad07f6798109644c7fe7250b071ad6893447ce",
+    "playing/stroke.mjs": "51698a21f6f24dca16f6f069a26733b1c5136d1bce2599e717981145e30f0383",
+    "references/cache.py": "e6b1de469f78df09fd276e1510280144c2a0556b8ee1494c93c7ccccb46c5f76",
+    "references/catalog.py": "dc5e0c8f443cb138ddb9458440eec3f937ea3ed56ccd4ed181044462a56b05ac",
+    "references/groups.py": "d8c1a0f1bf856d9e6299523e2c3f4a31dcff17f8587123fe8691bcb8e74a8670",
+    "references/measure.py": "63316072ee6f4ba08dc76b4af53e4bf40a21455c85ebc131a867720165941150",
+    "references/pitch.py": "771ca89e1223a785e07f368954b2bc2ddd6cefd1bbd0b704deac7c72cb0e7eba",
+    "selection/comparison.csv": "8aa09ad61eb823d3c54acd8bd1dc7e47adb27f923754bffa29c5ebcd18142c40"
+  },
+  "models": {
+    "accordion": {
+      "bands_db": {
+        "better": 0,
+        "equal": 2,
+        "mean_after": 12.60955,
+        "mean_before": 12.60955,
+        "median_after": 12.6095,
+        "median_before": 12.6095,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 0,
+        "equal": 2,
+        "mean_after": 2.96361,
+        "mean_before": 2.96361,
+        "median_after": 2.9636,
+        "median_before": 2.9636,
+        "worse": 0
+      },
+      "observations": 2,
+      "out_of_range": 1,
+      "overlap": {
+        "better": 0,
+        "equal": 2,
+        "mean_after": 0.612929,
+        "mean_before": 0.612929,
+        "median_after": 0.6129,
+        "median_before": 0.6129,
+        "worse": 0
+      },
+      "pairs": 2,
+      "pitch": {
+        "median_after": 2.7552,
+        "median_before": 2.7552,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 2
+      },
+      "tags": []
+    },
+    "bagpipe": {
+      "bands_db": {
+        "better": 0,
+        "equal": 4,
+        "mean_after": 11.804596,
+        "mean_before": 11.804596,
+        "median_after": 11.814,
+        "median_before": 11.814,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 0,
+        "equal": 4,
+        "mean_after": 3.046575,
+        "mean_before": 3.046575,
+        "median_after": 2.6198,
+        "median_before": 2.6198,
+        "worse": 0
+      },
+      "observations": 4,
+      "out_of_range": 1,
+      "overlap": {
+        "better": 0,
+        "equal": 4,
+        "mean_after": 0.874213,
+        "mean_before": 0.874213,
+        "median_after": 0.8636,
+        "median_before": 0.8636,
+        "worse": 0
+      },
+      "pairs": 4,
+      "pitch": {
+        "median_after": 0.1798,
+        "median_before": 0.1798,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 4
+      },
+      "tags": []
+    },
+    "banjo": {
+      "bands_db": {
+        "better": 16,
+        "equal": 0,
+        "mean_after": 13.103039,
+        "mean_before": 13.966572,
+        "median_after": 13.1049,
+        "median_before": 13.9649,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 6,
+        "equal": 0,
+        "mean_after": 7.111908,
+        "mean_before": 7.082685,
+        "median_after": 6.4334,
+        "median_before": 6.3889,
+        "worse": 10
+      },
+      "observations": 16,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 15,
+        "equal": 0,
+        "mean_after": 0.696923,
+        "mean_before": 0.687793,
+        "median_after": 0.6736,
+        "median_before": 0.6662,
+        "worse": 1
+      },
+      "pairs": 16,
+      "pitch": {
+        "median_after": 2.5404,
+        "median_before": 2.5153,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 16
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "bass-guitar": {
+      "bands_db": {
+        "better": 3,
+        "equal": 0,
+        "mean_after": 7.605966,
+        "mean_before": 7.60691,
+        "median_after": 7.117,
+        "median_before": 6.8113,
+        "worse": 3
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 4,
+        "equal": 0,
+        "mean_after": 3.503953,
+        "mean_before": 3.626761,
+        "median_after": 3.1081,
+        "median_before": 3.3349,
+        "worse": 2
+      },
+      "observations": 6,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 3,
+        "equal": 0,
+        "mean_after": 0.930295,
+        "mean_before": 0.926007,
+        "median_after": 0.9337,
+        "median_before": 0.9316,
+        "worse": 3
+      },
+      "pairs": 6,
+      "pitch": {
+        "median_after": 1.3284,
+        "median_before": 1.3395,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 6
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "bassoon": {
+      "bands_db": {
+        "better": 14,
+        "equal": 0,
+        "mean_after": 7.750223,
+        "mean_before": 8.168019,
+        "median_after": 7.3742,
+        "median_before": 7.7926,
+        "worse": 2
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 14,
+        "equal": 0,
+        "mean_after": 4.869213,
+        "mean_before": 5.475197,
+        "median_after": 3.3455,
+        "median_before": 3.8493,
+        "worse": 2
+      },
+      "observations": 16,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 11,
+        "equal": 0,
+        "mean_after": 0.857414,
+        "mean_before": 0.856717,
+        "median_after": 0.8765,
+        "median_before": 0.8672,
+        "worse": 5
+      },
+      "pairs": 16,
+      "pitch": {
+        "median_after": 1.3295,
+        "median_before": 1.3357,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 16
+      },
+      "tags": [
+        "main",
+        "short"
+      ]
+    },
+    "bell": {
+      "bands_db": {
+        "better": 0,
+        "equal": 1,
+        "mean_after": 11.398892,
+        "mean_before": 11.398892,
+        "median_after": 11.3989,
+        "median_before": 11.3989,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 0,
+        "equal": 1,
+        "mean_after": 11.258829,
+        "mean_before": 11.258829,
+        "median_after": 11.2588,
+        "median_before": 11.2588,
+        "worse": 0
+      },
+      "observations": 1,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 0,
+        "equal": 1,
+        "mean_after": 0.664657,
+        "mean_before": 0.664657,
+        "median_after": 0.6647,
+        "median_before": 0.6647,
+        "worse": 0
+      },
+      "pairs": 1,
+      "pitch": {
+        "median_after": null,
+        "median_before": null,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 0
+      },
+      "tags": []
+    },
+    "cello": {
+      "bands_db": {
+        "better": 12,
+        "equal": 0,
+        "mean_after": 9.768589,
+        "mean_before": 10.318758,
+        "median_after": 9.7497,
+        "median_before": 10.629,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 9,
+        "equal": 0,
+        "mean_after": 7.564608,
+        "mean_before": 7.74815,
+        "median_after": 4.6976,
+        "median_before": 4.9234,
+        "worse": 3
+      },
+      "observations": 12,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 10,
+        "equal": 0,
+        "mean_after": 0.792922,
+        "mean_before": 0.778075,
+        "median_after": 0.8066,
+        "median_before": 0.7874,
+        "worse": 2
+      },
+      "pairs": 12,
+      "pitch": {
+        "median_after": 1.1012,
+        "median_before": 1.0777,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 1,
+        "outside_before": 1,
+        "pairs": 12
+      },
+      "tags": [
+        "main",
+        "pizzicato",
+        "short"
+      ]
+    },
+    "clarinet": {
+      "bands_db": {
+        "better": 8,
+        "equal": 0,
+        "mean_after": 10.740855,
+        "mean_before": 11.628366,
+        "median_after": 10.6983,
+        "median_before": 11.6635,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 3,
+        "equal": 0,
+        "mean_after": 6.073136,
+        "mean_before": 5.739181,
+        "median_after": 6.0463,
+        "median_before": 5.8149,
+        "worse": 5
+      },
+      "observations": 8,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 7,
+        "equal": 0,
+        "mean_after": 0.892236,
+        "mean_before": 0.876309,
+        "median_after": 0.9003,
+        "median_before": 0.8851,
+        "worse": 1
+      },
+      "pairs": 8,
+      "pitch": {
+        "median_after": 1.0453,
+        "median_before": 1.0423,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 8
+      },
+      "tags": [
+        "main",
+        "short"
+      ]
+    },
+    "classical-guitar": {
+      "bands_db": {
+        "better": 8,
+        "equal": 0,
+        "mean_after": 7.707806,
+        "mean_before": 8.333393,
+        "median_after": 7.5217,
+        "median_before": 7.8271,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 3,
+        "equal": 0,
+        "mean_after": 3.920574,
+        "mean_before": 3.650712,
+        "median_after": 3.1544,
+        "median_before": 3.3018,
+        "worse": 5
+      },
+      "observations": 8,
+      "out_of_range": 2,
+      "overlap": {
+        "better": 7,
+        "equal": 0,
+        "mean_after": 0.940842,
+        "mean_before": 0.932042,
+        "median_after": 0.9399,
+        "median_before": 0.9328,
+        "worse": 1
+      },
+      "pairs": 8,
+      "pitch": {
+        "median_after": 0.8462,
+        "median_before": 0.8517,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 8
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "cymbal": {
+      "bands_db": {
+        "better": 0,
+        "equal": 10,
+        "mean_after": 8.702019,
+        "mean_before": 8.702019,
+        "median_after": 8.3877,
+        "median_before": 8.3877,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 0,
+        "equal": 10,
+        "mean_after": 5.243438,
+        "mean_before": 5.243438,
+        "median_after": 4.6669,
+        "median_before": 4.6669,
+        "worse": 0
+      },
+      "observations": 10,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 0,
+        "equal": 10,
+        "mean_after": 0.839888,
+        "mean_before": 0.839888,
+        "median_after": 0.8541,
+        "median_before": 0.8541,
+        "worse": 0
+      },
+      "pairs": 10,
+      "pitch": {
+        "median_after": null,
+        "median_before": null,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 0
+      },
+      "tags": []
+    },
+    "didgeridoo": {
+      "bands_db": {
+        "better": 0,
+        "equal": 1,
+        "mean_after": 7.829404,
+        "mean_before": 7.829404,
+        "median_after": 7.8294,
+        "median_before": 7.8294,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 0,
+        "equal": 1,
+        "mean_after": 4.522858,
+        "mean_before": 4.522858,
+        "median_after": 4.5229,
+        "median_before": 4.5229,
+        "worse": 0
+      },
+      "observations": 1,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 0,
+        "equal": 1,
+        "mean_after": 0.767382,
+        "mean_before": 0.767382,
+        "median_after": 0.7674,
+        "median_before": 0.7674,
+        "worse": 0
+      },
+      "pairs": 1,
+      "pitch": {
+        "median_after": null,
+        "median_before": null,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 0
+      },
+      "tags": []
+    },
+    "double-bass": {
+      "bands_db": {
+        "better": 13,
+        "equal": 3,
+        "mean_after": 7.473517,
+        "mean_before": 7.89993,
+        "median_after": 7.1973,
+        "median_before": 7.561,
+        "worse": 2
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 12,
+        "equal": 3,
+        "mean_after": 7.203094,
+        "mean_before": 7.493064,
+        "median_after": 5.2453,
+        "median_before": 5.5071,
+        "worse": 3
+      },
+      "observations": 18,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 10,
+        "equal": 3,
+        "mean_after": 0.871305,
+        "mean_before": 0.864194,
+        "median_after": 0.8671,
+        "median_before": 0.8631,
+        "worse": 5
+      },
+      "pairs": 18,
+      "pitch": {
+        "median_after": 0.9726,
+        "median_before": 0.9002,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 3,
+        "outside_before": 3,
+        "pairs": 18
+      },
+      "tags": [
+        "main",
+        "short"
+      ]
+    },
+    "drum-kit": {
+      "bands_db": {
+        "better": 81,
+        "equal": 0,
+        "mean_after": 8.677372,
+        "mean_before": 9.772619,
+        "median_after": 8.0091,
+        "median_before": 8.9495,
+        "worse": 9
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 73,
+        "equal": 0,
+        "mean_after": 6.653805,
+        "mean_before": 7.425183,
+        "median_after": 4.8086,
+        "median_before": 5.5312,
+        "worse": 17
+      },
+      "observations": 90,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 72,
+        "equal": 0,
+        "mean_after": 0.7845,
+        "mean_before": 0.743312,
+        "median_after": 0.8195,
+        "median_before": 0.771,
+        "worse": 18
+      },
+      "pairs": 90,
+      "pitch": {
+        "median_after": null,
+        "median_before": null,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 0
+      },
+      "tags": [
+        "closed",
+        "crash",
+        "kick",
+        "open",
+        "pedal",
+        "ride",
+        "snare",
+        "tom_high",
+        "tom_low"
+      ]
+    },
+    "electric-guitar": {
+      "bands_db": {
+        "better": 32,
+        "equal": 0,
+        "mean_after": 8.040727,
+        "mean_before": 8.30028,
+        "median_after": 7.6418,
+        "median_before": 7.8317,
+        "worse": 16
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 28,
+        "equal": 0,
+        "mean_after": 5.680548,
+        "mean_before": 5.669865,
+        "median_after": 4.4309,
+        "median_before": 4.6363,
+        "worse": 20
+      },
+      "observations": 48,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 30,
+        "equal": 0,
+        "mean_after": 0.869371,
+        "mean_before": 0.86045,
+        "median_after": 0.8717,
+        "median_before": 0.874,
+        "worse": 18
+      },
+      "pairs": 48,
+      "pitch": {
+        "median_after": 1.5292,
+        "median_before": 1.5425,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 48
+      },
+      "tags": [
+        "clean",
+        "main"
+      ]
+    },
+    "flute": {
+      "bands_db": {
+        "better": 12,
+        "equal": 0,
+        "mean_after": 8.607173,
+        "mean_before": 9.188426,
+        "median_after": 8.5796,
+        "median_before": 8.9085,
+        "worse": 1
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 10,
+        "equal": 0,
+        "mean_after": 5.273517,
+        "mean_before": 5.828042,
+        "median_after": 3.4508,
+        "median_before": 3.6621,
+        "worse": 3
+      },
+      "observations": 13,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 10,
+        "equal": 0,
+        "mean_after": 0.877019,
+        "mean_before": 0.876543,
+        "median_after": 0.916,
+        "median_before": 0.9136,
+        "worse": 3
+      },
+      "pairs": 13,
+      "pitch": {
+        "median_after": 2.4175,
+        "median_before": 2.4427,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 13
+      },
+      "tags": [
+        "main",
+        "short"
+      ]
+    },
+    "glockenspiel": {
+      "bands_db": {
+        "better": 1,
+        "equal": 0,
+        "mean_after": 11.608016,
+        "mean_before": 11.59291,
+        "median_after": 9.3359,
+        "median_before": 9.5632,
+        "worse": 2
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 3,
+        "equal": 0,
+        "mean_after": 4.526355,
+        "mean_before": 4.823677,
+        "median_after": 4.345,
+        "median_before": 4.6506,
+        "worse": 0
+      },
+      "observations": 3,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 1,
+        "equal": 0,
+        "mean_after": 0.852934,
+        "mean_before": 0.848498,
+        "median_after": 0.8401,
+        "median_before": 0.864,
+        "worse": 2
+      },
+      "pairs": 3,
+      "pitch": {
+        "median_after": 0.0251,
+        "median_before": 0.1347,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 3
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "gong": {
+      "bands_db": {
+        "better": 2,
+        "equal": 0,
+        "mean_after": 10.210669,
+        "mean_before": 12.318283,
+        "median_after": 10.2107,
+        "median_before": 12.3183,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 2,
+        "equal": 0,
+        "mean_after": 2.33884,
+        "mean_before": 2.694126,
+        "median_after": 2.3388,
+        "median_before": 2.6941,
+        "worse": 0
+      },
+      "observations": 2,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 0,
+        "equal": 0,
+        "mean_after": 0.699029,
+        "mean_before": 0.707193,
+        "median_after": 0.699,
+        "median_before": 0.7072,
+        "worse": 2
+      },
+      "pairs": 2,
+      "pitch": {
+        "median_after": null,
+        "median_before": null,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 0
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "harmonica": {
+      "bands_db": {
+        "better": 8,
+        "equal": 0,
+        "mean_after": 9.89616,
+        "mean_before": 10.657033,
+        "median_after": 8.7496,
+        "median_before": 9.7384,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 7,
+        "equal": 0,
+        "mean_after": 5.794558,
+        "mean_before": 6.913945,
+        "median_after": 5.7108,
+        "median_before": 6.0583,
+        "worse": 1
+      },
+      "observations": 8,
+      "out_of_range": 2,
+      "overlap": {
+        "better": 7,
+        "equal": 0,
+        "mean_after": 0.810585,
+        "mean_before": 0.803453,
+        "median_after": 0.8117,
+        "median_before": 0.8093,
+        "worse": 1
+      },
+      "pairs": 8,
+      "pitch": {
+        "median_after": 2.3638,
+        "median_before": 2.3629,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 8
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "harp": {
+      "bands_db": {
+        "better": 19,
+        "equal": 0,
+        "mean_after": 9.648407,
+        "mean_before": 10.304963,
+        "median_after": 9.5657,
+        "median_before": 10.1242,
+        "worse": 1
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 5,
+        "equal": 0,
+        "mean_after": 5.292429,
+        "mean_before": 5.269478,
+        "median_after": 4.7601,
+        "median_before": 4.7889,
+        "worse": 15
+      },
+      "observations": 20,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 17,
+        "equal": 0,
+        "mean_after": 0.906582,
+        "mean_before": 0.900549,
+        "median_after": 0.9071,
+        "median_before": 0.9053,
+        "worse": 3
+      },
+      "pairs": 20,
+      "pitch": {
+        "median_after": 0.3141,
+        "median_before": 0.2972,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 20
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "harpsichord": {
+      "bands_db": {
+        "better": 10,
+        "equal": 0,
+        "mean_after": 8.990716,
+        "mean_before": 9.329102,
+        "median_after": 8.7302,
+        "median_before": 9.0002,
+        "worse": 2
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 5,
+        "equal": 0,
+        "mean_after": 3.339734,
+        "mean_before": 3.297782,
+        "median_after": 3.2135,
+        "median_before": 3.1158,
+        "worse": 7
+      },
+      "observations": 12,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 9,
+        "equal": 0,
+        "mean_after": 0.83829,
+        "mean_before": 0.826794,
+        "median_after": 0.8464,
+        "median_before": 0.8466,
+        "worse": 3
+      },
+      "pairs": 12,
+      "pitch": {
+        "median_after": 0.1493,
+        "median_before": 0.1518,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 12
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "horn": {
+      "bands_db": {
+        "better": 4,
+        "equal": 0,
+        "mean_after": 8.970087,
+        "mean_before": 9.087844,
+        "median_after": 7.5377,
+        "median_before": 7.9242,
+        "worse": 1
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 1,
+        "equal": 0,
+        "mean_after": 5.741189,
+        "mean_before": 5.545463,
+        "median_after": 5.1162,
+        "median_before": 5.08,
+        "worse": 4
+      },
+      "observations": 5,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 0,
+        "equal": 0,
+        "mean_after": 0.88586,
+        "mean_before": 0.888598,
+        "median_after": 0.9096,
+        "median_before": 0.913,
+        "worse": 5
+      },
+      "pairs": 5,
+      "pitch": {
+        "median_after": 0.9249,
+        "median_before": 0.9674,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 5
+      },
+      "tags": [
+        "main",
+        "short"
+      ]
+    },
+    "jaw-harp": {
+      "bands_db": {
+        "better": 0,
+        "equal": 10,
+        "mean_after": 18.059232,
+        "mean_before": 18.059232,
+        "median_after": 17.8798,
+        "median_before": 17.8798,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 0,
+        "equal": 10,
+        "mean_after": 17.108674,
+        "mean_before": 17.108674,
+        "median_after": 17.7246,
+        "median_before": 17.7246,
+        "worse": 0
+      },
+      "observations": 10,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 0,
+        "equal": 10,
+        "mean_after": 0.61127,
+        "mean_before": 0.61127,
+        "median_after": 0.6189,
+        "median_before": 0.6189,
+        "worse": 0
+      },
+      "pairs": 10,
+      "pitch": {
+        "median_after": null,
+        "median_before": null,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 0
+      },
+      "tags": []
+    },
+    "lyre": {
+      "bands_db": {
+        "better": 0,
+        "equal": 0,
+        "mean_after": null,
+        "mean_before": null,
+        "median_after": null,
+        "median_before": null,
+        "worse": 0
+      },
+      "instruments": 0,
+      "level_db": {
+        "better": 0,
+        "equal": 0,
+        "mean_after": null,
+        "mean_before": null,
+        "median_after": null,
+        "median_before": null,
+        "worse": 0
+      },
+      "observations": 0,
+      "out_of_range": 28,
+      "overlap": {
+        "better": 0,
+        "equal": 0,
+        "mean_after": null,
+        "mean_before": null,
+        "median_after": null,
+        "median_before": null,
+        "worse": 0
+      },
+      "pairs": 0,
+      "pitch": {
+        "median_after": null,
+        "median_before": null,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 0
+      },
+      "tags": []
+    },
+    "marimba": {
+      "bands_db": {
+        "better": 6,
+        "equal": 0,
+        "mean_after": 9.644493,
+        "mean_before": 10.071805,
+        "median_after": 10.0302,
+        "median_before": 10.5062,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 3,
+        "equal": 0,
+        "mean_after": 5.805219,
+        "mean_before": 5.458864,
+        "median_after": 6.6892,
+        "median_before": 6.2859,
+        "worse": 3
+      },
+      "observations": 6,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 1,
+        "equal": 0,
+        "mean_after": 0.910597,
+        "mean_before": 0.918362,
+        "median_after": 0.9516,
+        "median_before": 0.9511,
+        "worse": 5
+      },
+      "pairs": 6,
+      "pitch": {
+        "median_after": 0.0755,
+        "median_before": 0.0773,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 6
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "oboe": {
+      "bands_db": {
+        "better": 4,
+        "equal": 8,
+        "mean_after": 14.139139,
+        "mean_before": 14.422607,
+        "median_after": 13.5092,
+        "median_before": 13.5092,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 4,
+        "equal": 8,
+        "mean_after": 6.445862,
+        "mean_before": 6.561476,
+        "median_after": 4.7869,
+        "median_before": 4.7869,
+        "worse": 0
+      },
+      "observations": 12,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 2,
+        "equal": 8,
+        "mean_after": 0.789717,
+        "mean_before": 0.793154,
+        "median_after": 0.8013,
+        "median_before": 0.8055,
+        "worse": 2
+      },
+      "pairs": 12,
+      "pitch": {
+        "median_after": 0.2413,
+        "median_before": 0.2413,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 12
+      },
+      "tags": [
+        "short"
+      ]
+    },
+    "ocarina": {
+      "bands_db": {
+        "better": 1,
+        "equal": 0,
+        "mean_after": 8.798444,
+        "mean_before": 9.703633,
+        "median_after": 8.7984,
+        "median_before": 9.7036,
+        "worse": 1
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 1,
+        "equal": 0,
+        "mean_after": 1.982619,
+        "mean_before": 2.277408,
+        "median_after": 1.9826,
+        "median_before": 2.2774,
+        "worse": 1
+      },
+      "observations": 2,
+      "out_of_range": 1,
+      "overlap": {
+        "better": 1,
+        "equal": 0,
+        "mean_after": 0.972768,
+        "mean_before": 0.972951,
+        "median_after": 0.9728,
+        "median_before": 0.973,
+        "worse": 1
+      },
+      "pairs": 2,
+      "pitch": {
+        "median_after": 2.7338,
+        "median_before": 2.7453,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 2
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "piano": {
+      "bands_db": {
+        "better": 25,
+        "equal": 0,
+        "mean_after": 10.503998,
+        "mean_before": 10.64046,
+        "median_after": 9.4414,
+        "median_before": 9.6719,
+        "worse": 14
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 26,
+        "equal": 0,
+        "mean_after": 3.766576,
+        "mean_before": 3.869833,
+        "median_after": 3.5222,
+        "median_before": 3.3492,
+        "worse": 13
+      },
+      "observations": 39,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 23,
+        "equal": 0,
+        "mean_after": 0.889782,
+        "mean_before": 0.884152,
+        "median_after": 0.9136,
+        "median_before": 0.9142,
+        "worse": 16
+      },
+      "pairs": 39,
+      "pitch": {
+        "median_after": 0.8749,
+        "median_before": 0.8312,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 39
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "pipe-organ": {
+      "bands_db": {
+        "better": 6,
+        "equal": 0,
+        "mean_after": 10.172275,
+        "mean_before": 11.2378,
+        "median_after": 8.8852,
+        "median_before": 10.9929,
+        "worse": 1
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 6,
+        "equal": 0,
+        "mean_after": 2.305986,
+        "mean_before": 2.671315,
+        "median_after": 2.1125,
+        "median_before": 2.3511,
+        "worse": 1
+      },
+      "observations": 7,
+      "out_of_range": 1,
+      "overlap": {
+        "better": 4,
+        "equal": 0,
+        "mean_after": 0.837599,
+        "mean_before": 0.827944,
+        "median_after": 0.9321,
+        "median_before": 0.9225,
+        "worse": 3
+      },
+      "pairs": 7,
+      "pitch": {
+        "median_after": 0.1277,
+        "median_before": 0.1555,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 7
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "qanun": {
+      "bands_db": {
+        "better": 0,
+        "equal": 4,
+        "mean_after": 8.8287,
+        "mean_before": 8.8287,
+        "median_after": 8.7113,
+        "median_before": 8.7113,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 0,
+        "equal": 4,
+        "mean_after": 5.587238,
+        "mean_before": 5.587238,
+        "median_after": 5.714,
+        "median_before": 5.714,
+        "worse": 0
+      },
+      "observations": 4,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 0,
+        "equal": 4,
+        "mean_after": 0.750365,
+        "mean_before": 0.750365,
+        "median_after": 0.7517,
+        "median_before": 0.7517,
+        "worse": 0
+      },
+      "pairs": 4,
+      "pitch": {
+        "median_after": 0.2296,
+        "median_before": 0.2296,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 4
+      },
+      "tags": []
+    },
+    "recorder": {
+      "bands_db": {
+        "better": 7,
+        "equal": 0,
+        "mean_after": 7.650559,
+        "mean_before": 8.789635,
+        "median_after": 7.8945,
+        "median_before": 8.9483,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 2,
+        "equal": 0,
+        "mean_after": 2.883617,
+        "mean_before": 2.727229,
+        "median_after": 2.8983,
+        "median_before": 2.1595,
+        "worse": 5
+      },
+      "observations": 7,
+      "out_of_range": 3,
+      "overlap": {
+        "better": 4,
+        "equal": 0,
+        "mean_after": 0.89271,
+        "mean_before": 0.892462,
+        "median_after": 0.9753,
+        "median_before": 0.9661,
+        "worse": 3
+      },
+      "pairs": 7,
+      "pitch": {
+        "median_after": 1.9188,
+        "median_before": 1.946,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 7
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "saxophone": {
+      "bands_db": {
+        "better": 8,
+        "equal": 0,
+        "mean_after": 7.231395,
+        "mean_before": 7.466025,
+        "median_after": 7.1654,
+        "median_before": 7.4166,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 5,
+        "equal": 0,
+        "mean_after": 3.676547,
+        "mean_before": 3.671986,
+        "median_after": 3.4403,
+        "median_before": 3.7326,
+        "worse": 3
+      },
+      "observations": 8,
+      "out_of_range": 2,
+      "overlap": {
+        "better": 6,
+        "equal": 0,
+        "mean_after": 0.881194,
+        "mean_before": 0.875886,
+        "median_after": 0.8805,
+        "median_before": 0.8655,
+        "worse": 2
+      },
+      "pairs": 8,
+      "pitch": {
+        "median_after": 1.1687,
+        "median_before": 1.1635,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 8
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "sitar": {
+      "bands_db": {
+        "better": 4,
+        "equal": 0,
+        "mean_after": 7.01226,
+        "mean_before": 7.550394,
+        "median_after": 6.3783,
+        "median_before": 6.893,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 2,
+        "equal": 0,
+        "mean_after": 1.511675,
+        "mean_before": 1.606264,
+        "median_after": 1.5289,
+        "median_before": 1.6167,
+        "worse": 2
+      },
+      "observations": 4,
+      "out_of_range": 1,
+      "overlap": {
+        "better": 2,
+        "equal": 0,
+        "mean_after": 0.914139,
+        "mean_before": 0.912262,
+        "median_after": 0.9098,
+        "median_before": 0.9072,
+        "worse": 2
+      },
+      "pairs": 4,
+      "pitch": {
+        "median_after": 2.7974,
+        "median_before": 2.7984,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 4
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "tabla": {
+      "bands_db": {
+        "better": 2,
+        "equal": 4,
+        "mean_after": 13.82974,
+        "mean_before": 14.063252,
+        "median_after": 14.6516,
+        "median_before": 14.6516,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 2,
+        "equal": 4,
+        "mean_after": 8.136426,
+        "mean_before": 8.470579,
+        "median_after": 9.5978,
+        "median_before": 9.5978,
+        "worse": 0
+      },
+      "observations": 6,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 2,
+        "equal": 4,
+        "mean_after": 0.503454,
+        "mean_before": 0.486536,
+        "median_after": 0.5004,
+        "median_before": 0.4642,
+        "worse": 0
+      },
+      "pairs": 6,
+      "pitch": {
+        "median_after": null,
+        "median_before": null,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 0
+      },
+      "tags": [
+        "pair"
+      ]
+    },
+    "tambourine": {
+      "bands_db": {
+        "better": 4,
+        "equal": 0,
+        "mean_after": 9.425676,
+        "mean_before": 12.777432,
+        "median_after": 8.9677,
+        "median_before": 12.6248,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 3,
+        "equal": 0,
+        "mean_after": 7.649601,
+        "mean_before": 7.824444,
+        "median_after": 7.4158,
+        "median_before": 7.7268,
+        "worse": 1
+      },
+      "observations": 4,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 4,
+        "equal": 0,
+        "mean_after": 0.742328,
+        "mean_before": 0.727568,
+        "median_after": 0.7651,
+        "median_before": 0.7533,
+        "worse": 0
+      },
+      "pairs": 4,
+      "pitch": {
+        "median_after": null,
+        "median_before": null,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 0
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "timpani": {
+      "bands_db": {
+        "better": 0,
+        "equal": 14,
+        "mean_after": 10.095597,
+        "mean_before": 10.095597,
+        "median_after": 9.7217,
+        "median_before": 9.7217,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 0,
+        "equal": 14,
+        "mean_after": 4.047688,
+        "mean_before": 4.047688,
+        "median_after": 3.9676,
+        "median_before": 3.9676,
+        "worse": 0
+      },
+      "observations": 14,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 0,
+        "equal": 14,
+        "mean_after": 0.76052,
+        "mean_before": 0.76052,
+        "median_after": 0.756,
+        "median_before": 0.756,
+        "worse": 0
+      },
+      "pairs": 14,
+      "pitch": {
+        "median_after": null,
+        "median_before": null,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 0
+      },
+      "tags": []
+    },
+    "trombone": {
+      "bands_db": {
+        "better": 25,
+        "equal": 0,
+        "mean_after": 7.061295,
+        "mean_before": 7.253776,
+        "median_after": 6.492,
+        "median_before": 6.6423,
+        "worse": 3
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 17,
+        "equal": 0,
+        "mean_after": 5.416644,
+        "mean_before": 5.610505,
+        "median_after": 3.9333,
+        "median_before": 3.8128,
+        "worse": 11
+      },
+      "observations": 28,
+      "out_of_range": 3,
+      "overlap": {
+        "better": 10,
+        "equal": 0,
+        "mean_after": 0.886142,
+        "mean_before": 0.887494,
+        "median_after": 0.8909,
+        "median_before": 0.8978,
+        "worse": 18
+      },
+      "pairs": 28,
+      "pitch": {
+        "median_after": 0.4613,
+        "median_before": 0.4462,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 28
+      },
+      "tags": [
+        "main",
+        "short"
+      ]
+    },
+    "trumpet": {
+      "bands_db": {
+        "better": 19,
+        "equal": 0,
+        "mean_after": 9.690523,
+        "mean_before": 10.068135,
+        "median_after": 9.2568,
+        "median_before": 9.8079,
+        "worse": 2
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 12,
+        "equal": 0,
+        "mean_after": 5.269725,
+        "mean_before": 5.269023,
+        "median_after": 3.7675,
+        "median_before": 3.8822,
+        "worse": 9
+      },
+      "observations": 21,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 13,
+        "equal": 0,
+        "mean_after": 0.83413,
+        "mean_before": 0.832262,
+        "median_after": 0.8556,
+        "median_before": 0.8388,
+        "worse": 8
+      },
+      "pairs": 21,
+      "pitch": {
+        "median_after": 1.5714,
+        "median_before": 1.5855,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 21
+      },
+      "tags": [
+        "main",
+        "mute",
+        "short"
+      ]
+    },
+    "tuba": {
+      "bands_db": {
+        "better": 7,
+        "equal": 0,
+        "mean_after": 8.773007,
+        "mean_before": 9.190449,
+        "median_after": 8.6339,
+        "median_before": 9.175,
+        "worse": 2
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 6,
+        "equal": 0,
+        "mean_after": 6.758774,
+        "mean_before": 6.943525,
+        "median_after": 6.0711,
+        "median_before": 6.1972,
+        "worse": 3
+      },
+      "observations": 9,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 8,
+        "equal": 0,
+        "mean_after": 0.902199,
+        "mean_before": 0.89174,
+        "median_after": 0.9061,
+        "median_before": 0.894,
+        "worse": 1
+      },
+      "pairs": 9,
+      "pitch": {
+        "median_after": 2.2288,
+        "median_before": 2.2375,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 9
+      },
+      "tags": [
+        "main",
+        "short"
+      ]
+    },
+    "ukulele": {
+      "bands_db": {
+        "better": 0,
+        "equal": 3,
+        "mean_after": 7.606367,
+        "mean_before": 7.606367,
+        "median_after": 6.9762,
+        "median_before": 6.9762,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 0,
+        "equal": 3,
+        "mean_after": 2.429834,
+        "mean_before": 2.429834,
+        "median_after": 2.2121,
+        "median_before": 2.2121,
+        "worse": 0
+      },
+      "observations": 3,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 0,
+        "equal": 3,
+        "mean_after": 0.908062,
+        "mean_before": 0.908062,
+        "median_after": 0.9316,
+        "median_before": 0.9316,
+        "worse": 0
+      },
+      "pairs": 3,
+      "pitch": {
+        "median_after": 1.0306,
+        "median_before": 1.0306,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 3
+      },
+      "tags": []
+    },
+    "vibraphone": {
+      "bands_db": {
+        "better": 6,
+        "equal": 0,
+        "mean_after": 8.69299,
+        "mean_before": 8.789406,
+        "median_after": 8.4373,
+        "median_before": 8.4971,
+        "worse": 3
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 6,
+        "equal": 0,
+        "mean_after": 5.867002,
+        "mean_before": 5.967905,
+        "median_after": 3.6608,
+        "median_before": 3.2675,
+        "worse": 3
+      },
+      "observations": 9,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 5,
+        "equal": 0,
+        "mean_after": 0.943547,
+        "mean_before": 0.944068,
+        "median_after": 0.9652,
+        "median_before": 0.968,
+        "worse": 4
+      },
+      "pairs": 9,
+      "pitch": {
+        "median_after": 0.0253,
+        "median_before": 0.1691,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 9
+      },
+      "tags": [
+        "main"
+      ]
+    },
+    "viola": {
+      "bands_db": {
+        "better": 9,
+        "equal": 3,
+        "mean_after": 8.855056,
+        "mean_before": 9.042454,
+        "median_after": 9.4115,
+        "median_before": 9.4674,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 6,
+        "equal": 3,
+        "mean_after": 7.917457,
+        "mean_before": 8.001548,
+        "median_after": 7.3283,
+        "median_before": 8.1772,
+        "worse": 3
+      },
+      "observations": 12,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 6,
+        "equal": 3,
+        "mean_after": 0.84241,
+        "mean_before": 0.839072,
+        "median_after": 0.8481,
+        "median_before": 0.8362,
+        "worse": 3
+      },
+      "pairs": 12,
+      "pitch": {
+        "median_after": 0.8205,
+        "median_before": 0.8858,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 12
+      },
+      "tags": [
+        "main",
+        "short"
+      ]
+    },
+    "violin": {
+      "bands_db": {
+        "better": 11,
+        "equal": 0,
+        "mean_after": 9.052523,
+        "mean_before": 9.35575,
+        "median_after": 8.4221,
+        "median_before": 8.6417,
+        "worse": 4
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 12,
+        "equal": 0,
+        "mean_after": 7.041114,
+        "mean_before": 7.517233,
+        "median_after": 5.9612,
+        "median_before": 7.0232,
+        "worse": 3
+      },
+      "observations": 15,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 9,
+        "equal": 0,
+        "mean_after": 0.875784,
+        "mean_before": 0.876894,
+        "median_after": 0.8775,
+        "median_before": 0.8796,
+        "worse": 6
+      },
+      "pairs": 15,
+      "pitch": {
+        "median_after": 0.4098,
+        "median_before": 0.4498,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 15
+      },
+      "tags": [
+        "main",
+        "pizzicato",
+        "short"
+      ]
+    },
+    "xylophone": {
+      "bands_db": {
+        "better": 0,
+        "equal": 6,
+        "mean_after": 9.617057,
+        "mean_before": 9.617057,
+        "median_after": 9.3362,
+        "median_before": 9.3362,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 0,
+        "equal": 6,
+        "mean_after": 6.126518,
+        "mean_before": 6.126518,
+        "median_after": 4.3994,
+        "median_before": 4.3994,
+        "worse": 0
+      },
+      "observations": 6,
+      "out_of_range": 6,
+      "overlap": {
+        "better": 0,
+        "equal": 6,
+        "mean_after": 0.877623,
+        "mean_before": 0.877623,
+        "median_after": 0.9308,
+        "median_before": 0.9308,
+        "worse": 0
+      },
+      "pairs": 6,
+      "pitch": {
+        "median_after": 0.0146,
+        "median_before": 0.0146,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 6
+      },
+      "tags": []
+    },
+    "zither": {
+      "bands_db": {
+        "better": 0,
+        "equal": 18,
+        "mean_after": 6.984864,
+        "mean_before": 6.984864,
+        "median_after": 6.8653,
+        "median_before": 6.8653,
+        "worse": 0
+      },
+      "instruments": 1,
+      "level_db": {
+        "better": 0,
+        "equal": 18,
+        "mean_after": 4.779706,
+        "mean_before": 4.779706,
+        "median_after": 4.3516,
+        "median_before": 4.3516,
+        "worse": 0
+      },
+      "observations": 18,
+      "out_of_range": 0,
+      "overlap": {
+        "better": 0,
+        "equal": 18,
+        "mean_after": 0.85688,
+        "mean_before": 0.85688,
+        "median_after": 0.8515,
+        "median_before": 0.8515,
+        "worse": 0
+      },
+      "pairs": 18,
+      "pitch": {
+        "median_after": 4.6652,
+        "median_before": 4.6652,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 18
+      },
+      "tags": []
+    }
+  },
+  "programs": {
+    "accordion": {
+      "assembly_commit": "b9de1066bbb9efb47a64efd757245656fbe75f76",
+      "graph_sha256": "932c3e44d798603ae47eccdbed074cfdc7ace08253493cc58fb761084e2162ca",
+      "model_sha256": "cef0c614f21e9a54950766cd2c502aca95325a907293c38c599aaf58f64ae37d",
+      "positions": 37,
+      "program_sha256": "a5d77450894266c9b17671e62221fe8ae92707b2bcd63129c65a38889a4aaf62",
+      "status": "unmeasured",
+      "twin_sha256": "8568b91143d06578d288fabebdd95678c7834d4dc3e2a850a6988a2472683b02"
+    },
+    "bagpipe": {
+      "assembly_commit": "7bf00de4fc10cb2912981ce3f256f776dfa72067",
+      "graph_sha256": "6a61df5e3f69225ac6da32d6b4554a3483ea0949c446cd89e9b820e2d97fc13b",
+      "model_sha256": "94e3ade3a90fa0d1c496cd5c8a48c72b7222144aeeba6667bfa1d81036c3b315",
+      "positions": 9,
+      "program_sha256": "b9424da7dfb99bb830bbd20ca7bd26f353cd9194647bff40fc850a1ddb85593c",
+      "status": "unmeasured",
+      "twin_sha256": "249655b16caaa707dc92fc59cb067141d8c260ab20e49eb4723c5f5d2e54806f"
+    },
+    "banjo": {
+      "assembly_commit": "acf4db8852fdbbd6a30c8651a46597b7fa783ade",
+      "graph_sha256": "ffa3d62e7062309e8d82719099f561264f4fe7a3564bb4f1f27a234b083f3f3b",
+      "model_sha256": "5f7514cdba473bf3263a8b74e3fad59c7c79fa494f3ff9879e3366d7a069b9ce",
+      "positions": 110,
+      "program_sha256": "cbd6bd40f42317194e207ff44bf86fad3a675775e22e5bb532ef9b97e4bb7ef9",
+      "status": "unmeasured",
+      "twin_sha256": "ef883f692cff5e29f6e769363ca6d53d6e25da9491ae36290a1d6b341b326038"
+    },
+    "bass-guitar": {
+      "assembly_commit": "fd5be58388d827a325a2c50e69042e18ff1328ec",
+      "graph_sha256": "c3b21f30b143c3182cc6e7ca81d7c0cc70e1910bf24b6348d300defb17be1195",
+      "model_sha256": "0d49754199f4ff0a55be316273cf144ae257b54339f61b85c54856344d0cc9a6",
+      "positions": 92,
+      "program_sha256": "289dcdea17d561f6e0aab9255c95090f3db56fb8e585a16b4bbbd6840cb868d8",
+      "status": "unmeasured",
+      "twin_sha256": "0195300a4677953d20259fb7c0d69afbd4880a4156640c9dfd22b65a846d6744"
+    },
+    "bassoon": {
+      "assembly_commit": "3ef59a7426a005a3020952ef8b05e68642d111e4",
+      "graph_sha256": "97ce48b38dfe274526c356297dea65557e1500cee6bc1fdc16099370f1137ac2",
+      "model_sha256": "2c0466b97179d61227a884a39131873220eb7754577be947f220173232a64f19",
+      "positions": 42,
+      "program_sha256": "c72630827b8ec9c670472e0421ed543ac7ebb20c00f04e5566c387264f664e79",
+      "status": "unmeasured",
+      "twin_sha256": "935713c72c8cc86c83a06c15600b218b087452a7089505bf87460a17b6e0559e"
+    },
+    "bell": {
+      "assembly_commit": "920d1f8cd69ff69a124b7ad68b6916f5ebad2f99",
+      "graph_sha256": "b44ec863076df2c38a6be9a0b73d1480aa95609bba5375c1ca745bb94491ea49",
+      "model_sha256": "f7f3de042bf9880ffcfa67a7181f92e8b253a1bf562bf985125b087adf59025e",
+      "positions": 2,
+      "program_sha256": "54bc3423c5903a7d904d92b4b806b9cebdeb1313babcd996528deff92c83e865",
+      "status": "unmeasured",
+      "twin_sha256": "2624f9ffd43f61816849ec842eed81197bbe0331ae0a1e79a01502b7a3b44fdf"
+    },
+    "cello": {
+      "assembly_commit": "fd5be58388d827a325a2c50e69042e18ff1328ec",
+      "graph_sha256": "f62f466f3da31bac1e0fca5e1303185a1e4a4c11243490c253561c9b4ba431ca",
+      "model_sha256": "bda5e0c0f0a78e1a1e38346bd7b0677540aaa4e767048d881ca9ca07a86c4dc4",
+      "positions": 128,
+      "program_sha256": "33d287afec394ca6a57bc5e7e53b5ccfbb74827bafcbe85b2897456445251596",
+      "status": "unmeasured",
+      "twin_sha256": "429d8964d07680c568daab7d0581c81272ef4044238b73428f0c1af7f80b3a6a"
+    },
+    "clarinet": {
+      "assembly_commit": "3ef59a7426a005a3020952ef8b05e68642d111e4",
+      "graph_sha256": "01cc721e0c4c7d924f54d4003ddd72249b31b54948755bf332a884f68134842b",
+      "model_sha256": "99506cf47270b3b1f0c4f2850a9543dfa81118697118f4da8954bd2a82cc7b45",
+      "positions": 42,
+      "program_sha256": "de2ced55c115373e5f9431c6a1299b4583e35c4f07c480b66aa102d7dab26698",
+      "status": "unmeasured",
+      "twin_sha256": "6d4370b923d65279fd7e658b42f14c9546c1697c6b3b256904c0801fa1ffe4c7"
+    },
+    "classical-guitar": {
+      "assembly_commit": "41bc390553eb1f33883d9ecff5ab15ac0e64b12d",
+      "graph_sha256": "c72a49afd928ddce9ceef125964cb5eee88ecb1e977460e0345efcf8810c17b7",
+      "model_sha256": "00d57c5076247f00d7390256e81f4d19823a34cbc1b3534bed9910fae35e14c7",
+      "positions": 120,
+      "program_sha256": "3795662df095b382037cdcffa9d921a70ede40a5f73af50ff0d6094a9e5e7717",
+      "status": "unmeasured",
+      "twin_sha256": "64519c00213c2360081952b12468e3aac312fe480c5ccd6adbc12addb51966a0"
+    },
+    "cymbal": {
+      "assembly_commit": "920d1f8cd69ff69a124b7ad68b6916f5ebad2f99",
+      "graph_sha256": "a6d87f95d7d9a6e5d254981a2916181d24ed269613712f199301f2b3b56c80b9",
+      "model_sha256": "8e29fa45e52df83a1b29d1b095a5bf5ab3734066e3de022b6e2337f0499fbdda",
+      "positions": 2,
+      "program_sha256": "ee09d5c88856ae7e2a7ba2a740047e21f2d4109d1feb62733f28367a7fadf7b7",
+      "status": "unmeasured",
+      "twin_sha256": "22b8719b730f7cf508ebef4c350bf3d826790e16ed6068bfc0374916d83d2502"
+    },
+    "didgeridoo": {
+      "assembly_commit": "7bf00de4fc10cb2912981ce3f256f776dfa72067",
+      "graph_sha256": "2ec03147899a886fe633941941b3a9b0724f4f6e340156ac3a893679f09f13be",
+      "model_sha256": "b6693f2bd9a15d9a9ceaea808797527748f6acc4ea67dfc43efaed6fbc9177e5",
+      "positions": 3,
+      "program_sha256": "b6abc5098b221eb450bea009a83d3047dc22b2659523f1ecb1cc427182b6024a",
+      "status": "unmeasured",
+      "twin_sha256": "ef856c1c08bbce7d2e1ef097a6f72b62a1f7fc412edeaa7008916d7acdcc6753"
+    },
+    "double-bass": {
+      "assembly_commit": "fd5be58388d827a325a2c50e69042e18ff1328ec",
+      "graph_sha256": "074ea4bbc7c083b73a2bc3d41b6479d221cf9a2ea2e76efd052df3753b3fde5f",
+      "model_sha256": "ed9c7bda56408af943edfb862ec42a155d32774feb0d07fa6c59c8ab85401e5e",
+      "positions": 100,
+      "program_sha256": "3919d380f5b53dd6002c7e4bf25c6eafe21a774ff9165d1cad7e87746c6b1a75",
+      "status": "unmeasured",
+      "twin_sha256": "fa2c16994b2e260c07cbc8137664a2a7c9f9fb498a05b4d873f4ea6020dcf903"
+    },
+    "drum-kit": {
+      "assembly_commit": "920d1f8cd69ff69a124b7ad68b6916f5ebad2f99",
+      "graph_sha256": "181ba2788f6b8592abb74b570f903a91ae7e24598044ac1b85a14510195e9284",
+      "model_sha256": "5b76a1d76fd1c18c8f6d34517327a2d66c043048e0584dbd6e5a90f34cc48821",
+      "positions": 11,
+      "program_sha256": "fe11308a08d8013e5cd653e16c8b2de3872596bb5077fb4bfcbd79657769d912",
+      "status": "unmeasured",
+      "twin_sha256": "1991c7f26b98fe2e276bb1c2b4a925fb6165b92bffa0628f4a31548aab46de75"
+    },
+    "electric-guitar": {
+      "assembly_commit": "fd5be58388d827a325a2c50e69042e18ff1328ec",
+      "graph_sha256": "2094c278e8ded3b03fb07be1436fa95c5d395379ebe4624895d0a556996fceb9",
+      "model_sha256": "c0c12f057b5538e09178fbce0eadd7961cd68fd6bef71a6e237c1afe88ad2f32",
+      "positions": 138,
+      "program_sha256": "6d6a1902fb019012d2c82765c696b424daf466eb675823bb3f982fcaff6d87e7",
+      "status": "unmeasured",
+      "twin_sha256": "75e8097878e6f7195c83832b0f61ad5858876235cbfe6a53c3f3a21a96d51b98"
+    },
+    "flute": {
+      "assembly_commit": "3ef59a7426a005a3020952ef8b05e68642d111e4",
+      "graph_sha256": "252fe5d74add75bf8352b71df3af845fbd8f833e2d76dcf743eb54d0e7c9d53a",
+      "model_sha256": "aeaeafa125d165b2bbb1da5c7f58f0b37bb2959c52949b48c83145cbf68b29e7",
+      "positions": 37,
+      "program_sha256": "d9ed8750676d24c82a96469d47908bebd06b84d3e8df780442e9c13b38612afc",
+      "status": "unmeasured",
+      "twin_sha256": "965ddc6a184c6925f6109a1c61007a395015adb465e037d0ea343b335ccd4599"
+    },
+    "glockenspiel": {
+      "assembly_commit": "da1730bee4dc17ac5fee09f3004f8b953a8e2601",
+      "graph_sha256": "35dd1696cd993f9b140ef8c03605aebdd5f478f7b41f340eeac0d5064e1d135e",
+      "model_sha256": "8739a7fad5448ac6b42b494fb76628b3ff8d03404cce3f482c57ee0802caa7b4",
+      "positions": 32,
+      "program_sha256": "fcf6232197d4db9393dfd3a5a0dcbad9968d5725199c59883b0401f2c638558b",
+      "status": "unmeasured",
+      "twin_sha256": "4f7f1e7c8da6cc6e02ea58e034ab2cd769ab0a80f608e6d00758982bcfebb051"
+    },
+    "gong": {
+      "assembly_commit": "920d1f8cd69ff69a124b7ad68b6916f5ebad2f99",
+      "graph_sha256": "a286da50638072a7ec38911e5300ee5882f5998d31cc9b3ec68046970fbfbb1c",
+      "model_sha256": "18a1e71fb2e97dc3d0ecd70f90726e8d8ec2911731e739cee606c32cede63776",
+      "positions": 2,
+      "program_sha256": "184541aef7eefece2cc20bacdb9aff5e400afffc72e2b7a5b317ff27cc9575bb",
+      "status": "unmeasured",
+      "twin_sha256": "b87cf789b92aabca39456fc68c8022c70d0071a530b68194c4fe29a902769d51"
+    },
+    "harmonica": {
+      "assembly_commit": "b9de1066bbb9efb47a64efd757245656fbe75f76",
+      "graph_sha256": "0be503a45e2ecaee93c920f48ee1ad4f07b960b2d2eb5e70a23f05b68f41b660",
+      "model_sha256": "6ca70a1c0c6f33f65082f6f2f3c7f1adab92d421cf2901a99fbe9ae9ced4211d",
+      "positions": 20,
+      "program_sha256": "a8efcae80b551bf380fdfa9ae8b586d6583705139a0cb03bcda7dfd78b3d425f",
+      "status": "unmeasured",
+      "twin_sha256": "5afedfaae2adf9c22573962db0a4fdeeedd11ef9bdbc54aef95c0ec872f39343"
+    },
+    "harp": {
+      "assembly_commit": "acf4db8852fdbbd6a30c8651a46597b7fa783ade",
+      "graph_sha256": "ac42a05a581ef21e9e483946eb049c3daab1533ebc029a9906c8b445368fcd99",
+      "model_sha256": "e7b54f5b031a7d1840f1225d3af005a4513aa025b7fd40db8f184c3e3d438442",
+      "positions": 137,
+      "program_sha256": "e5e99be49ad52ac12b9d0e53d2908f098ddf990ef4c1d813df6af7ffadba9732",
+      "status": "unmeasured",
+      "twin_sha256": "afbb500e8a371d48389a463ce83a6f26b63d16355b4ab2c673cd47f958c0cbf9"
+    },
+    "harpsichord": {
+      "assembly_commit": "da1730bee4dc17ac5fee09f3004f8b953a8e2601",
+      "graph_sha256": "8c95d3cf376e6623954758240d6238d084e3aaf546eb0944ed0b6f3e6fca40f6",
+      "model_sha256": "34e542e550df44febdde582ba2bc34fa6d5107455775edb599392b7701c6227d",
+      "positions": 61,
+      "program_sha256": "ca746fbb915cf40d565532531c8756f1e990c4083014b012d66e5f00cbf8c931",
+      "status": "unmeasured",
+      "twin_sha256": "0c83b7d1d3eccbb2e9dcf7a10cc594a3163abb9108563a0a993186d8b6f78249"
+    },
+    "horn": {
+      "assembly_commit": "7bf00de4fc10cb2912981ce3f256f776dfa72067",
+      "graph_sha256": "4d66982c5d6f6353ca152ceac8f3a80efdd47774ac8841a81d2bfab463d05850",
+      "model_sha256": "2945776545e18409c6a14a8212c5a5aa99e21d9f1c8eb98c170be3c6a4c84484",
+      "positions": 43,
+      "program_sha256": "967ffebdb0825d98a9e74526733dff3b8aa5060fb268de36c13aed16ca88a73a",
+      "status": "unmeasured",
+      "twin_sha256": "89d1c7ecff8df448c6bdfe9697dbe0f30636f6617f522c00748d91fa5f0926ad"
+    },
+    "jaw-harp": {
+      "assembly_commit": "b9de1066bbb9efb47a64efd757245656fbe75f76",
+      "graph_sha256": "beb3b35a23fb68ac608a827e0d82210f0e5c8ad30e4e56feb3a9695ff31cfc3f",
+      "model_sha256": "4507800017180940189b3301d88ba415772607b0c40c8e48bd99d5ee3a2054b4",
+      "positions": 15,
+      "program_sha256": "56b7692cd586973fc5431289399ec4884c3ea031ca3c41031f57de7a4709172e",
+      "status": "unmeasured",
+      "twin_sha256": "03512709e615c77d8efbaff5f6dd8951e174a6dc3ebbc651e4619af9c1d079c6"
+    },
+    "lyre": {
+      "assembly_commit": "acf4db8852fdbbd6a30c8651a46597b7fa783ade",
+      "graph_sha256": "20f5b43be816bfc16c5e87550333ae0cc286a9f61803e301475ee4c54df6939c",
+      "model_sha256": "3513a22d108dae07d65764e4daa0154323b19d1355b14dbe3b6bf3ffe12c8ee0",
+      "positions": 7,
+      "program_sha256": "082fc6c4068322a8223b2a504226999acc38592dd60465cda417fa3d693852d5",
+      "status": "unmeasured",
+      "twin_sha256": "efe9f5b3e8a2bed61f6fc8a7931e1b319fa140d16e8646a81e907a9966f14f78"
+    },
+    "marimba": {
+      "assembly_commit": "da1730bee4dc17ac5fee09f3004f8b953a8e2601",
+      "graph_sha256": "7051ce9deaea5ec692dae241c79d749e81f813891a73cb7064ebaa5993af5eed",
+      "model_sha256": "8235f4558bdabebb47a671e4708bf77950c6f86ec6a643276e1725e3dde7f251",
+      "positions": 61,
+      "program_sha256": "0a239b36d63365189d599bf2e0cc64f686dd535443bf4497d36345709f5db419",
+      "status": "unmeasured",
+      "twin_sha256": "275cf154b3069c774348fe8dbe008a8e509f0f12750760fed86e13871c572af9"
+    },
+    "oboe": {
+      "assembly_commit": "3ef59a7426a005a3020952ef8b05e68642d111e4",
+      "graph_sha256": "11636c1b25dd66cdb169a9c4d14d53272545335c7e3f4119822a08982d42072f",
+      "model_sha256": "e107d303b9e8648fdc094f878ff2b379cf6a17ffbbf5c94c4f71c7b652452cbc",
+      "positions": 34,
+      "program_sha256": "0d8b1962b0178dad384da17e968e42f23b275876c6ec46247375c5cb4c752253",
+      "status": "unmeasured",
+      "twin_sha256": "97f0ae6e661eb285fb86fe49ab88f74992604f684e8bec04dd1983376be86a04"
+    },
+    "ocarina": {
+      "assembly_commit": "3ef59a7426a005a3020952ef8b05e68642d111e4",
+      "graph_sha256": "e2add16d4bbeddae8a2f96578fb718036c9f68a36f40365e1079712710a0f119",
+      "model_sha256": "99211404bb6d212818f2644042003f5fe21b1bcb5dc9d222381bcdfc0d6adfda",
+      "positions": 21,
+      "program_sha256": "3268b1154917b0eeb352b6eb6edbcd53404b35b15e817e037d9fc6d4bc2133dc",
+      "status": "unmeasured",
+      "twin_sha256": "433217b12478f83d0b9f26bb9b736dc4df292dc527ca4e15883d40559a22af0b"
+    },
+    "piano": {
+      "assembly_commit": "da1730bee4dc17ac5fee09f3004f8b953a8e2601",
+      "graph_sha256": "026e5c8af6442e352b01bb4fd8b5ed2ae437f6e691f5e5f6f067e40aaa85139e",
+      "model_sha256": "4040c75a75ffa4468047566e918531740ba9262ec02dd5b7821d23fbf5fe3d05",
+      "positions": 88,
+      "program_sha256": "f25a203c6c14079f18177920da9f98f4fe4c02d033de712504cf78e579b766a4",
+      "status": "unmeasured",
+      "twin_sha256": "e767cef1e287a2e631edfa871256ced2a4a1f8ccfc5fdd8fd026fd87b68331c0"
+    },
+    "pipe-organ": {
+      "assembly_commit": "7bf00de4fc10cb2912981ce3f256f776dfa72067",
+      "graph_sha256": "5b16ffb46c2452a4e9ab7a5557a7fd7151f4befde54b84e96c20a372433b3df6",
+      "model_sha256": "02e8791dfd2c859e9906c0b4b8785b9feb3e5c7667b205bff31c96055e9e250b",
+      "positions": 49,
+      "program_sha256": "2cdad1aa7f662e784aa8ee4a4d792bacbdd6bf794b6ba8b7eb2b69b56a0b2081",
+      "status": "unmeasured",
+      "twin_sha256": "e9bdcc6e6635f9b603a6daef5f4356e744a5d43872080ee47e10126351803c56"
+    },
+    "qanun": {
+      "assembly_commit": "acf4db8852fdbbd6a30c8651a46597b7fa783ade",
+      "graph_sha256": "93e8007a420047d81c64b240b73c8ff89fb56493d52d7d619ba046c80a5eea15",
+      "model_sha256": "520b634fb177372c9a5d6172273a7afa8dbe8e95229b2638652a0e5821fbbf59",
+      "positions": 117,
+      "program_sha256": "12462859f4d7896240dae53903eb553646997657f54671dc1e43116c86b0df7b",
+      "status": "unmeasured",
+      "twin_sha256": "597026178189efbf7fc773bdba2c646c154b2383c2a703066595c7c37420db14"
+    },
+    "recorder": {
+      "assembly_commit": "3ef59a7426a005a3020952ef8b05e68642d111e4",
+      "graph_sha256": "d46ac22e4ea430ed03bedcf1b105c8e314bcff8ed8d8e6ee6356dab17b5660d9",
+      "model_sha256": "58070c6b2b8ec8cfb7a3a8d39aa6262067882e24aac5a9e762e5fdffb5928165",
+      "positions": 27,
+      "program_sha256": "f2c09cf276da587cdb1efa08789e0888a30451c709fffe439aa10f1bfda32ad3",
+      "status": "unmeasured",
+      "twin_sha256": "a43b0408ca3e82b7badc8ee61b9f6f6bf7dc9c8bbfaf8b898250e30b3d938757"
+    },
+    "saxophone": {
+      "assembly_commit": "3ef59a7426a005a3020952ef8b05e68642d111e4",
+      "graph_sha256": "de95e8ae5f8a0a10a4d108bdbb3d6914bfa0d9aca126077f5107d3a3b1364c7d",
+      "model_sha256": "a7975f5e08ce3f6e84470cfe152bcb6a74a11ef29f11d50139ba55c4960cecfd",
+      "positions": 33,
+      "program_sha256": "38dabae9065d7ab99f4824ed9ea0ee581bae06176fee69c337b8b5f8562d453a",
+      "status": "unmeasured",
+      "twin_sha256": "5c6e4bf1d958843d50dd8374ee31749044ce3e2c175b21798f69d01703c353ab"
+    },
+    "sitar": {
+      "assembly_commit": "acf4db8852fdbbd6a30c8651a46597b7fa783ade",
+      "graph_sha256": "74686a0946f07f40990ffa14e4a01466ae425d985a7998fb6c89c43c43480deb",
+      "model_sha256": "856cec108b0aa5848714272d6f30302551f2b631e96e0fccdedf288889e87ae5",
+      "positions": 100,
+      "program_sha256": "171d7908420a967dd14a736524ec7a1f39c28441bd6d8ecc4a338bd8685c896c",
+      "status": "unmeasured",
+      "twin_sha256": "b7a7a3bc85cd8bc6de9debc6ba026554b99921a9a04e55f14cdc87c2a3f30ea5"
+    },
+    "tabla": {
+      "assembly_commit": "920d1f8cd69ff69a124b7ad68b6916f5ebad2f99",
+      "graph_sha256": "e34a2017205ea2fc3d766bc32143491d43b737ac109d5781239f18dd6b9da953",
+      "model_sha256": "e849855dbf5c54db7e3697be5c9353c1a1416a6be78ff698dfdb1309b28de056",
+      "positions": 7,
+      "program_sha256": "919ad5f5fb76b97afda0b47429071a76eff2a26606e6a5deb359f4d3dbf3454b",
+      "status": "unmeasured",
+      "twin_sha256": "91bfd9431bed13af682da4fc0a7bb42cfa8545b7bbde233954972e34dadaf01c"
+    },
+    "tambourine": {
+      "assembly_commit": "920d1f8cd69ff69a124b7ad68b6916f5ebad2f99",
+      "graph_sha256": "25c26759e98cf57c9ba49008a2a10a0401c12415b995b760fef0c5ffd7fdaa6d",
+      "model_sha256": "c4ad3013469dec82cb83c56f585715f73059d264607bff6e4d0ead6e423b284d",
+      "positions": 2,
+      "program_sha256": "4224659d45f208c391576059e95bc6e2941c90d8368be45dd235a0bbd808b9da",
+      "status": "unmeasured",
+      "twin_sha256": "7d001eaf9389fbd0fad00cc75ddb3337e6c7901e839895a896ea0d4d4e7d0756"
+    },
+    "timpani": {
+      "assembly_commit": "920d1f8cd69ff69a124b7ad68b6916f5ebad2f99",
+      "graph_sha256": "0664091592a15c497b4d1cef62d280d70692f94fef8b493f74214eef6385cf4c",
+      "model_sha256": "2a54cf44fcebeff58154abadac34a63e384a00c3fc903011127cf8f059545518",
+      "positions": 10,
+      "program_sha256": "532b8a29d73e5c2430aceff784f5333e8b2529cc84b23c7e59f308af9e6a04be",
+      "status": "unmeasured",
+      "twin_sha256": "5c494521006c0221ac80ff230ad015130911809bd0d9283521bac2d800a1ef42"
+    },
+    "trombone": {
+      "assembly_commit": "7bf00de4fc10cb2912981ce3f256f776dfa72067",
+      "graph_sha256": "9826654c1bd5e97d41f303a42c071f9f63c73c24250923ddcd1e424fa7f6ac40",
+      "model_sha256": "abcc24813f7492ea539c146df1174aa48be2aaed9308e672f2860e243d6847ab",
+      "positions": 33,
+      "program_sha256": "8417447d1dff277cede3c47c812269cd859f9c2dca279acccece608248f2aad9",
+      "status": "unmeasured",
+      "twin_sha256": "a36acc909a90ad5c34716235f03e5cd51d84d9461f59beb97ea29e89838259ad"
+    },
+    "trumpet": {
+      "assembly_commit": "7bf00de4fc10cb2912981ce3f256f776dfa72067",
+      "graph_sha256": "159f997cbab21b5be4e17cfd038919b2f18aacc601e75cff17a041550ea38957",
+      "model_sha256": "eb9584aa256fbb3af6c383146028a1742d6ffadb27b52151bd7e3f27d11db160",
+      "positions": 31,
+      "program_sha256": "bbe0e1be14c84fddc7e1eb3e5a98cf93ad1db8395afe5ef9a0346718cf4332aa",
+      "status": "unmeasured",
+      "twin_sha256": "16d5ff788112969be225ae692d88dc2c36bb9f83dc7c165bfd73ffe112445395"
+    },
+    "tuba": {
+      "assembly_commit": "7bf00de4fc10cb2912981ce3f256f776dfa72067",
+      "graph_sha256": "1f9e9d0e085d982fec92153833eb1f2bec01b07135cb60bb67e2ef0962abb842",
+      "model_sha256": "19ed4a15e6384c5fe47d33bfa8f24ada48d9b7d5e4388a1c584c4734f44c08d3",
+      "positions": 33,
+      "program_sha256": "47a48084b61b21bf60d2ed689a233f7caa6bdf56772d43ed66fa61b80098aa93",
+      "status": "unmeasured",
+      "twin_sha256": "a58d6e071d62e93713e66e6dc4660b98149e4fd222d29dfcc87445d1b2eb7c80"
+    },
+    "ukulele": {
+      "assembly_commit": "2cf8d3262754aec4502839d67c4ab1077b9bb8ef",
+      "graph_sha256": "8499d302e8ccc85bd3f0dce7cd4bbb9cf0e48a7340ae20737f04b97f0ad6780a",
+      "model_sha256": "d62bfe13a7e1c92509ded9d1d14b53bdc2bf02f1f4e6941bf9162102aee5e118",
+      "positions": 76,
+      "program_sha256": "3659b5c94d447548a116bf4474cf5ce2820f05cfcce50c766ff9a7f6de950e77",
+      "status": "unmeasured",
+      "twin_sha256": "4a0e9e3453a201566caba5a773720c585d4ceee1b5f55c7da9f0d8d5dd376b68"
+    },
+    "vibraphone": {
+      "assembly_commit": "da1730bee4dc17ac5fee09f3004f8b953a8e2601",
+      "graph_sha256": "f47fe891973c25a7571376b8c09cc58dee37bd13877284b6a6adc9c20e934c2b",
+      "model_sha256": "f0e1297eb4165d2d8015de7f26bdd8fe4a17570bc43c47dafb92fde248a296e8",
+      "positions": 37,
+      "program_sha256": "34300d9a4f04b9d071910c5b0dda290d083d5df6ed90c525d0e9142ca8c07bc1",
+      "status": "unmeasured",
+      "twin_sha256": "f4eae29ad26a0544feeb6f997e4c99ab02c61ad79468116d218d72f1350080ca"
+    },
+    "viola": {
+      "assembly_commit": "fd5be58388d827a325a2c50e69042e18ff1328ec",
+      "graph_sha256": "ddc6b47d5f1a2f00f7e9cd00158aed7a7bb919f925af8d502c755c39819c6c1b",
+      "model_sha256": "6174ceed953fb4f15b29397b1beee54ac7a14224e0f60473ea5bd26a193295bd",
+      "positions": 128,
+      "program_sha256": "2b392a1d2045bda205f6a256de03be36463c95cfb05b698639f151a66fb95689",
+      "status": "unmeasured",
+      "twin_sha256": "8dea10b3f511b18f30ea4b8f06cb799e059e028027c9b5db6232d5eeb4e78934"
+    },
+    "violin": {
+      "assembly_commit": "fd5be58388d827a325a2c50e69042e18ff1328ec",
+      "graph_sha256": "3122b5d66baef8dfd18ab5a2db4ce84d59caeabf1a19d7886b9280e53fd84ee2",
+      "model_sha256": "1c9136a27640b147d9a4b5f26e3c04fd459879720d640b2bd0eb7ce24965c8c2",
+      "positions": 148,
+      "program_sha256": "02a046c3eef0b3ec614254799f03388fdf47015abb7496e33763792e78fae6fe",
+      "status": "unmeasured",
+      "twin_sha256": "94cdbcfbc4ded2cf1a8e7d7762429fbb584fbec6cf297f1c4899911aeb8dd495"
+    },
+    "xylophone": {
+      "assembly_commit": "da1730bee4dc17ac5fee09f3004f8b953a8e2601",
+      "graph_sha256": "8fd2257fb4a091d4921b870c9fd1d1ff4896eff9e7b65e11629baf31ac73a0e1",
+      "model_sha256": "2d46ee62a1709fe8231c6285987e34ee5fa5aa9d46cc1a1d8a812a70193df8c2",
+      "positions": 44,
+      "program_sha256": "83bf77b011b0ed2844f7957d43cbc9e305bd80bdf35d8deb30a08c33bbeb673f",
+      "status": "unmeasured",
+      "twin_sha256": "855f547389f7b65c615445774b8b4d75974b2140acff0ce6e5bc62edd1ec7c8e"
+    },
+    "zither": {
+      "assembly_commit": "acf4db8852fdbbd6a30c8651a46597b7fa783ade",
+      "graph_sha256": "d90041833041531b5d8a1303d39f266e2977273e404454b4eb40ca5671bbe4f3",
+      "model_sha256": "b08c4ee228c1c750eebc6a6e70225706202ed8f02e771d63971f3d4cc5a3cade",
+      "positions": 177,
+      "program_sha256": "2da37fa7383a93ef4a3d4ec4647412999458e197cdb5f95dab6efb38ab9d6228",
+      "status": "unmeasured",
+      "twin_sha256": "1fee3178ef16e6b749a1a54ae27a1e1b57a434eb61c3cad6d6c9e4190bd30cf0"
+    }
+  },
+  "results_sha256": "a27909e83600ffb03e23c7fbd60f3e9e325ee2d166cc77b9d7bcf101f54c2acb",
+  "screen": {
+    "all": {
+      "bands_db": {
+        "better": 389,
+        "equal": 88,
+        "mean_after": 9.260009,
+        "mean_before": 9.747624,
+        "median_after": 8.6339,
+        "median_before": 9.0988,
+        "worse": 70
+      },
+      "instruments": 43,
+      "level_db": {
+        "better": 301,
+        "equal": 88,
+        "mean_after": 5.753143,
+        "mean_before": 5.981034,
+        "median_after": 4.3873,
+        "median_before": 4.6315,
+        "worse": 158
+      },
+      "observations": 540,
+      "overlap": {
+        "better": 310,
+        "equal": 88,
+        "mean_after": 0.836252,
+        "mean_before": 0.825905,
+        "median_after": 0.8608,
+        "median_before": 0.847,
+        "worse": 149
+      },
+      "pairs": 547,
+      "pitch": {
+        "median_after": 0.9774,
+        "median_before": 0.9856,
+        "newly_inside": 0,
+        "newly_outside": 1,
+        "outside_after": 5,
+        "outside_before": 4,
+        "pairs": 409
+      }
+    },
+    "top_50": {
+      "bands_db": {
+        "better": 337,
+        "equal": 82,
+        "mean_after": 9.349243,
+        "mean_before": 9.863269,
+        "median_after": 8.6432,
+        "median_before": 9.1588,
+        "worse": 59
+      },
+      "instruments": 35,
+      "level_db": {
+        "better": 255,
+        "equal": 82,
+        "mean_after": 5.658568,
+        "mean_before": 5.894913,
+        "median_after": 4.3184,
+        "median_before": 4.6049,
+        "worse": 141
+      },
+      "observations": 471,
+      "overlap": {
+        "better": 273,
+        "equal": 82,
+        "mean_after": 0.831161,
+        "mean_before": 0.820034,
+        "median_after": 0.8601,
+        "median_before": 0.8438,
+        "worse": 123
+      },
+      "pairs": 478,
+      "pitch": {
+        "median_after": 1.0608,
+        "median_before": 1.0423,
+        "newly_inside": 0,
+        "newly_outside": 0,
+        "outside_after": 0,
+        "outside_before": 0,
+        "pairs": 340
+      }
+    },
+    "withheld": [
+      [
+        "viola",
+        "pizzicato"
+      ]
+    ]
+  },
+  "screen_sha256": "8e8fd786e68636903bb280bd59c46f6a01fa7d704464ff6e4543508dde4d94b6",
+  "top_50": {
+    "bands_db": {
+      "better": 337,
+      "equal": 82,
+      "mean_after": 9.349243,
+      "mean_before": 9.863269,
+      "median_after": 8.6432,
+      "median_before": 9.1588,
+      "worse": 59
+    },
+    "instruments": 35,
+    "level_db": {
+      "better": 255,
+      "equal": 82,
+      "mean_after": 5.658568,
+      "mean_before": 5.894913,
+      "median_after": 4.3184,
+      "median_before": 4.6049,
+      "worse": 141
+    },
+    "observations": 471,
+    "overlap": {
+      "better": 273,
+      "equal": 82,
+      "mean_after": 0.831161,
+      "mean_before": 0.820034,
+      "median_after": 0.8601,
+      "median_before": 0.8438,
+      "worse": 123
+    },
+    "pairs": 478,
+    "pitch": {
+      "median_after": 1.0608,
+      "median_before": 1.0423,
+      "newly_inside": 0,
+      "newly_outside": 0,
+      "outside_after": 0,
+      "outside_before": 0,
+      "pairs": 340
+    }
+  },
+  "top_50_active": {
+    "bands_db": {
+      "better": 337,
+      "equal": 0,
+      "mean_after": 9.012802,
+      "mean_before": 9.633267,
+      "median_after": 8.4493,
+      "median_before": 9.0414,
+      "worse": 59
+    },
+    "instruments": 25,
+    "level_db": {
+      "better": 255,
+      "equal": 0,
+      "mean_after": 5.474388,
+      "mean_before": 5.759673,
+      "median_after": 4.0834,
+      "median_before": 4.571,
+      "worse": 141
+    },
+    "observations": 396,
+    "overlap": {
+      "better": 273,
+      "equal": 0,
+      "mean_after": 0.844087,
+      "mean_before": 0.830656,
+      "median_after": 0.8706,
+      "median_before": 0.8542,
+      "worse": 123
+    },
+    "pairs": 396,
+    "pitch": {
+      "median_after": 1.0905,
+      "median_before": 1.0708,
+      "newly_inside": 0,
+      "newly_outside": 0,
+      "outside_after": 0,
+      "outside_before": 0,
+      "pairs": 298
+    }
+  },
+  "top_50_equal_weight": {
+    "bands_db": {
+      "better": 23,
+      "equal": 12,
+      "mean_median_after": 9.450674,
+      "mean_median_before": 9.979303,
+      "worse": 0
+    },
+    "instruments": 35,
+    "level_db": {
+      "better": 16,
+      "equal": 12,
+      "mean_median_after": 4.914776,
+      "mean_median_before": 5.017834,
+      "worse": 7
+    },
+    "overlap": {
+      "better": 16,
+      "equal": 10,
+      "mean_median_after": 0.829256,
+      "mean_median_before": 0.824132,
+      "worse": 9
+    }
+  }
+}

@@ -14,7 +14,10 @@ geometría necesaria para calcular una ejecución nueva sin reproducir muestras.
 La onda describe la señal digital estéreo. El movimiento relativo representa
 una predicción del modelo, sin unidades de presión ni de desplazamiento reales.
 
-[Playing a course](playing/README.md) explains how to move a pick across paired or tripled strings.
+[Playing gestures](playing/README.md) explains how the current player
+shapes tone and decay and moves a pick across paired or tripled strings.
+Use the [comparison command](playing/README.md#compare-a-single-response)
+to hear it beside the reference player below.
 
 ## Play one contact
 
@@ -125,7 +128,15 @@ const earlier = at((sample - 1) / voice.c.rate)
 
 ## What the comparisons tell us
 
-The [reserved-set replay](evaluation/README.md) includes the matched observations,
+On the [tone and decay replay](bench/balance/README.md), the median
+spectral error across the same 478 top-50 pairs went from 9.16 to
+8.64 dB with the additional adjustment. It fell on 337 pairs and rose
+on 59. Another 82 stayed the same. Across the 35 represented instruments,
+23 had lower median spectral error and 12 were unchanged. Seven had
+higher median level error. The replay informed a decision to retain
+the earlier fit for viola pizzicato, a companion instrument.
+
+The [reference player replay](evaluation/README.md) includes the matched observations,
 per-instrument results, misses and cases where calibration made an error larger.
 The fifty selected designs have 2,716 playing positions. For 35 designs with
 reserved observations, median spectral error across 478 matched comparisons

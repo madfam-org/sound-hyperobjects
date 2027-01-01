@@ -1,4 +1,4 @@
-# Playing a course · Pulsar un orden
+# Playing gestures · Gestos de ejecución
 
 [Physical instruments](../README.md) · [Player](../player/) · [Tests](gesture.test.mjs)
 
@@ -51,3 +51,52 @@ cuerda empieza a vibrar cuando la púa llega a ella. El recorrido se
 calcula en tres dimensiones desde la cejuela o el punto de apoyo activo
 hacia el puente. La velocidad de 1 m/s es una elección de interpretación.
 Sin esa opción las cuerdas se excitan a la vez.
+
+## Compare a single response
+
+Compile the graph with the [pinned compiler](../README.md#play-one-contact).
+From this directory, use Node 22 with an output folder that does not yet exist.
+
+```sh
+out=$(mktemp -d)
+ho-sound program ../../../mandolin/sound.graph.json --out "$out/mandolin.json"
+node compare.mjs "$out/mandolin.json" 7 --out "$out/pair" \
+  --stroke reverse --contact 0.67 --velocity 0.37 --hardness 0.24
+```
+
+Listen to `reference.wav` and `playing.wav` at the same playback volume.
+The files hold one stereo gesture each, at 24-bit resolution. They
+use the same program, controls, duration and random seed. The reference
+excites a course simultaneously and uses the original fit. The playing
+path applies the requested stroke and any supported response adjustment.
+The [comparison tool](compare.mjs) writes a JSON report with the applied
+contact, arrivals, seed, sample rate and SHA-256 of the input and both
+WAVs. A position without an adjustable contact reports `null`. The
+tool rejects a contact override at such a position.
+
+The two controls are independent.
+
+- `stroke` changes the timing of direct sources in a course. Omit it for
+  simultaneous excitation.
+- `calibration` scales the fitted response and an optional, technique-specific
+  adjustment to tone and decay. Zero uses the physical model alone.
+  In JavaScript, `balance: false` keeps the original fit at any calibration.
+  It still honours a stroke.
+
+The [development and replay report](../bench/balance/) describes the
+selection, limits and coverage. A missing profile, different twin, different
+observation count or unsupported articulation uses the original response.
+The pitch check withdrew one proposed adjustment, viola pizzicato.
+That technique retains its earlier fit across the entire instrument.
+The distribution checks the complete program and graph digests separately.
+The new player does not change the stored graphs or the nine reference modules.
+
+## Comparar una pulsación
+
+El comando anterior genera dos archivos estéreo de 24 bits con la misma
+posición, semilla y duración. En la referencia las cuerdas empiezan a
+la vez. La ejecución aplica la dirección elegida y, cuando hay evidencia
+suficiente, un ajuste de timbre y decaimiento propio de la técnica. El
+informe muestra el instante de llegada a cada cuerda y si ambas señales
+son idénticas. Con la calibración en cero solo se oye el modelo físico.
+Se mantiene el estado de diseño sin medir.

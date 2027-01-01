@@ -53,7 +53,15 @@ def programs(root=ROOT):
         yield path, study, data
 
 
-def audit(root=ROOT, *, packs=None, cache=None, complete=False, playback=None):
+def audit(
+    root=ROOT,
+    *,
+    packs=None,
+    cache=None,
+    complete=False,
+    playback=None,
+    player="reference",
+):
     records, _ = read()
     library = Library(cache) if cache else None
     found = set()
@@ -93,7 +101,7 @@ def audit(root=ROOT, *, packs=None, cache=None, complete=False, playback=None):
         )
         if playback:
             result = subprocess.run(
-                ["node", HERE / "design/playback.mjs", playback],
+                ["node", HERE / "design/playback.mjs", playback, player],
                 input=json.dumps(data, allow_nan=False),
                 stdout=subprocess.PIPE,
                 text=True,
@@ -123,5 +131,11 @@ if __name__ == "__main__":
     parser.add_argument("--complete", action="store_true")
     parser.add_argument(
         "--playback", choices=["sample", "all"], help="Exercise the Node player"
+    )
+    parser.add_argument(
+        "--player",
+        choices=["reference", "playing"],
+        default="reference",
+        help="Use the reference response or the shared calibrated gesture layer",
     )
     print(json.dumps(audit(**vars(parser.parse_args())), sort_keys=True))

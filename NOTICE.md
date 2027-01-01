@@ -51,7 +51,8 @@ The [comparison rows](docs/instruments/evaluation/pairs.csv) refer to the
 same credits by observation ID. The evaluation provides derived measurements
 and uses a separate population of sounds withheld from fitting.
 The [grouped development comparison](docs/instruments/bench/transfer/README.md)
-and its residual tests refer to the same inventory. Each observation ID
+and its residual tests use the same inventory as the
+[playing response and its replay](docs/instruments/bench/balance/README.md). Each observation ID
 resolves to the original source lock, including repeated uses of a sound
 across models. The tables contain measured quantities and model scores.
 

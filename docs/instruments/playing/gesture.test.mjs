@@ -169,3 +169,124 @@ test("fractional arrivals agree across buffer boundaries on a triple course", ()
 		assert.equal(source.remaining, 0);
 	}
 });
+
+test("a retained response changes radiation and leaves solved frequencies and timings intact", () => {
+	const program = load("classical-guitar");
+	const base = { seconds: 0.31, contact: 0.37, calibration: 1, velocity: 0.68 };
+	const old = prepare(program, 62, base);
+	const voice = prepareGesture(program, 62, base);
+	assert.equal(voice.balanced, true);
+	assert.equal(voice.contact, old.contact);
+	assert.equal(voice.f0, old.f0);
+	assert.deepEqual(voice.times, old.times);
+	assert.deepEqual(voice.c, old.c);
+	const poles = (plan) =>
+		plan.waves.map(({ source, hz, delay, phase, life }) => ({
+			source,
+			hz,
+			delay,
+			phase,
+			life,
+		}));
+	assert.deepEqual(poles(voice), poles(old));
+	const original = render(old);
+	assert.deepEqual(
+		render(prepareGesture(program, 62, { ...base, balance: false })),
+		original,
+	);
+	const heard = render(voice);
+	assert.notDeepEqual(heard, original);
+	const source = new Renderer(voice);
+	let cursor = 0;
+	while (source.remaining) {
+		const channels = source.read(Math.min(source.remaining, 1591));
+		for (const [i, block] of channels.entries()) {
+			assert.deepEqual(block, heard[i].subarray(cursor, cursor + block.length));
+			assert.ok(block.every((v) => Number.isFinite(v) && Math.abs(v) < 1));
+		}
+		cursor += channels[0].length;
+	}
+	assert.equal(cursor, voice.c.frames);
+	for (const options of [
+		{ calibration: 0 },
+		{ technique: "nail" },
+		{ technique: "tasto" },
+	]) {
+		const test = { ...base, ...options };
+		const v = prepareGesture(program, 62, test);
+		assert.equal(v.balanced, undefined);
+		assert.deepEqual(render(v), render(prepare(program, 62, test)));
+	}
+	const net = program.instrument;
+	for (const change of [
+		{ origin: { ...net.origin, twin: "0".repeat(64) } },
+		{ response: { ...net.response, ids: net.response.ids.slice(1) } },
+	]) {
+		const other = prepareGesture(
+			{ ...program, instrument: { ...net, ...change } },
+			62,
+			base,
+		);
+		assert.equal(other.balanced, undefined);
+		assert.deepEqual(render(other), original);
+	}
+});
+
+test("a muted strike does not inherit the natural response of a drum or tabla", () => {
+	for (const model of ["drum-kit", "tabla"]) {
+		const program = load(model);
+		let supported = 0;
+		for (const index of program.instrument.ports.keys()) {
+			const natural = prepareGesture(program, index, { seconds: 0.075 });
+			if (!natural.balanced) continue;
+			supported++;
+			const request = { seconds: 0.075, technique: "mute" };
+			const muted = prepareGesture(program, index, request);
+			assert.equal(muted.tag, natural.tag);
+			assert.equal(!!muted.balanced, false);
+			assert.deepEqual(render(muted), render(prepare(program, index, request)));
+			const named = prepareGesture(program, index, {
+				seconds: 0.075,
+				technique: natural.tag,
+			});
+			assert.equal(named.balanced, true);
+			assert.deepEqual(render(named), render(natural));
+		}
+		assert.ok(supported > 0);
+	}
+});
+
+test("the withdrawn viola pizzicato uses its original fit at every position", () => {
+	const program = load("viola");
+	const settings = { seconds: 0.12, velocity: 0.28, technique: "pizzicato" };
+	for (const port of program.instrument.ports.keys()) {
+		const v = prepareGesture(program, port, settings);
+		assert.equal(!!v.balanced, false);
+		if (port === 4) {
+			assert.deepEqual(render(v), render(prepare(program, port, settings)));
+		}
+	}
+	assert.equal(prepareGesture(program, 4, { seconds: 0.12 }).balanced, true);
+});
+
+test("full and partial calibration stay finite at a wide range of rates", () => {
+	const program = load("cello");
+	for (const rate of [24000, 44100, 48000, 96000, 192000]) {
+		for (const strength of [0.001, 0.28, 1]) {
+			const voice = prepareGesture(program, 8, {
+				rate,
+				seconds: 0.075,
+				calibration: strength,
+				technique: "pizzicato",
+			});
+			assert.equal(!!voice.balanced, strength >= 0.01);
+			const channels = render(voice);
+			for (const channel of channels) {
+				assert.ok(channel.every((x) => Number.isFinite(x) && Math.abs(x) < 1));
+				assert.ok(channel.some((x) => Math.abs(x) > 1e-6));
+			}
+			const at = observer(voice);
+			assert.ok(at(0.017).span.every((s) => s.points.every(Number.isFinite)));
+		}
+	}
+});

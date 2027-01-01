@@ -5,10 +5,14 @@ import { readFileSync } from "node:fs";
 import { Renderer } from "../player/audio.mjs";
 import { observer } from "../player/motion.mjs";
 import { prepare } from "../player/perform.mjs";
+import { prepareGesture, responseProfile } from "../playing/gesture.mjs";
+import { hasCourses } from "../playing/stroke.mjs";
 
 const program = JSON.parse(readFileSync(0, "utf8"));
 const net = program.instrument;
 const all = process.argv[2] === "all";
+const playing = process.argv[3] === "playing";
+const courses = playing && hasCourses(net);
 const ports = net.ports.map((_, i) => i);
 const selected = all
 	? ports
@@ -47,8 +51,19 @@ function fields(view) {
 for (const port of selected) {
 	for (const args of trials) {
 		const key = `${net.origin.slug}:${port}@${args.rate}`;
-		const v = prepare(program, port, args);
+		const settings = courses
+			? { ...args, stroke: (port + trials.indexOf(args)) % 2 ? "reverse" : "forward" }
+			: args;
+		const v = (playing ? prepareGesture : prepare)(program, port, settings);
 		assert.ok(v.waves.length, key);
+		if (playing) {
+			assert.equal(!!v.balanced, !!responseProfile(v), key);
+			if (courses) assert.equal(v.crossings.length, v.ids.length, key);
+			for (const source of [...v.waves, ...v.texture]) {
+				assert.equal(source.levels.length, v.times.length, key);
+				assert.ok(Number.isFinite(source.peak) && source.peak >= 0, key);
+			}
+		}
 		const at = observer(v);
 		const first = fields(at(0.053)).map((x) => x.slice());
 		assert.ok(first.length && first.every((x) => x.every(Number.isFinite)), key);

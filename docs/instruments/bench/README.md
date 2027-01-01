@@ -10,7 +10,11 @@ vas a tocar con sus nodos, etiquetas y frecuencias. Conserva una toma por
 archivo y anota la configuración. El informe permite revisar las diferencias
 sin modificar el grafo ni certificar una medición física.
 
-[Four attack comparisons](observations/README.md) · [Bağlama, mandolin and synthesizer](notes/README.md) · [Reserved set](../evaluation/README.md) · [Model limits](../METHODS.md)
+[Tone and decay](balance/README.md) · [Four attack comparisons](observations/README.md) · [Bağlama, mandolin and synthesizer](notes/README.md) · [Reserved set](../evaluation/README.md) · [Model limits](../METHODS.md)
+
+The measurement commands below use the nine-module reference player.
+For a side-by-side test with the additional technique profiles or a
+moving pick, use the [single-note comparison](../playing/README.md#compare-a-single-response).
 
 ## Start at one playing position
 
