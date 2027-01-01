@@ -19,24 +19,29 @@ unfitted controls have their original scores.
 
 | Matched population | Pairs | Spectral error ↓ | Level error ↓ | Overlap ↑ |
 |---|---:|---:|---:|---:|
-| Top 50 | 478 | 9.16 → 8.64 dB | 4.60 → 4.32 dB | 0.844 → 0.860 |
-| Top 50 with an adjustment | 396 | 9.04 → 8.45 dB | 4.57 → 4.08 dB | 0.830 → 0.871 |
-| All 62 | 547 | 9.10 → 8.64 dB | 4.63 → 4.39 dB | 0.847 → 0.861 |
+| Top 50 | 478 | 9.16 → 8.73 dB | 4.60 → 4.32 dB | 0.844 → 0.856 |
+| Top 50 with an adjustment | 360 | 9.34 → 8.83 dB | 4.57 → 4.00 dB | 0.843 → 0.859 |
+| All 62 | 547 | 9.10 → 8.70 dB | 4.63 → 4.38 dB | 0.847 → 0.858 |
 
 These are medians of pairs. The full collection has matches for 43 models. The second row is a subset of the first.
-For the top 50, spectral error fell in 337 cases, rose in 59 and stayed
-the same in 82. Level error fell in 255 and rose in 141. Overlap increased
-in 273 and declined in 123. The median absolute pitch error went from
-1.04 to 1.06 cents. All 340 pitched pairs remained within 50 cents.
+For the top 50, spectral error fell in 306 cases, rose in 54 and stayed
+the same in 118. Level error fell in 227 and rose in 133. Overlap increased
+in 252 and declined in 108. The median absolute pitch error went from
+1.04 to 1.05 cents. All 340 pitched pairs remained within 50 cents.
 Unpitched events have no pitch score.
 
 The drum kit and electric guitar supply 138 of the 478 pairs. Giving
 each of the 35 models the same weight, the **mean of the individual
-median spectral errors** fell from 9.98 to 9.45 dB. The median fell on
-23 instruments, stayed the same on 12 and rose on none. Level error
-improved on 16 instruments and worsened on seven. Overlap increased
-on 16 and decreased on nine. The recorder's median level error rose
-by 0.74 dB. See the [model rows](snapshot.json) for the full trade-offs.
+median spectral errors** fell from 9.98 to 9.58 dB. The median fell on
+21 instruments, stayed the same on 13 and rose on one. Level error
+improved on 15 instruments and worsened on six. Overlap increased
+on 16 and decreased on seven.
+
+The recorder illustrates why we report both comparisons. Six of its seven
+pairs had lower spectral error. The middle value came from the remaining
+pair in both runs and rose from 8.95 to 8.99 dB. Median level error rose
+from 2.16 to 2.94 dB. See the [model rows](snapshot.json) for the full
+trade-offs and [individual pairs](pairs.csv) for each playing position.
 
 Fifteen ranked instruments have no matched reserved pair. They are
 bağlama, balalaika, cimbalom, dombra, hurdy-gurdy, lute, lyre, mandolin,
@@ -94,12 +99,13 @@ and may include repeated recordings or different articulations of one note.
    or error above 50 cents on a pitched trial. These are development
    criteria, with no guarantee for an individual note or library.
 5. Refit the chosen techniques using the full development population.
-   The [candidate table](candidates.json) includes 56 techniques on 32
-   models. Twenty-five are in the top 50. No curve changes after this step.
+   The [candidate table](candidates.json) includes 47 techniques on 28
+   models, including 38 techniques on 23 ranked models. No curve changes
+   after this step.
 
-## Pitch regression and withdrawal
+## Pitch regression check
 
-The first replay showed a new octave discrepancy for one **companion**
+An earlier version produced a new octave discrepancy for one **companion**
 viola pluck. We added a release check in response. Withhold the entire
 technique if any previously valid pitched observation has a missing
 estimate or an error beyond 50 cents. Do not alter the player's pitches,
@@ -107,23 +113,37 @@ refit its curve or choose a subset of notes. This decision uses a known
 regression set. It is a reason to obtain fresh observations before making
 an independent accuracy claim.
 
-Only viola pizzicato was withheld. At port 4, effort 0.28, the target-free
-spectral estimate changed from +0.22 to −1,200.38 cents. A local peak
-remained within one cent of E3. The [period estimator](../period.py)
-returned 164.94 Hz but disagreed across windows by about an octave.
-The result is ambiguous. The product uses the earlier fit for all viola
-plucks, including all three reserved ones. It retains 55 techniques.
-Across all 62 models, four of 409 pitched pairs were already missing
-or outside 50 cents. The first replay added one and the product replay
-added none. The top 50 results are identical in the two replays.
+All 47 proposals passed with the separate power estimates described
+below. At port 4, effort 0.28, the target-free pitch estimate for the
+viola pizzicato changed from +0.22 to +0.23 cents. The nearest strong
+peak was within one cent of E3. All three reserved viola plucks had
+absolute pitch errors under one cent.
+
+Across all 62 models, four of 409 pitched pairs were already outside
+50 cents. They involve one cello and three double bass plucks. The
+proposal and product replays both retain these misses and add none.
+Their two results files match byte for byte.
 
 The [player](../../playing/balance.mjs) interpolates colour at 6, 52 and
 290 ms, scales the raw coefficients by the fit strength and confidence,
 and limits the first three matched harmonics to ±1.5 dB before applying
-common level changes. It restores the estimated source power at each
-time, applies the envelope correction and preserves the original peak
-power estimate. These coefficient bounds do not limit the final change
-in an individual partial or guarantee equal perceived loudness.
+common level changes.
+
+Oscillators and diffuse bands have separate power estimates. At each
+envelope sample, restore the original sum of squared levels within each
+group after the colour adjustment. Apply the decay curve, then scale
+each group to preserve its own original peak power estimate. A combined
+peak can change because the two peaks can occur at different times.
+These bounds do not limit the final change in an individual partial or
+guarantee equal perceived loudness.
+
+An earlier implementation used one power estimate for both groups.
+Changing the amount of mallet noise changed partial levels on marimba,
+glockenspiel and vibraphone. The spatial displacement stayed the same.
+After separating the groups, we repeated development, screening and
+replay with the same folds and selection rules. The [regression
+tests](../../playing/gesture.test.mjs) check the independence of the
+groups and distinguish the physical displacement from emitted levels.
 
 Setting `balance: false` retains the preceding fit. Setting
 `calibration: 0` disables both layers. A missing fit, a different
@@ -169,16 +189,24 @@ La tabla ajusta el timbre y el decaimiento de una nota sin añadir
 muestras ni cambiar las frecuencias del modelo. Para cada técnica
 se retiraron grupos completos de notas o golpes antes de reconstruir
 la calibración. El ajuste quedó fijado antes de repetir la evaluación.
-De 56 técnicas candidatas se conservaron 55 en 32 instrumentos.
-Veinticinco pertenecen a los 50 seleccionados. La primera repetición
-detectó una discrepancia de octava en la viola. Por ello se mantuvo
-la versión anterior para todos los pizzicatos de ese instrumento.
+Las 47 técnicas propuestas para 28 instrumentos superaron la comprobación
+de afinación. De ellas, 38 corresponden a 23 de los 50 seleccionados.
+En una versión anterior apareció una discrepancia de octava en la viola.
+Con el cálculo por separado, el error de los tres pizzicatos de viola
+quedó por debajo de una centésima de semitono.
 
 En las 478 comparaciones de 35 de los 50 instrumentos, la mediana del
-error espectral bajó de 9,16 a 8,64 dB y la del error de envolvente de
-4,60 a 4,32 dB. El error espectral disminuyó en 337 casos, aumentó en
-59 y no cambió en 82. Quince instrumentos carecen de comparaciones
-en este conjunto.
+error espectral bajó de 9,16 a 8,73 dB y la del error de envolvente de
+4,60 a 4,32 dB. El error espectral disminuyó en 306 casos, aumentó en
+54 y no cambió en 118. La mediana por instrumento mejoró en 21 casos,
+se mantuvo en 13 y empeoró en la flauta dulce. La mediana del error de
+envolvente aumentó en seis instrumentos. Quince instrumentos carecen
+de comparaciones en este conjunto.
+
+La corrección conserva por separado la potencia máxima estimada de
+los modos y del ruido. Así, cambiar el ruido de la baqueta mantiene
+intactos los niveles de los parciales. El máximo de la mezcla puede
+variar porque los dos grupos alcanzan sus máximos en momentos distintos.
 
 Los análisis cubren los primeros 740 ms. Un error espectral o de
 envolvente menor y una coincidencia mayor indican más cercanía a esas

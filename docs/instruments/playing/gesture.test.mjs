@@ -6,6 +6,7 @@ import { fileURLToPath } from "node:url";
 import { Renderer, levelAt, render } from "../player/audio.mjs";
 import { observer } from "../player/motion.mjs";
 import { phase, prepare } from "../player/perform.mjs";
+import { applyBalance } from "./balance.mjs";
 import { prepareGesture } from "./gesture.mjs";
 import { crossing, hasCourses } from "./stroke.mjs";
 
@@ -170,6 +171,69 @@ test("fractional arrivals agree across buffer boundaries on a triple course", ()
 	}
 });
 
+test("changing mallet noise preserves bar displacement and partial levels", () => {
+	const program = load("marimba");
+	const port = program.instrument.ports.findIndex((p) => p.note === 79);
+	assert.ok(port >= 0);
+	const settings = { seconds: 0.32, velocity: 0.68 };
+	const wet = prepareGesture(program, port, settings);
+	const dry = prepareGesture(program, port, { ...settings, texture: 0 });
+	assert.equal(wet.balanced, true);
+	assert.equal(dry.balanced, true);
+	assert.ok(wet.texture.length);
+	assert.equal(dry.texture.length, 0);
+	assert.deepEqual(wet.waves, dry.waves);
+	assert.deepEqual(
+		wet.waves,
+		prepareGesture(program, port, { ...settings, texture: 2 }).waves,
+	);
+	assert.notDeepEqual(render(wet), render(dry));
+	const a = observer(wet),
+		b = observer(dry);
+	for (const t of [0.002, 0.1, 0.037, 0.1]) assert.deepEqual(a(t), b(t));
+});
+
+test("each group retains its peak power when the two attacks occur at different times", () => {
+	const source = (hz, levels) => ({ hz, levels: Float64Array.from(levels) });
+	const power = (items) =>
+		Math.max(
+			...items[0].levels.map((_, k) =>
+				items.reduce((p, m) => p + m.levels[k] ** 2, 0),
+			),
+		);
+	const times = [0, 0.006, 0.052, 0.29, 0.7];
+	const waves = [
+		source(180, [0, 0.1, 1, 0.3, 0]),
+		source(1100, [0, 0.3, 0.5, 0.8, 0]),
+	];
+	const texture = [
+		source(2400, [0, 0.8, 0.3, 0.1, 0]),
+		source(3500, [0, 1, 0.09, 0.2, 0]),
+	];
+	const voice = { waves, texture, times, f0: 180, fit: { times, amount: 1 } };
+	const profile = {
+		body: [1, -1, 0.5].map((k) =>
+			Array.from({ length: 16 }, (_, i) => (i - 8) * k),
+		),
+		gain: [0, 8, -9, 12, -6],
+	};
+	const before = [power(waves), power(texture)];
+	const dry = structuredClone({ ...voice, texture: [] });
+	const noise = structuredClone({ ...voice, waves: [] });
+	applyBalance(voice, profile);
+	applyBalance(dry, profile);
+	applyBalance(noise, profile);
+	assert.deepEqual(waves, dry.waves);
+	assert.deepEqual(texture, noise.texture);
+	for (const [i, group] of [waves, texture].entries()) {
+		assert.ok(Math.abs(power(group) - before[i]) < 1e-12);
+		for (const m of group) {
+			assert.equal(m.peak, Math.max(...m.levels));
+			assert.equal(m.levels[0], 0);
+		}
+	}
+});
+
 test("a retained response changes radiation and leaves solved frequencies and timings intact", () => {
 	const program = load("classical-guitar");
 	const base = { seconds: 0.31, contact: 0.37, calibration: 1, velocity: 0.68 };
@@ -189,6 +253,19 @@ test("a retained response changes radiation and leaves solved frequencies and ti
 			life,
 		}));
 	assert.deepEqual(poles(voice), poles(old));
+	const adjustedField = observer(voice);
+	const originalField = observer(old);
+	let changed = false;
+	for (const t of [0.002, 0.18, 0.023, 0.18]) {
+		const a = adjustedField(t);
+		const b = originalField(t);
+		assert.equal(a.frame, b.frame);
+		assert.deepEqual(a.span, b.span);
+		assert.deepEqual(a.board, b.board);
+		assert.deepEqual(a.colours, b.colours);
+		if (a.energy !== b.energy) changed = true;
+	}
+	assert.ok(changed);
 	const original = render(old);
 	assert.deepEqual(
 		render(prepareGesture(program, 62, { ...base, balance: false })),
@@ -256,17 +333,26 @@ test("a muted strike does not inherit the natural response of a drum or tabla", 
 	}
 });
 
-test("the withdrawn viola pizzicato uses its original fit at every position", () => {
+test("all three checked viola plucks keep the original poles and a separate pizzicato fit", () => {
 	const program = load("viola");
 	const settings = { seconds: 0.12, velocity: 0.28, technique: "pizzicato" };
-	for (const port of program.instrument.ports.keys()) {
+	for (const port of [4, 67, 106]) {
 		const v = prepareGesture(program, port, settings);
-		assert.equal(!!v.balanced, false);
-		if (port === 4) {
-			assert.deepEqual(render(v), render(prepare(program, port, settings)));
-		}
+		const original = prepare(program, port, settings);
+		assert.equal(v.balanced, true);
+		assert.equal(v.fit.tag, settings.technique);
+		assert.equal(v.f0, original.f0);
+		assert.deepEqual(
+			v.waves.map((w) => w.hz),
+			original.waves.map((w) => w.hz),
+		);
+		assert.notDeepEqual(render(v), render(original));
+		const control = prepareGesture(program, port, {
+			...settings,
+			balance: false,
+		});
+		assert.deepEqual(render(control), render(original));
 	}
-	assert.equal(prepareGesture(program, 4, { seconds: 0.12 }).balanced, true);
 });
 
 test("full and partial calibration stay finite at a wide range of rates", () => {

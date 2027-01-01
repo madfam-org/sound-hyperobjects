@@ -86,8 +86,9 @@ The two controls are independent.
 The [development and replay report](../bench/balance/) describes the
 selection, limits and coverage. A missing profile, different twin, different
 observation count or unsupported articulation uses the original response.
-The pitch check withdrew one proposed adjustment, viola pizzicato.
-That technique retains its earlier fit across the entire instrument.
+If a previously valid pitch goes missing or moves beyond 50 cents, the
+pitch check withdraws that technique for the whole instrument. All 47
+proposals passed after isolating the power of the partials from the noise.
 The distribution checks the complete program and graph digests separately.
 The new player does not change the stored graphs or the nine reference modules.
 

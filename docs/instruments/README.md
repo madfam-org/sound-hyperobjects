@@ -130,11 +130,11 @@ const earlier = at((sample - 1) / voice.c.rate)
 
 On the [tone and decay replay](bench/balance/README.md), the median
 spectral error across the same 478 top-50 pairs went from 9.16 to
-8.64 dB with the additional adjustment. It fell on 337 pairs and rose
-on 59. Another 82 stayed the same. Across the 35 represented instruments,
-23 had lower median spectral error and 12 were unchanged. Seven had
-higher median level error. The replay informed a decision to retain
-the earlier fit for viola pizzicato, a companion instrument.
+8.73 dB with the additional adjustment. It fell on 306 pairs, rose on
+54 and stayed the same on 118. Across the 35 represented instruments,
+21 had lower median spectral error, 13 were unchanged and one, the
+recorder, had higher error. Six had higher median level error. These
+are regression checks against earlier observations of other instruments.
 
 The [reference player replay](evaluation/README.md) includes the matched observations,
 per-instrument results, misses and cases where calibration made an error larger.

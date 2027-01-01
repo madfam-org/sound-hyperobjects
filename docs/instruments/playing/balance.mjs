@@ -23,11 +23,12 @@ function colour(source, body, voice) {
 	});
 }
 
-export function applyBalance(voice, profile) {
-	const { times, waves, texture, fit } = voice;
-	if (!profile || !fit) return voice;
+// Normalize oscillators and diffuse bands independently. Changing a
+// mallet's noise must leave the partial amplitudes and energies intact.
+function balanceGroup(voice, sources, profile) {
+	if (!sources.length) return;
+	const { times, fit } = voice;
 	const { body, gain } = profile;
-	const sources = [...waves, ...texture];
 	const spectra = sources.map((m) => colour(m, body, voice));
 	const contour = new Float64Array(times.length);
 	const levelTimes = fit.times.slice(0, gain.length);
@@ -43,8 +44,9 @@ export function applyBalance(voice, profile) {
 		for (let j = 0; j < sources.length; j++) {
 			const m = sources[j],
 				curve = spectra[j];
-			// Oscillator peak amplitudes and unit-variance diffuse bands.
-			const power = square(m.levels[k]) * (j < waves.length ? 0.5 : 1);
+			// Within a group all sources have the same power factor.
+			// It cancels out of both ratios.
+			const power = square(m.levels[k]);
 			const scale = Math.exp(exponent * mix(curve[a], curve[b], u));
 			m.levels[k] *= scale;
 			original += power;
@@ -65,6 +67,12 @@ export function applyBalance(voice, profile) {
 			m.peak = Math.max(m.peak, m.levels[k]);
 		}
 	}
+}
+
+export function applyBalance(voice, profile) {
+	if (!profile || !voice.fit) return voice;
+	balanceGroup(voice, voice.waves, profile);
+	balanceGroup(voice, voice.texture, profile);
 	voice.balanced = true;
 	return voice;
 }
