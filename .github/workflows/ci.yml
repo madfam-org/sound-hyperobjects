@@ -53,7 +53,7 @@ jobs:
           python -m design.evaluate --check evaluation
           python -m bench.effort_replay
           python -m design.index --check
-          node --test player/player.test.mjs
+          node --test player/player.test.mjs playing/gesture.test.mjs
       - name: Compile all cartridges and check every voice
         env:
           BASE: ${{ github.event.pull_request.base.sha }}

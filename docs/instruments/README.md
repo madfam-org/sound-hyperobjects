@@ -14,6 +14,8 @@ geometría necesaria para calcular una ejecución nueva sin reproducir muestras.
 La onda describe la señal digital estéreo. El movimiento relativo representa
 una predicción del modelo, sin unidades de presión ni de desplazamiento reales.
 
+[Playing a course](playing/README.md) explains how to move a pick across paired or tripled strings.
+
 ## Play one contact
 
 Use Python 3.11 or later and Node.js 22. The shared compiler only needs its
