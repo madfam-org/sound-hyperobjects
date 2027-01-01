@@ -145,6 +145,24 @@ def tongue(model, reed, slot, material):
     )
 
 
+def _chest_volume(surface, wall):
+    """Feed volume in mm³, excluding blind recesses in the outer (-Y) face."""
+    width, depth, height = surface.size
+    if not 0 < wall < depth:
+        raise ValueError("reed chest wall")
+    # The plenum starts at the inside of the front wall. The stem guides
+    # open to the player. Integrate their depth against signed XZ area.
+    # Outer faces have zero depth and straight pocket sides project to
+    # zero area. Keep the rounded inner wall coordinates out of this sum.
+    points = surface.points - surface.bounds[0]
+    faces = surface.triangles
+    outer = points[faces, 1].max(axis=1) < wall - 0.002
+    a, b, c = points[faces[outer].T]
+    area_y = np.cross(b - a, c - a)[:, 1] / 2
+    recess = -area_y @ ((a[:, 1] + b[:, 1] + c[:, 1]) / 3)
+    return width * depth * height - surface.volume - recess
+
+
 def _enclosure(net):
     """Volume and first axial resonances of the actual feed passage."""
     model = net.model
@@ -175,10 +193,8 @@ def _enclosure(net):
     chamber = passage * length
     run = length
     for p in model.by_type("reed-chest"):
-        w, d, z = p.surface.size
-        volume = w * d * z - p.surface.volume
-        chamber += volume
-        run += d - p.values["wall"]
+        chamber += _chest_volume(p.surface, p.values["wall"])
+        run += p.surface.size[1] - p.values["wall"]
     net.properties.update(
         reservoir_litre=chamber * 1e-6, passage_mm2=passage, feed_mm=run
     )
